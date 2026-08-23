@@ -1,0 +1,27 @@
+# Page 025 — Learn the essentials: The outcome
+
+**Learning tier:** Tier 1
+
+An outcome is the real-world change the project is supposed to create.
+
+## Definition from scratch
+
+An outcome is the real-world change the project is supposed to create. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It keeps the team focused on usefulness instead of confusing completed activity with success. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+An outcome is not merely an output: sending 20 lessons is an output; holding a five-minute French conversation is an outcome. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to exit criteria, acceptance, and benefits ownership. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A recorded before-and-after conversation provides observable evidence of improvement.
+    - Safe next action: Describe the behavior that should change
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:exit criteria, acceptance, and benefits ownership

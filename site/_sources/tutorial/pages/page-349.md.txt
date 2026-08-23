@@ -1,0 +1,27 @@
+# Page 349 — Learn the essentials: Propose a reusable procedure change for review
+
+**Learning tier:** Tier 4
+
+A SkillProposal is a non-executable request to create, revise, combine, promote, deprecate, or retire skill material.
+
+## Definition from scratch
+
+A SkillProposal is a non-executable request to create, revise, combine, promote, deprecate, or retire skill material. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It gives Brain and Skill Setters a safe contribution channel without registry write authority. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A proposal ID is not a capability token. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF-S1, WF-S2, and invariant 4. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Proposal and review events demonstrate separation of suggestion and authority.
+    - Safe next action: Record proposal kind
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF-S1, WF-S2, and invariant 4

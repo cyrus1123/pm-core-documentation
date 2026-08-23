@@ -1,0 +1,27 @@
+# Page 321 — Learn the essentials: Calculate the earliest finish and the work with no time buffer
+
+**Learning tier:** Tier 4
+
+CPM performs a forward pass for earliest dates and a backward pass for latest dates; zero-total-float activities lie on a critical path.
+
+## Definition from scratch
+
+CPM performs a forward pass for earliest dates and a backward pass for latest dates; zero-total-float activities lie on a critical path. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It identifies schedule sensitivity under deterministic duration and dependency assumptions. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Multiple critical paths can exist, and resource constraints may invalidate an unlevelled CPM schedule. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF4 scheduling. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: A reproducible calculation and graph hash support the schedule.
+    - Safe next action: Topologically order nodes
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF4 scheduling

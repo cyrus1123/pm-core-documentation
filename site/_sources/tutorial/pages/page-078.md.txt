@@ -1,0 +1,33 @@
+# Page 078 — A realistic example: Reminders with context
+
+**Learning tier:** Tier 1
+
+A medication refill reminder names the prescription, remaining days, pharmacy step, and confirmation needed.
+
+## Scenario
+
+A medication refill reminder names the prescription, remaining days, pharmacy step, and confirmation needed. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Link the project
+
+- **Action:** Step 2. name the owner
+
+- **Action:** Step 3. choose timing and timezone
+
+- **Action:** Step 4. include the smallest next action
+
+- **Action:** Step 5. record delivery and feedback
+
+## Evidence to retain
+
+Delivery and response records show what happened without pretending the reminder caused completion.
+
+## Common failure
+
+The most common mistake is to forget that a reminder is not evidence that the underlying work was completed. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-15

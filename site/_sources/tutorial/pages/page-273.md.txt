@@ -1,0 +1,27 @@
+# Page 273 — Learn the essentials: Executive intervention
+
+**Learning tier:** Tier 3
+
+Executive intervention changes priorities, authority, funding, or risk treatment when evidence crosses a defined threshold.
+
+## Definition from scratch
+
+Executive intervention changes priorities, authority, funding, or risk treatment when evidence crosses a defined threshold. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Thresholds keep leadership attention focused on decisions only leaders can make. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Frequent status requests are not a substitute for timely intervention decisions. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to escalation and dynamic control. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: The trigger evidence and resulting authority or baseline events prove intervention.
+    - Safe next action: Define triggers
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:escalation and dynamic control

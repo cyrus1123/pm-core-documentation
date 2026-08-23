@@ -1,0 +1,31 @@
+# Page 013 — Definition set 3: scope, requirement, and acceptance
+
+**Learning tier:** Start here
+
+Scope defines what the project includes and excludes. A requirement states a needed capability or constraint. Acceptance criteria state how an authorized reviewer will judge the result.
+
+## What this means
+
+Scope defines what the project includes and excludes. A requirement states a needed capability or constraint. Acceptance criteria state how an authorized reviewer will judge the result.
+
+## Why it matters
+
+A scope boundary should make change visible. Requirements should trace back to a source need. Acceptance criteria should be measurable enough that two informed reviewers can reach the same decision from the evidence.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** State inclusions and exclusions.
+
+- **Action:** Trace each requirement to its source.
+
+- **Action:** Write acceptance before implementation.
+
+- **Action:** Record exceptions explicitly.
+
+## Figure 0.13.1.1 - Trace a source need into scope, requirements, acceptance, and work
+
+> Custom vector diagram: `scope_tree`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

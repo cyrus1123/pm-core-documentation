@@ -1,0 +1,27 @@
+# Page 033 — Learn the essentials: Breaking work into tasks
+
+**Learning tier:** Tier 1
+
+A task is a small piece of work with a clear result, owner, and finish condition.
+
+## Definition from scratch
+
+A task is a small piece of work with a clear result, owner, and finish condition. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Smaller pieces make waiting, ownership, and progress visible before a large deadline is missed. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A task is not a vague instruction such as 'handle the website.' PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to work model, task schemas, and traceability. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A task card with owner, dependency, state, and acceptance evidence is stronger than a percentage guessed from memory.
+    - Safe next action: Name one observable result per task
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:work model, task schemas, and traceability

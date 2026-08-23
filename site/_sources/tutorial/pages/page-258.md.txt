@@ -1,0 +1,33 @@
+# Page 258 — A realistic example: Operational resilience
+
+**Learning tier:** Tier 3
+
+The organization tests a database outage, identity-provider loss, and staffing interruption against a four-hour patient-access tolerance.
+
+## Scenario
+
+The organization tests a database outage, identity-provider loss, and staffing interruption against a four-hour patient-access tolerance. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Identify critical services
+
+- **Action:** Step 2. set impact tolerances
+
+- **Action:** Step 3. map dependencies
+
+- **Action:** Step 4. exercise realistic disruptions
+
+- **Action:** Step 5. correct weaknesses and retest
+
+## Evidence to retain
+
+Exercise results and recovered service evidence demonstrate resilience.
+
+## Common failure
+
+The most common mistake is to forget that a backup file alone does not prove the service can recover. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-15

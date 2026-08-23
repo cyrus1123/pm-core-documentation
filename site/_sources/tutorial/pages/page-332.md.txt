@@ -1,0 +1,31 @@
+# Page 332 — Try it yourself: Build a schedule that respects real capacity
+
+**Learning tier:** Tier 4
+
+Revisit this scenario with one important assumption changed: The serial schedule-generation scheme selects ready work by policy, checks two resource calendars, and commits an all-or-none reservation group.
+
+## Your challenge
+
+Start with this case: The serial schedule-generation scheme selects ready work by policy, checks two resource calendars, and commits an all-or-none reservation group. Now change one assumption-deadline, budget, authority, evidence quality, or capacity-and explain which PM CORE record or transition must change.
+
+## Questions
+
+Answer in plain language first. Add formal vocabulary only when it makes the decision more precise.
+
+- **Action:** Explain build a schedule that respects real capacity without using the phrase 'because the system says so.'
+
+- **Action:** Which source would you inspect before making the next tier 4 decision?
+
+- **Action:** What would make the current evidence insufficient or stale?
+
+- **Action:** Who may approve or authorize the next consequential step?
+
+## Model answer
+
+A sound answer begins with this definition: Resource-constrained scheduling assigns eligible tasks to time windows while enforcing precedence, calendars, capacities, and reservations. It follows the controlled actions, identifies the authorized decision maker, and retains this proof: Reservation-ledger and constraint tests support feasibility.
+
+## Transfer to your own project
+
+Write one sentence naming the result, one sentence naming the evidence, and one sentence naming the next authorized transition. If any sentence is impossible, that gap is the next research or governance task.
+
+**Source references:** workflow_manifest; psychological_standard; practice:tier-4-13

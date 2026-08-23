@@ -1,0 +1,33 @@
+# Page 094 — A realistic example: Cost and rate limits
+
+**Learning tier:** Tier 1
+
+A photo project limits cloud processing to $20 per month and ten conversions per minute.
+
+## Scenario
+
+A photo project limits cloud processing to $20 per month and ten conversions per minute. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Set the total budget
+
+- **Action:** Step 2. set the burst limit
+
+- **Action:** Step 3. define priority
+
+- **Action:** Step 4. pause or degrade safely
+
+- **Action:** Step 5. report use and remaining capacity
+
+## Evidence to retain
+
+Meter readings, decisions, and blocked attempts show the control operating.
+
+## Common failure
+
+The most common mistake is to forget that a monthly budget alone does not prevent all of it being spent in one hour. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-19

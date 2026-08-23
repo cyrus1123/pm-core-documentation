@@ -1,0 +1,27 @@
+# Page 293 — Learn the essentials: Transfer decision power through explicit steps
+
+**Learning tier:** Tier 4
+
+An authority transition transfers the right to decide or act from one governed role or stage to another while binding the exact artifact.
+
+## Definition from scratch
+
+An authority transition transfers the right to decide or act from one governed role or stage to another while binding the exact artifact. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It keeps data flow separate from permission flow. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Passing an object to another service does not grant that service authority to execute it. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to authority_transition fields in every workflow. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: A receipt linking roles, artifact, guard, and time proves the transition.
+    - Safe next action: Identify source and destination authority
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:authority_transition fields in every workflow

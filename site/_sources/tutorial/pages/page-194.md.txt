@@ -1,0 +1,33 @@
+# Page 194 — A realistic example: Cost and rate governance
+
+**Learning tier:** Tier 2
+
+The portal limits model calls per minute, caps daily spend, reserves emergency capacity, and falls back to deterministic validation.
+
+## Scenario
+
+The portal limits model calls per minute, caps daily spend, reserves emergency capacity, and falls back to deterministic validation. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define budget windows
+
+- **Action:** Step 2. define rate limits
+
+- **Action:** Step 3. rank work
+
+- **Action:** Step 4. enforce before execution
+
+- **Action:** Step 5. record blocks, fallbacks, and overrides
+
+## Evidence to retain
+
+Meter, gate, and override records prove active control.
+
+## Common failure
+
+The most common mistake is to forget that an alert after the budget is gone is observation, not governance. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-24

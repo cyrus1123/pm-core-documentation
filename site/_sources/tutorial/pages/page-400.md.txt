@@ -1,0 +1,31 @@
+# Page 400 — Complete source and methodology ledger
+
+**Learning tier:** Reference
+
+The tutorial is grounded in the PM CORE v1.5/R7 manifest and design, the supplied psychological writing standard, current implementation evidence, verified localhost captures, and the exact external references on pages 394-399.
+
+## Reference
+
+The tutorial is grounded in the PM CORE v1.5/R7 manifest and design, the supplied psychological writing standard, current implementation evidence, verified localhost captures, and the exact external references on pages 394-399.
+
+## How to use it
+
+The manifest defines PM CORE's intended control model. External references explain established methods and scientific foundations. Source files prove implementation. Verified captures prove only the visible state they actually contain.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** PM CORE v1.5/R7 Workflow Manifest - authoritative control doctrine and complete 722-node coverage ledger.
+
+- **Action:** PM CORE v1.5/R7 Workflow Design - explanatory companion for workflow and engine responsibilities.
+
+- **Action:** PM Core Psychological Standard Master - audience routing, tone, clarity, and psychological safety rules.
+
+- **Action:** Current PM CORE source release - implementation evidence bound by commit and SHA-256 in YAML.
+
+- **Action:** Sol Test Lab SVG receipts - visible localhost evidence bound by route, file, source commit, and SHA-256.
+
+- **Action:** Pages 394-399 - external standards and seminal works grouped by the decisions they support.
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

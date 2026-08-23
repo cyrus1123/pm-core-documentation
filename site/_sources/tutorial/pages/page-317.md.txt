@@ -1,0 +1,27 @@
+# Page 317 — Learn the essentials: Build a dependency map with no circular dead ends
+
+**Learning tier:** Tier 4
+
+A DAG is a directed graph G=(V,E) with no directed cycle; nodes represent work and edges represent required precedence.
+
+## Definition from scratch
+
+A DAG is a directed graph G=(V,E) with no directed cycle; nodes represent work and edges represent required precedence. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+Acyclic structure permits topological ordering and finite dependency scheduling. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A cycle such as A requires B and B requires A is a planning contradiction, not a scheduling delay. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to graph engine and WF4. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: A cycle witness or valid topological order makes the result checkable.
+    - Safe next action: Validate node IDs
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:graph engine and WF4

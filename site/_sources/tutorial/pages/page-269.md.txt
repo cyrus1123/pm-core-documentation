@@ -1,0 +1,27 @@
+# Page 269 — Learn the essentials: Benefits ownership
+
+**Learning tier:** Tier 3
+
+A benefits owner remains accountable for measuring and realizing an intended outcome after the project team hands over the deliverable.
+
+## Definition from scratch
+
+A benefits owner remains accountable for measuring and realizing an intended outcome after the project team hands over the deliverable. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Without ownership, benefits often become nobody's job once launch pressure ends. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+The project manager should not automatically own a business outcome outside their operational authority. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 benefits ownership. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Outcome records and owner decisions demonstrate active ownership.
+    - Safe next action: Name each benefit
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 benefits ownership

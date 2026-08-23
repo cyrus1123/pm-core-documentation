@@ -1,0 +1,33 @@
+# Page 082 — A realistic example: Parallel work
+
+**Learning tier:** Tier 1
+
+During a move, one person can pack books while another updates utilities, but both cannot use the only car at the same time.
+
+## Scenario
+
+During a move, one person can pack books while another updates utilities, but both cannot use the only car at the same time. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Check dependencies
+
+- **Action:** Step 2. identify shared resources
+
+- **Action:** Step 3. reserve capacity
+
+- **Action:** Step 4. give each task one owner
+
+- **Action:** Step 5. reconcile results at a defined handoff
+
+## Evidence to retain
+
+The capacity board and ownership records show that the parallel plan was feasible.
+
+## Common failure
+
+The most common mistake is to forget that two tasks are not safely parallel merely because two people are available. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-16

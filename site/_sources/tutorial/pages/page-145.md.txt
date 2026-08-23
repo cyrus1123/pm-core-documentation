@@ -1,0 +1,27 @@
+# Page 145 — Learn the essentials: Retry safely without doing the same action twice
+
+**Learning tier:** Tier 2
+
+An idempotent command uses a stable key so retrying the same intended operation has one effect rather than duplicates.
+
+## Definition from scratch
+
+An idempotent command uses a stable key so retrying the same intended operation has one effect rather than duplicates. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It makes network and process retries safe. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Suppressing every similar request is not idempotency; the key must bind the exact intent and scope. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to workflow idempotency keys and interfaces. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Command records and a duplicate response prove safe retry behavior.
+    - Safe next action: Derive a stable intent key
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:workflow idempotency keys and interfaces

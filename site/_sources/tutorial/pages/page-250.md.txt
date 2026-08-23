@@ -1,0 +1,33 @@
+# Page 250 — A realistic example: Make reversible commitments before irreversible ones
+
+**Learning tier:** Tier 3
+
+A six-week pilot tests adoption and privacy controls before the enterprise funds a full rollout.
+
+## Scenario
+
+A six-week pilot tests adoption and privacy controls before the enterprise funds a full rollout. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define the uncertainty
+
+- **Action:** Step 2. fund the smallest informative stage
+
+- **Action:** Step 3. set success and stop criteria
+
+- **Action:** Step 4. preserve choice
+
+- **Action:** Step 5. authorize the next stage only from evidence
+
+## Evidence to retain
+
+Pilot evidence and an explicit continuation decision demonstrate option discipline.
+
+## Common failure
+
+The most common mistake is to forget that breaking a project into phases adds no option value if funding and continuation are automatic. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-13

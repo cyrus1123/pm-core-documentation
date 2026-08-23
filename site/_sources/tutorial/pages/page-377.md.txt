@@ -1,0 +1,27 @@
+# Page 377 — Learn the essentials: Prove behavior and detect problems early
+
+**Learning tier:** Tier 4
+
+Testing challenges known contracts before release; observability supplies evidence about unknown runtime behavior through logs, metrics, traces, and state.
+
+## Definition from scratch
+
+Testing challenges known contracts before release; observability supplies evidence about unknown runtime behavior through logs, metrics, traces, and state. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+Together they support prevention, detection, diagnosis, and safe correction. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A passing unit suite cannot prove production health, and a green dashboard cannot prove all contracts were tested. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to telemetry, SDLC, and feedback. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Candidate-bound receipts and source-linked telemetry make assurance reproducible.
+    - Safe next action: Define contract tests
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:telemetry, SDLC, and feedback

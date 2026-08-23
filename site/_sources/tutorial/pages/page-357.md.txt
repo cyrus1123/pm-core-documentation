@@ -1,0 +1,27 @@
+# Page 357 — Learn the essentials: Run an approved procedure within its limits
+
+**Learning tier:** Tier 4
+
+The skill execution runtime selects an authorized trusted version, validates execution-time context, applies permissions and limits, records results, and handles recovery.
+
+## Definition from scratch
+
+The skill execution runtime selects an authorized trusted version, validates execution-time context, applies permissions and limits, records results, and handles recovery. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+Execution-time checks account for current state that installation-time review cannot know. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A previously trusted version may still be unauthorized for this user, project, data, or moment. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill execution runtime and invariant 8. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Runtime receipts and denied-context tests demonstrate control.
+    - Safe next action: Resolve exact version
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill execution runtime and invariant 8

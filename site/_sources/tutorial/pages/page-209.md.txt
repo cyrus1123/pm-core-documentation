@@ -1,0 +1,27 @@
+# Page 209 — Learn the essentials: Capital allocation
+
+**Learning tier:** Tier 3
+
+Capital allocation assigns money and scarce capability to the set of investments expected to produce the best risk-adjusted strategic return.
+
+## Definition from scratch
+
+Capital allocation assigns money and scarce capability to the set of investments expected to produce the best risk-adjusted strategic return. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It makes opportunity cost visible when every proposal sounds important. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Approving a budget line is not the same as protecting the people and timing needed to realize it. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to cost governance, capacity, and authorization. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Scenario comparisons and staged-funding decisions show why capital moved.
+    - Safe next action: Set the capital envelope
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:cost governance, capacity, and authorization

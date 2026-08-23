@@ -1,0 +1,33 @@
+# Page 154 — A realistic example: See whether spending is above or below the plan
+
+**Learning tier:** Tier 2
+
+The project earned $32,000 of accepted value after spending $38,000, so CV = -$6,000.
+
+## Scenario
+
+The project earned $32,000 of accepted value after spending $38,000, so CV = -$6,000. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Confirm EV and AC use the same scope and date
+
+- **Action:** Step 2. calculate the difference
+
+- **Action:** Step 3. investigate drivers
+
+- **Action:** Step 4. update forecast
+
+- **Action:** Step 5. escalate beyond tolerance
+
+## Evidence to retain
+
+Invoice data, accepted work, and a reconciled calculation provide proof.
+
+## Common failure
+
+The most common mistake is to forget that spending below budget is not favorable if the corresponding work was not delivered. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-14

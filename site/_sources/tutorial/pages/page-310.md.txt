@@ -1,0 +1,33 @@
+# Page 310 — A realistic example: Make retries safe and duplicate-free
+
+**Learning tier:** Tier 4
+
+The same work-authorization request is retried after a timeout and resolves to the existing authorization record.
+
+## Scenario
+
+The same work-authorization request is retried after a timeout and resolves to the existing authorization record. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Derive key from stable intent
+
+- **Action:** Step 2. persist request fingerprint and outcome
+
+- **Action:** Step 3. lock or transact
+
+- **Action:** Step 4. return recorded result on replay
+
+- **Action:** Step 5. reject content mismatch
+
+## Evidence to retain
+
+Concurrency tests with duplicate delivery prove one durable effect.
+
+## Common failure
+
+The most common mistake is to forget that a random key on every retry defeats idempotency. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-08

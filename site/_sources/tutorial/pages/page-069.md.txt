@@ -1,0 +1,27 @@
+# Page 069 — Learn the essentials: Progress
+
+**Learning tier:** Tier 1
+
+Progress is verified movement toward the accepted result, not simply time spent.
+
+## Definition from scratch
+
+Progress is verified movement toward the accepted result, not simply time spent. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It helps people notice early when busy work is not advancing the outcome. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A person being busy for eight hours does not prove a deliverable is 80 percent complete. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to telemetry, workflow state, and EVM concepts. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: Accepted task evidence and a dated forecast support the progress claim.
+    - Safe next action: Choose observable completion units
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:telemetry, workflow state, and EVM concepts

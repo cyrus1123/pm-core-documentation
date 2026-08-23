@@ -1,0 +1,27 @@
+# Page 345 — Learn the essentials: Freeze an exact reusable procedure version
+
+**Learning tier:** Tier 4
+
+A SkillVersion is an immutable, executable candidate containing steps, contracts, permissions, risks, tests, compatibility, failure handling, and recovery metadata.
+
+## Definition from scratch
+
+A SkillVersion is an immutable, executable candidate containing steps, contracts, permissions, risks, tests, compatibility, failure handling, and recovery metadata. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+Immutability preserves evidence from prior executions while allowing a new version to improve behavior. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Editing an executed version in place destroys traceability. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill version schema and lifecycle. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Content fingerprints and execution references bind runs to exact versions.
+    - Safe next action: Derive from definition
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill version schema and lifecycle

@@ -1,0 +1,29 @@
+# Page 399 — References for trustworthy AI-assisted work
+
+**Learning tier:** Reference
+
+These frameworks support AI risk governance, measurement, provenance, human oversight, expectation setting, correction, and graceful failure.
+
+## Reference
+
+These frameworks support AI risk governance, measurement, provenance, human oversight, expectation setting, correction, and graceful failure.
+
+## How to use it
+
+They reinforce the tutorial's central distinction: an AI suggestion may help form a proposal, but it does not become evidence, approval, or execution authority by itself.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** NIST AI 100-1 (2023), Artificial Intelligence Risk Management Framework (AI RMF 1.0). Supports: Govern, map, measure, and manage AI risks. Source: https://doi.org/10.6028/NIST.AI.100-1
+
+- **Action:** NIST AI 600-1 (2024), Artificial Intelligence Risk Management Framework: Generative AI Profile. Supports: Generative-AI risks, measurement, provenance, and human oversight. Source: https://doi.org/10.6028/NIST.AI.600-1
+
+- **Action:** ISO/IEC 42001:2023, Artificial intelligence management system - Requirements. Supports: Organizational AI governance, controls, and continual improvement. Source: https://www.iso.org/standard/81230.html
+
+- **Action:** ISO/IEC 23894:2023, Artificial intelligence - Guidance on risk management. Supports: AI-specific risk identification, analysis, evaluation, and treatment. Source: https://www.iso.org/standard/77304.html
+
+- **Action:** Amershi, S. et al. (2019). Guidelines for Human-AI Interaction. CHI 2019. Supports: Human control, expectation setting, correction, and graceful failure in AI experiences. Source: https://doi.org/10.1145/3290605.3300233
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

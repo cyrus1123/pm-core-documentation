@@ -1,0 +1,27 @@
+# Page 277 — Learn the essentials: Closure and institutional memory
+
+**Learning tier:** Tier 3
+
+Executive closure confirms strategic obligations, financial reconciliation, risk transfer, benefit ownership, and reusable learning are complete or explicitly assigned.
+
+## Definition from scratch
+
+Executive closure confirms strategic obligations, financial reconciliation, risk transfer, benefit ownership, and reusable learning are complete or explicitly assigned. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It protects the enterprise from abandoned residual risk and repeated mistakes. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+An executive launch announcement does not close legal, financial, operational, or benefit obligations. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 and skill proposal paths. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: The closure decision and linked owners provide durable institutional memory.
+    - Safe next action: Review acceptance
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 and skill proposal paths

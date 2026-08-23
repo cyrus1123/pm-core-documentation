@@ -1,0 +1,33 @@
+# Page 054 — A realistic example: Approval
+
+**Learning tier:** Tier 1
+
+A school trip plan may be well researched but cannot be booked until the authorized parent approves the cost and date.
+
+## Scenario
+
+A school trip plan may be well researched but cannot be booked until the authorized parent approves the cost and date. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Present the exact candidate
+
+- **Action:** Step 2. show evidence and consequences
+
+- **Action:** Step 3. identify the approver
+
+- **Action:** Step 4. capture the decision
+
+- **Action:** Step 5. release only the approved version
+
+## Evidence to retain
+
+A decision record linked to the exact itinerary proves what was approved.
+
+## Common failure
+
+The most common mistake is to forget that silence, a draft, or an ai suggestion is not approval. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-09

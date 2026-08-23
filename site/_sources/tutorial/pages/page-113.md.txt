@@ -1,0 +1,27 @@
+# Page 113 — Learn the essentials: Break a large result into manageable work
+
+**Learning tier:** Tier 2
+
+A work breakdown structure decomposes the complete project scope into manageable deliverable-oriented pieces.
+
+## Definition from scratch
+
+A work breakdown structure decomposes the complete project scope into manageable deliverable-oriented pieces. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It reveals missing work and creates an accountable planning boundary. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A WBS is not a chronological to-do list and should not be organized only by departments. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF3 work model and traceability. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: The WBS dictionary and scope-to-work mapping show complete decomposition.
+    - Safe next action: Start from accepted deliverables
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF3 work model and traceability

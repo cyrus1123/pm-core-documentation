@@ -1,0 +1,33 @@
+# Page 270 — A realistic example: Benefits ownership
+
+**Learning tier:** Tier 3
+
+The Chief Patient Officer owns adoption and cycle-time outcomes after the CIO delivers the portal.
+
+## Scenario
+
+The Chief Patient Officer owns adoption and cycle-time outcomes after the CIO delivers the portal. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Name each benefit
+
+- **Action:** Step 2. assign empowered owner
+
+- **Action:** Step 3. schedule measures
+
+- **Action:** Step 4. define corrective authority
+
+- **Action:** Step 5. report realization and residual gaps
+
+## Evidence to retain
+
+Outcome records and owner decisions demonstrate active ownership.
+
+## Common failure
+
+The most common mistake is to forget that the project manager should not automatically own a business outcome outside their operational authority. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-18

@@ -1,0 +1,39 @@
+# Complete 400-page reference tutorial
+
+Use the preceding five-page path for onboarding. Use this complete reference when a decision needs deeper explanation, evidence, or technical detail.
+
+# PM CORE Complete Tutorial
+
+## From first principles to technical contracts
+
+This is a plain-English, exact-400-page learning companion to the PM CORE v1.5/R7 workflow manifest. It separates methodology, implementation, and witnessed runtime evidence. A screenshot is called live only when the approved browser captured and verified its SVG.
+
+## Comprehensive index
+
+- [Master navigation and learning map - page 1](pages/page-001.md)
+  - [Everyday project control - page 2](pages/page-002.md)
+  - [Reliable delivery - page 3](pages/page-003.md)
+  - [Strategy and accountable leadership - page 4](pages/page-004.md)
+  - [Engineering, safety, and recovery - page 5](pages/page-005.md)
+  - [Prerequisites, visual guide, and reference tools - page 6](pages/page-006.md)
+- **Pages 7-20:** prerequisites and definitions from scratch
+- **Pages 21-100:** everyday project control
+- **Pages 101-200:** reliable project and delivery management
+- **Pages 201-280:** strategy, portfolio choices, and accountable leadership
+- **Pages 281-380:** exact engineering, safety, and recovery contracts
+- **Pages 381-393:** workflow, formula, and evidence reference tools
+- **Pages 394-400:** established methods, standards, sources, and limitations
+
+## Browse the complete tutorial
+
+```{toctree}
+:maxdepth: 2
+:caption: Learning tiers and reference
+
+start-here/index
+tier-1/index
+tier-2/index
+tier-3/index
+tier-4/index
+reference/index
+```

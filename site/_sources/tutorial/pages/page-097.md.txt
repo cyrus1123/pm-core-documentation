@@ -1,0 +1,27 @@
+# Page 097 — Learn the essentials: Closing the loop
+
+**Learning tier:** Tier 1
+
+Closing the loop means checking whether the accepted deliverable produced the intended benefit and assigning any follow-up.
+
+## Definition from scratch
+
+Closing the loop means checking whether the accepted deliverable produced the intended benefit and assigning any follow-up. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It prevents projects from disappearing after launch while the promised result remains unmeasured. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Closing a project file is not the same as realizing the benefit. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 closure and benefits ownership. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: Acceptance, benefit measurements, and named ownership show responsible closure.
+    - Safe next action: Accept the deliverable
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 closure and benefits ownership

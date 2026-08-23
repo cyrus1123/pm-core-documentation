@@ -1,0 +1,33 @@
+# Page 298 — A realistic example: Preserve the facts that explain the current state
+
+**Learning tier:** Tier 4
+
+A correction appends a superseding event and rebuilds the project projection rather than rewriting the original approval event.
+
+## Scenario
+
+A correction appends a superseding event and rebuilds the project projection rather than rewriting the original approval event. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define event identity
+
+- **Action:** Step 2. serialize canonically
+
+- **Action:** Step 3. append transactionally
+
+- **Action:** Step 4. checkpoint and replay
+
+- **Action:** Step 5. verify projection consistency
+
+## Evidence to retain
+
+Replayed state, chain integrity, and identical projection fingerprints support correctness.
+
+## Common failure
+
+The most common mistake is to forget that appending does not guarantee correctness unless identity, ordering, validation, and durability are enforced. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-05

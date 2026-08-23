@@ -1,0 +1,27 @@
+# Page 205 — Learn the essentials: Investment hypothesis
+
+**Learning tier:** Tier 3
+
+An investment hypothesis explains why spending resources on a change is expected to create measurable value.
+
+## Definition from scratch
+
+An investment hypothesis explains why spending resources on a change is expected to create measurable value. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It gives executives a claim that can later be tested instead of a story that can only be celebrated. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A business case is not credible when benefits have no mechanism, baseline, owner, or measurement date. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to benefits ownership and evidence. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Baseline data, assumptions, target measures, and later outcome evidence show whether the hypothesis survived.
+    - Safe next action: Name the problem and baseline
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:benefits ownership and evidence

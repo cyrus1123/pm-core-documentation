@@ -1,0 +1,33 @@
+# Page 218 — A realistic example: Risk appetite and tolerance
+
+**Learning tier:** Tier 3
+
+Leadership accepts limited pilot inconvenience but sets zero tolerance for unauthorized patient-data disclosure.
+
+## Scenario
+
+Leadership accepts limited pilot inconvenience but sets zero tolerance for unauthorized patient-data disclosure. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Classify risk domains
+
+- **Action:** Step 2. set non-negotiable boundaries
+
+- **Action:** Step 3. define measurable tolerances
+
+- **Action:** Step 4. assign escalation authority
+
+- **Action:** Step 5. review actual exposure
+
+## Evidence to retain
+
+Approved statements, metrics, breaches, and escalation decisions show the control in use.
+
+## Common failure
+
+The most common mistake is to forget that risk appetite is not permission to ignore laws, safety rules, or non-negotiable controls. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-05

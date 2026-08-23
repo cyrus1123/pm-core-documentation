@@ -1,0 +1,31 @@
+# Page 036 — Try it yourself: Breaking work into tasks
+
+**Learning tier:** Tier 1
+
+Revisit this scenario with one important assumption changed: A community group is launching an event page and separates copy, photos, registration, payment testing, and publishing.
+
+## Your challenge
+
+Start with this case: A community group is launching an event page and separates copy, photos, registration, payment testing, and publishing. Now change one assumption-deadline, budget, authority, evidence quality, or capacity-and explain which PM CORE record or transition must change.
+
+## Questions
+
+Answer in plain language first. Add formal vocabulary only when it makes the decision more precise.
+
+- **Action:** Explain breaking work into tasks without using the phrase 'because the system says so.'
+
+- **Action:** Which source would you inspect before making the next tier 1 decision?
+
+- **Action:** What would make the current evidence insufficient or stale?
+
+- **Action:** Who may approve or authorize the next consequential step?
+
+## Model answer
+
+A sound answer begins with this definition: A task is a small piece of work with a clear result, owner, and finish condition. It follows the controlled actions, identifies the authorized decision maker, and retains this proof: A task card with owner, dependency, state, and acceptance evidence is stronger than a percentage guessed from memory.
+
+## Transfer to your own project
+
+Write one sentence naming the result, one sentence naming the evidence, and one sentence naming the next authorized transition. If any sentence is impossible, that gap is the next research or governance task.
+
+**Source references:** workflow_manifest; psychological_standard; practice:tier-1-04

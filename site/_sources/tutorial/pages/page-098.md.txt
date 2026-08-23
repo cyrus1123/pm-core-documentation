@@ -1,0 +1,33 @@
+# Page 098 — A realistic example: Closing the loop
+
+**Learning tier:** Tier 1
+
+A new study schedule is delivered, then the learner checks retention after four weeks and adjusts the owner of follow-up practice.
+
+## Scenario
+
+A new study schedule is delivered, then the learner checks retention after four weeks and adjusts the owner of follow-up practice. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Accept the deliverable
+
+- **Action:** Step 2. transfer ownership
+
+- **Action:** Step 3. measure the outcome later
+
+- **Action:** Step 4. record lessons
+
+- **Action:** Step 5. close or open a justified follow-up
+
+## Evidence to retain
+
+Acceptance, benefit measurements, and named ownership show responsible closure.
+
+## Common failure
+
+The most common mistake is to forget that closing a project file is not the same as realizing the benefit. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-20

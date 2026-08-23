@@ -1,0 +1,27 @@
+# Page 105 — Learn the essentials: Give the project a clear owner and decision boundary
+
+**Learning tier:** Tier 2
+
+Project governance turns a verified story into an owned candidate with decision rights, constraints, and an approval path.
+
+## Definition from scratch
+
+Project governance turns a verified story into an owned candidate with decision rights, constraints, and an approval path. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It ensures scope and authority exist before detailed planning consumes effort. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Creating a project record does not itself authorize delivery work. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF2 governance and project definition. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: The governed project record and authority-transition event prove the boundary.
+    - Safe next action: Define purpose and sponsor
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF2 governance and project definition

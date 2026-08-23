@@ -1,0 +1,39 @@
+{
+  "schema": "pm_core.public_sphinx_deployment.v1",
+  "version": "1.7.0",
+  "publishedAt": "2026-08-22",
+  "publicUrl": "https://cyrus1123.github.io/pm-core-documentation/",
+  "sourceRepository": "cyrus1123/pm-core-complete-tutorial-design-variants",
+  "sourceRepositoryVisibility": "private",
+  "sourceCommit": "79a6ee6bc82f78fa754fc44a928bf405f5553148",
+  "sourceTree": "644e2f4f96be71ea316920c3a85824af05f3adc5",
+  "sourceTag": "v1.7.0",
+  "sourceTagObject": "6f25d1ceaeea9d402d60c2ac89fdec18aa8b57fd",
+  "portableBundle": {
+    "file": "PM_CORE_Sphinx_v1.7.0_html.zip",
+    "sha256": "10c1008f180757bd1041881a95d461740be1592abb8bc7d7e053bf3f228aa872"
+  },
+  "publicPayload": {
+    "directory": "site",
+    "fileCount": 879,
+    "htmlFileCount": 415,
+    "tutorialPageCount": 400,
+    "indexSha256": "56f26c4606c9c2b730b77597e8b18dbf1f16fe602b7d24eed960789fe2f152cc",
+    "searchIndexSha256": "488ee75993ee19fdc70addbf7eaee4630cdb0fa15b3552284f019a0bc5563896",
+    "finalTutorialPageSha256": "1babc42f2a236156a593d674da5a9489e61724384dbd13884171ec7360177ac9"
+  },
+  "publicSanitization": {
+    "authorPathReplacement": "/PM_CORE_WORKSPACE",
+    "sanitizedSvgCopies": 4,
+    "allAssetPathScanRequired": true
+  },
+  "privacy": {
+    "publicDocumentationOnly": true,
+    "credentialsIncluded": false,
+    "environmentFilesIncluded": false,
+    "applicationDatabasesIncluded": false,
+    "backupIdentitiesIncluded": false,
+    "authorFilesystemPathsIncluded": false,
+    "runtimeWriteCapabilityIncluded": false
+  }
+}

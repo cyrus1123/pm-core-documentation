@@ -1,0 +1,33 @@
+# Page 150 — A realistic example: See whether delivery is ahead of or behind the plan
+
+**Learning tier:** Tier 2
+
+At week four the clinic planned $40,000 of value but has accepted $32,000, so SV = -$8,000.
+
+## Scenario
+
+At week four the clinic planned $40,000 of value but has accepted $32,000, so SV = -$8,000. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Freeze the status date
+
+- **Action:** Step 2. calculate PV
+
+- **Action:** Step 3. credit only accepted EV
+
+- **Action:** Step 4. subtract PV
+
+- **Action:** Step 5. explain material causes and forecast impact
+
+## Evidence to retain
+
+Baseline data, accepted completion evidence, and calculation inputs support the metric.
+
+## Common failure
+
+The most common mistake is to forget that schedule variance is not the same as calendar days late and becomes less intuitive near project completion. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-13

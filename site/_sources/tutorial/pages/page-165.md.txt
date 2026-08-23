@@ -1,0 +1,27 @@
+# Page 165 — Learn the essentials: Change control
+
+**Learning tier:** Tier 2
+
+Change control evaluates a proposed baseline delta for benefit, scope, schedule, cost, risk, dependencies, and authority before adoption.
+
+## Definition from scratch
+
+Change control evaluates a proposed baseline delta for benefit, scope, schedule, cost, risk, dependencies, and authority before adoption. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It protects execution from silent scope growth while allowing deliberate adaptation. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A defect correction within approved tolerance may follow a different path from a strategic feature addition. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF6 change firewall. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A complete impact analysis and decision event bind the result.
+    - Safe next action: Classify the change
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF6 change firewall

@@ -1,0 +1,27 @@
+# Page 101 — Learn the essentials: Turn a raw request into a trustworthy starting point
+
+**Learning tier:** Tier 2
+
+Verified intake converts an informal request into a canonical story whose source, identity, intent, and evidence can be checked.
+
+## Definition from scratch
+
+Verified intake converts an informal request into a canonical story whose source, identity, intent, and evidence can be checked. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It prevents downstream planning from amplifying ambiguity introduced at the first handoff. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A polished summary is not verified when it cannot be traced to the original request. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF1 intake and verification. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A canonical story linked to the raw request and verifier decision is the exit evidence.
+    - Safe next action: Capture the raw request
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF1 intake and verification

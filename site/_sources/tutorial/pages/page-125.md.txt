@@ -1,0 +1,27 @@
+# Page 125 — Learn the essentials: Check whether people and systems can actually do the work
+
+**Learning tier:** Tier 2
+
+Resource capacity compares the effort and timing demanded by work with the availability and capability of people or systems.
+
+## Definition from scratch
+
+Resource capacity compares the effort and timing demanded by work with the availability and capability of people or systems. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+A dependency-feasible plan can still fail when several tasks need the same specialist simultaneously. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Headcount is not capacity unless availability, skills, calendars, and existing commitments are included. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to resource capacity engine and C0 scheduling. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A resource-loaded schedule and reservation ledger show feasibility.
+    - Safe next action: Declare calendars and skills
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:resource capacity engine and C0 scheduling

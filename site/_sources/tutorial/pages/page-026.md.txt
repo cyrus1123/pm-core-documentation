@@ -1,0 +1,33 @@
+# Page 026 — A realistic example: The outcome
+
+**Learning tier:** Tier 1
+
+A learner wants to order dinner in French without switching to English.
+
+## Scenario
+
+A learner wants to order dinner in French without switching to English. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Describe the behavior that should change
+
+- **Action:** Step 2. choose a simple measure
+
+- **Action:** Step 3. record the starting point
+
+- **Action:** Step 4. perform the smallest useful practice
+
+- **Action:** Step 5. compare the result with the starting point
+
+## Evidence to retain
+
+A recorded before-and-after conversation provides observable evidence of improvement.
+
+## Common failure
+
+The most common mistake is to forget that an outcome is not merely an output: sending 20 lessons is an output; holding a five-minute french conversation is an outcome. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-02

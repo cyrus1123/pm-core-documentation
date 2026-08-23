@@ -1,0 +1,31 @@
+# Page 020 — The complete workflow map
+
+**Learning tier:** Start here
+
+WF1 verifies intake. WF2 establishes governance and a project definition. WF3 creates scope, requirements, and the work model. WF4 proves graph and resource feasibility and compiles a baseline candidate. WF5 authorizes and executes work. WF6 controls live deviation and change. WF7 accepts, closes, and assigns benefits.
+
+## What this means
+
+WF1 verifies intake. WF2 establishes governance and a project definition. WF3 creates scope, requirements, and the work model. WF4 proves graph and resource feasibility and compiles a baseline candidate. WF5 authorizes and executes work. WF6 controls live deviation and change. WF7 accepts, closes, and assigns benefits.
+
+## Why it matters
+
+WF-S1 handles explicit requests to create or change reusable skills. WF-S2 lets evidence from repeated execution form a SkillProposal. Neither skill workflow may write directly to the registry or authorize its own execution.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** WF1: raw request to verified story.
+
+- **Action:** WF2-WF4: governed, feasible plan.
+
+- **Action:** WF5-WF7: authorized work to benefits.
+
+- **Action:** WF-S1/WF-S2: proposals, not self-approval.
+
+## Figure 0.20.1.1 - Carry a request through governed work to owned benefits
+
+> Custom vector diagram: `complete_journey`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

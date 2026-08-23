@@ -1,0 +1,17 @@
+# Acknowledgments
+
+This manual was built through human direction and coordinated AI engineering.
+
+- **Cyrus - Product Owner:** product vision, customer priorities, and final product decisions.
+- **Wayne - Project Manager:** scope coordination, integration, release discipline, and evidence boundaries.
+- **Alex - Feature Engineering Manager:** feature readiness and exact candidate handoffs.
+- **Ted - Packaging Engineer:** cross-platform packaging readiness and release-evidence discipline.
+- **Specialist contributors:** Farsi/French localization, motion design, documentation, evidence capture, and quality assurance.
+
+Thank you to every reviewer who stopped an ambiguous statement, weak example, misleading release claim, or inaccessible design from reaching the reader.
+
+## How this manual was built
+
+The workflow manifest defines intended methodology. The workflow design explains relationships. The psychological rulebook guides audience depth, tone, and clarity but is not treated as scientific proof by itself. Current source proves implementation. Verified SVG captures prove only the visible routes and widgets they contain. Named standards and foundational publications support the decisions identified in the reference section.
+
+**Evidence promise:** a polished page does not prove a live control. Unknowns and blocked evidence remain explicit.

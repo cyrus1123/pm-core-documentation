@@ -1,0 +1,33 @@
+# Page 046 — A realistic example: Ownership and authority
+
+**Learning tier:** Tier 1
+
+A teenager can research a family phone plan, while the account holder must approve the contract.
+
+## Scenario
+
+A teenager can research a family phone plan, while the account holder must approve the contract. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Name the worker
+
+- **Action:** Step 2. name the accountable owner
+
+- **Action:** Step 3. name the approver
+
+- **Action:** Step 4. record permission limits
+
+- **Action:** Step 5. escalate decisions beyond those limits
+
+## Evidence to retain
+
+The account holder's recorded approval and the research notes show both responsibility and authority.
+
+## Common failure
+
+The most common mistake is to forget that doing the work does not automatically grant approval authority over the work. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-07

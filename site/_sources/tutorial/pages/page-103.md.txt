@@ -1,0 +1,33 @@
+# Page 103 — Use PM CORE for this decision: Turn a raw request into a trustworthy starting point
+
+**Learning tier:** Tier 2
+
+Turns an informal request into explicit questions, answers, and a candidate story that can be verified before governance begins.
+
+## Where to look
+
+Open the Onboarding area and locate Story intake and clarification. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Turns an informal request into explicit questions, answers, and a candidate story that can be verified before governance begins.
+
+- **Action:** Read the original request.
+
+- **Action:** Answer the visible clarification question.
+
+- **Action:** Check the resulting story before it is accepted.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying turn a raw request into a trustworthy starting point. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/intake.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 2.01.3.1 - Story intake and clarification: visible signal and supporting evidence
+
+![Story intake and clarification](../../_static/screenshots/intake.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:onboarding; selector:.story-question

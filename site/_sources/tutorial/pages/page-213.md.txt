@@ -1,0 +1,27 @@
+# Page 213 — Learn the essentials: Strategic outcomes
+
+**Learning tier:** Tier 3
+
+A strategic outcome is a durable change in customer, operational, financial, risk, or learning performance that matters beyond project delivery.
+
+## Definition from scratch
+
+A strategic outcome is a durable change in customer, operational, financial, risk, or learning performance that matters beyond project delivery. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It keeps executive attention on enterprise value after outputs launch. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A feature count, release date, or volume of activity is not a strategic outcome by itself. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 benefits realization. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Outcome trends, segment checks, and ownership decisions demonstrate progress.
+    - Safe next action: Define the outcome and affected population
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 benefits realization

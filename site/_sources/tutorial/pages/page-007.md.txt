@@ -1,0 +1,27 @@
+# Page 007 — Prerequisite 3: separate facts, claims, and decisions
+
+**Learning tier:** Start here
+
+A fact is a recorded observation such as an invoice amount. A claim interprets facts, such as 'the project is over budget.' A decision chooses an action, such as reducing scope. PM CORE should link them without collapsing them.
+
+## What this means
+
+A fact is a recorded observation such as an invoice amount. A claim interprets facts, such as 'the project is over budget.' A decision chooses an action, such as reducing scope. PM CORE should link them without collapsing them.
+
+## Why it matters
+
+This separation is essential when AI contributes. A model may draft a claim, but the source evidence and authorized decision remain distinct records. Fluency does not convert a claim into a fact or decision.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Label the observation and its source.
+
+- **Action:** State the interpretation separately.
+
+- **Action:** Name the person or rule that may decide.
+
+- **Action:** Keep rejected alternatives visible when they matter.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

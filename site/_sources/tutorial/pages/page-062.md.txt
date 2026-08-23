@@ -1,0 +1,33 @@
+# Page 062 — A realistic example: Change requests
+
+**Learning tier:** Tier 1
+
+After a renovation starts, the owner asks to add heated flooring and reviews cost, schedule, energy, and inspection effects first.
+
+## Scenario
+
+After a renovation starts, the owner asks to add heated flooring and reviews cost, schedule, energy, and inspection effects first. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Describe the requested difference
+
+- **Action:** Step 2. explain the reason
+
+- **Action:** Step 3. calculate effects
+
+- **Action:** Step 4. identify affected dependencies
+
+- **Action:** Step 5. approve, reject, or defer it explicitly
+
+## Evidence to retain
+
+A decision record linking the old baseline, proposed delta, analysis, and approver proves controlled change.
+
+## Common failure
+
+The most common mistake is to forget that mentioning a new preference in chat does not change the project. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-11

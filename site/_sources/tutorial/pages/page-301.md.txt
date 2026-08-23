@@ -1,0 +1,27 @@
+# Page 301 — Learn the essentials: Prove that reviewed content has not changed
+
+**Learning tier:** Tier 4
+
+A cryptographic hash maps exact bytes to a fixed-size digest used here to detect change and bind evidence to content.
+
+## Definition from scratch
+
+A cryptographic hash maps exact bytes to a fixed-size digest used here to detect change and bind evidence to content. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It makes a receipt about one candidate unusable for silently changed bytes. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A matching hash supports byte identity, not authorship, safety, or truth by itself. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to traceability, baselines, and receipts. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Independent recomputation of the same digest proves content identity within the stated boundary.
+    - Safe next action: Choose canonical bytes
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:traceability, baselines, and receipts

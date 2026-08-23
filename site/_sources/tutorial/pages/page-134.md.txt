@@ -1,0 +1,33 @@
+# Page 134 — A realistic example: Release only work that is ready and permitted
+
+**Learning tier:** Tier 2
+
+The sponsor authorizes only migration rehearsal and training preparation, not production cutover.
+
+## Scenario
+
+The sponsor authorizes only migration rehearsal and training preparation, not production cutover. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Select the baseline package
+
+- **Action:** Step 2. verify prerequisites
+
+- **Action:** Step 3. verify budget and capacity
+
+- **Action:** Step 4. record authorization limits
+
+- **Action:** Step 5. issue the execution release
+
+## Evidence to retain
+
+An authorization record bound to the baseline, scope, approver, and time proves permission.
+
+## Common failure
+
+The most common mistake is to forget that an approved baseline is necessary but not always sufficient authorization to execute today. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-09

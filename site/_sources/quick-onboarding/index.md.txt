@@ -1,0 +1,165 @@
+# PM CORE Quick Onboarding
+
+**Five pages from project registration to governed in-app reminders**
+
+This is the minimum customer path. It deliberately separates planning, review, and deployment. A built reminder queue is not running until an authorized person explicitly deploys it.
+
+## Five-step map
+
+```text
+Register -> Configure -> Clarify -> Plan -> Approve and deploy
+```
+
+## 1. Register one real project
+
+Create a trustworthy project record before asking PM CORE to plan or schedule anything.
+
+### Actions
+
+- **Open Project Administration:** Use the PM CORE navigation and choose Project Administration. Start with one project, not a portfolio import.
+- **Create the project:** Enter a plain name, accountable owner, and short description of the result the customer wants.
+- **Use a measurable outcome:** Example: reduce customer setup from 14 days to 5 while preserving review and privacy controls.
+- **Save before planning:** Confirm that the project appears in the project list with the right owner and source before continuing.
+
+### Concrete example
+
+- Name: Customer Onboarding Pilot
+- Owner: Cyrus
+- Outcome: onboard five pilot customers safely
+- Limit: 42 days and 10 team-hours per week
+
+### Diagram - Project registration creates identity - not execution authority
+
+```text
+Raw request -> Named owner -> Project record -> Ready to configure
+```
+
+**Continue only when:** The project has a unique record, accountable owner, measurable outcome, and explicit limits. No reminder is running yet.
+
+**Stop and check:** Do not paste secrets, customer records, passwords, or production credentials into the story.
+
+**Source boundary:** Project Administration API and native UI project-creation contract
+
+## 2. Configure safe planning defaults
+
+Tell PM CORE who plans the work, which clock applies, how often reminders may run, and where human review is mandatory.
+
+### Actions
+
+- **Confirm the agent:** Keep the configured PM CORE agent visible. Change the planning model only when your organization has approved the cost and capability.
+- **Set the project time zone:** Use the customer's operating time zone. The reference environment uses America/Toronto.
+- **Choose a reminder interval:** Start with 15 minutes for a demonstration; use a realistic interval before customer operation.
+- **Keep human review on:** Require human review so planning and deployment cannot silently become authorization.
+
+### Concrete example
+
+- Agent: R7
+- Time zone: America/Toronto
+- Reminder interval: 15 minutes
+- Human review: required
+
+### Diagram - Four settings form the deployment safety gate
+
+```text
+Owner -> Time zone -> Interval -> Human review -> Safe defaults
+```
+
+**Continue only when:** The saved configuration shows the intended agent, time zone, interval, and review rule. Slack remains optional and disconnected unless separately configured.
+
+**Stop and check:** A short interval is useful for a local demo, but noisy reminders damage trust. Choose the customer cadence deliberately.
+
+**Source boundary:** Project configuration schema and native API journey
+
+## 3. Turn the request into a verified story
+
+Give PM CORE enough concrete context to identify gaps before it creates tasks and dependencies.
+
+### Actions
+
+- **Write the story:** State the result, deadline, capacity, constraints, affected people, and evidence that will prove success.
+- **Submit the story iteration:** Save the story in the project. PM CORE records each iteration instead of silently replacing the original request.
+- **Run Examine Story:** Use the exact Examine Story action to receive gaps, conflicts, and clarification questions.
+- **Answer until ready:** Add bounded answers and rerun the examination until readiness and coverage are complete.
+
+### Concrete example
+
+- Result: local-first customer portal
+- Window: next 42 days
+- Capacity: 10 hours each week
+- Proof: reviewed acceptance evidence
+
+### Diagram - Clarification is a controlled loop, not an AI guess
+
+```text
+Story -> Gap check -> Questions -> Answers -> Ready story
+```
+
+**Continue only when:** The latest story assessment is ready, required questions are answered, and the story can be traced to the customer's actual goal and limits.
+
+**Stop and check:** If the assessment still shows a gap, do not compensate with vague assumptions. Ask the customer and record the answer.
+
+**Source boundary:** Verified intake workflow, story-iteration API, and Examine Story action
+
+## 4. Create the plan and inspect the reminder queue
+
+Build a dependency-safe task graph, then compile reminders from that exact graph without starting delivery.
+
+### Actions
+
+- **Run Create DAG:** Create the governed task graph only after the story is ready. Review tasks, owners, durations, and dependency order.
+- **Inspect feasibility:** Look for cycles, missing owners, impossible dates, or several tasks competing for the same capacity.
+- **Run Build Reminder Queue:** Compile reminder text and timing from the current DAG. This action prepares delivery but does not authorize it.
+- **Review every reminder:** Check the linked task, message, sequence, interval, time zone, and expected next action.
+
+### Concrete example
+
+- Task: interview two pilot customers
+- Depends on: approved interview script
+- Reminder: conduct interview and attach notes
+- Queue state: built, not deployed
+
+### Diagram - The queue must stay bound to the reviewed DAG
+
+```text
+Verified story -> Tasks -> Dependencies -> DAG ready -> Queue built
+```
+
+**Continue only when:** The DAG status is ready, tasks are understandable, and the reminder queue exists in a non-running state that still requires deployment approval.
+
+**Stop and check:** Building the queue is not deployment. If the plan changes, rebuild and review the queue before approving it.
+
+**Source boundary:** Create DAG and Build Reminder Queue workflow contracts
+
+## 5. Approve, deploy, and verify the reminders
+
+Activate only the reviewed queue, prove that it is running, and keep feedback connected to the task that caused the reminder.
+
+### Actions
+
+- **Review the final gate:** Confirm the queue, interval, time zone, delivery channel, source DAG, and responsible approver.
+- **Run Deploy Reminder Queue:** Explicitly confirm approval when human review is required. PM CORE must reject an unapproved deployment.
+- **Verify the running state:** Require queue status running, delivery channel in_app, and a valid next-due time. Check the workflow run reached 100 percent.
+- **Close the loop:** When a reminder arrives, complete, snooze, or record a missed task with evidence. Use that feedback for a reviewed adaptation - never silent self-approval.
+
+### Concrete example
+
+- Approval: confirmed by authorized reviewer
+- Queue status: running
+- Delivery channel: in_app
+- Evidence: run log plus reminder feedback
+
+### Diagram - Deployment is a governed loop with observable evidence
+
+```text
+Approve -> Deploy -> Deliver -> Feedback -> Reviewed change
+```
+
+**Continue only when:** The queue is running, the next reminder is scheduled, delivery remains in-app unless another provider is verified, and feedback can be traced to its task and reminder.
+
+**Stop and check:** Running in-app reminders do not prove external email, Slack, push, or cloud delivery. Connect and test each provider separately before claiming it.
+
+**Source boundary:** Deploy Reminder Queue, reminder scheduler, and feedback-correlation contracts
+
+## Honest deployment boundary
+
+The five-page path activates PM CORE's restart-safe in-app reminder queue. External email, Slack, push, cloud, or device delivery must be connected, authorized, and tested separately before anyone claims those channels are operational.

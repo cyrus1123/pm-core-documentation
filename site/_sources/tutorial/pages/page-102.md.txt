@@ -1,0 +1,33 @@
+# Page 102 — A realistic example: Turn a raw request into a trustworthy starting point
+
+**Learning tier:** Tier 2
+
+A clinic asks for 'faster onboarding'; the PM records the requester, affected staff, current 14-day cycle, desired result, constraints, and source interview.
+
+## Scenario
+
+A clinic asks for 'faster onboarding'; the PM records the requester, affected staff, current 14-day cycle, desired result, constraints, and source interview. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Capture the raw request
+
+- **Action:** Step 2. normalize identity and timestamps
+
+- **Action:** Step 3. ask bounded clarifying questions
+
+- **Action:** Step 4. attach source evidence
+
+- **Action:** Step 5. obtain story verification
+
+## Evidence to retain
+
+A canonical story linked to the raw request and verifier decision is the exit evidence.
+
+## Common failure
+
+The most common mistake is to forget that a polished summary is not verified when it cannot be traced to the original request. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-01

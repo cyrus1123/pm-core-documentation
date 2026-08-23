@@ -1,0 +1,33 @@
+# Page 190 — A realistic example: Turn repeated evidence into a reviewable improvement idea
+
+**Learning tier:** Tier 2
+
+After 40 rehearsals, the system proposes an early checksum step because it consistently predicts later failures.
+
+## Scenario
+
+After 40 rehearsals, the system proposes an early checksum step because it consistently predicts later failures. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define the pattern
+
+- **Action:** Step 2. check sample quality
+
+- **Action:** Step 3. estimate value and risk
+
+- **Action:** Step 4. produce a bounded proposal
+
+- **Action:** Step 5. route it through normal review
+
+## Evidence to retain
+
+Execution history and a reviewed proposal support the learning claim.
+
+## Common failure
+
+The most common mistake is to forget that a correlation or one successful run is not sufficient evidence. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-23

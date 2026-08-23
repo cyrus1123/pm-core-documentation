@@ -1,0 +1,27 @@
+# Page 353 — Learn the essentials: Find the approved procedures people may reuse
+
+**Learning tier:** Tier 4
+
+The Skill Registry stores governed skill identities, immutable versions, lifecycle state, trust metadata, and discovery relationships.
+
+## Definition from scratch
+
+The Skill Registry stores governed skill identities, immutable versions, lifecycle state, trust metadata, and discovery relationships. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It provides one authoritative source for what exists and which versions may be considered. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Presence in the registry does not equal trust or execution authorization. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill_registry and governance service. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Registry integrity and forbidden direct-write tests support authority.
+    - Safe next action: Validate registry writes through governance
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill_registry and governance service

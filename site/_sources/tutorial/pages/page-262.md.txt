@@ -1,0 +1,33 @@
+# Page 262 — A realistic example: Use AI advice without confusing confidence with proof
+
+**Learning tier:** Tier 3
+
+An AI drafts a vendor-risk summary; a reviewer checks cited contracts and incidents before any risk rating affects procurement.
+
+## Scenario
+
+An AI drafts a vendor-risk summary; a reviewer checks cited contracts and incidents before any risk rating affects procurement. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define permitted role
+
+- **Action:** Step 2. require sources
+
+- **Action:** Step 3. test claim support
+
+- **Action:** Step 4. route decisions to authority
+
+- **Action:** Step 5. monitor errors and revoke trust when needed
+
+## Evidence to retain
+
+Source mappings, review outcomes, and execution gates support trustworthy use.
+
+## Common failure
+
+The most common mistake is to forget that model confidence is not proof, and stored output is not permission to execute. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-16

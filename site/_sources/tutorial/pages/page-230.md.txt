@@ -1,0 +1,33 @@
+# Page 230 — A realistic example: Scenario planning
+
+**Learning tier:** Tier 3
+
+Leaders model normal growth, a funding cut, and a cyber interruption, then identify which portfolio moves survive all three.
+
+## Scenario
+
+Leaders model normal growth, a funding cut, and a cyber interruption, then identify which portfolio moves survive all three. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Choose material uncertainties
+
+- **Action:** Step 2. build internally consistent scenarios
+
+- **Action:** Step 3. model outcome and capacity effects
+
+- **Action:** Step 4. identify triggers
+
+- **Action:** Step 5. pre-authorize bounded responses
+
+## Evidence to retain
+
+Assumptions, model outputs, triggers, and decisions support the scenario plan.
+
+## Common failure
+
+The most common mistake is to forget that a high, medium, and low number without different causes or responses is not a useful scenario set. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-08

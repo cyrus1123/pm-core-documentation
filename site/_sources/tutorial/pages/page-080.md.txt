@@ -1,0 +1,31 @@
+# Page 080 — Try it yourself: Reminders with context
+
+**Learning tier:** Tier 1
+
+Revisit this scenario with one important assumption changed: A medication refill reminder names the prescription, remaining days, pharmacy step, and confirmation needed.
+
+## Your challenge
+
+Start with this case: A medication refill reminder names the prescription, remaining days, pharmacy step, and confirmation needed. Now change one assumption-deadline, budget, authority, evidence quality, or capacity-and explain which PM CORE record or transition must change.
+
+## Questions
+
+Answer in plain language first. Add formal vocabulary only when it makes the decision more precise.
+
+- **Action:** Explain reminders with context without using the phrase 'because the system says so.'
+
+- **Action:** Which source would you inspect before making the next tier 1 decision?
+
+- **Action:** What would make the current evidence insufficient or stale?
+
+- **Action:** Who may approve or authorize the next consequential step?
+
+## Model answer
+
+A sound answer begins with this definition: A useful reminder says what needs attention, why it matters, when it is due, and what to do next. It follows the controlled actions, identifies the authorized decision maker, and retains this proof: Delivery and response records show what happened without pretending the reminder caused completion.
+
+## Transfer to your own project
+
+Write one sentence naming the result, one sentence naming the evidence, and one sentence naming the next authorized transition. If any sentence is impossible, that gap is the next research or governance task.
+
+**Source references:** workflow_manifest; psychological_standard; practice:tier-1-15

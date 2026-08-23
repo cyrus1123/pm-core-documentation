@@ -1,0 +1,33 @@
+# Page 342 — A realistic example: Describe a reusable procedure clearly
+
+**Learning tier:** Tier 4
+
+A 'validate CSV import' definition records purpose, owner, input/output contracts, discoverability, and governance class.
+
+## Scenario
+
+A 'validate CSV import' definition records purpose, owner, input/output contracts, discoverability, and governance class. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Assign immutable ID
+
+- **Action:** Step 2. define purpose and scope
+
+- **Action:** Step 3. name owner
+
+- **Action:** Step 4. define discovery metadata
+
+- **Action:** Step 5. prohibit execution at definition level
+
+## Evidence to retain
+
+Registry schema and version references prove the separation.
+
+## Common failure
+
+The most common mistake is to forget that a function name or prompt file alone is not a complete governed skill definition. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-16

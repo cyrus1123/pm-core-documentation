@@ -1,0 +1,33 @@
+# Page 142 — A realistic example: Keep a trustworthy history of what changed
+
+**Learning tier:** Tier 2
+
+The portal's approval, authorization, pause, correction, and acceptance are retained as separate events while the dashboard shows only the current state.
+
+## Scenario
+
+The portal's approval, authorization, pause, correction, and acceptance are retained as separate events while the dashboard shows only the current state. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define event schema
+
+- **Action:** Step 2. append with identity and time
+
+- **Action:** Step 3. validate ordering
+
+- **Action:** Step 4. rebuild projections
+
+- **Action:** Step 5. compare projection fingerprints
+
+## Evidence to retain
+
+A reproducible projection and intact event chain prove history consistency.
+
+## Common failure
+
+The most common mistake is to forget that a mutable current row alone cannot explain earlier decisions. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-11

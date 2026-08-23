@@ -1,0 +1,33 @@
+# Page 206 — A realistic example: Investment hypothesis
+
+**Learning tier:** Tier 3
+
+Leaders hypothesize that digital intake will cut administrative cycle time by 60 percent without increasing privacy incidents.
+
+## Scenario
+
+Leaders hypothesize that digital intake will cut administrative cycle time by 60 percent without increasing privacy incidents. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Name the problem and baseline
+
+- **Action:** Step 2. explain the causal mechanism
+
+- **Action:** Step 3. quantify the target and uncertainty
+
+- **Action:** Step 4. name the benefit owner
+
+- **Action:** Step 5. set falsification and review conditions
+
+## Evidence to retain
+
+Baseline data, assumptions, target measures, and later outcome evidence show whether the hypothesis survived.
+
+## Common failure
+
+The most common mistake is to forget that a business case is not credible when benefits have no mechanism, baseline, owner, or measurement date. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-02

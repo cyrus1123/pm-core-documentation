@@ -1,0 +1,33 @@
+# Page 278 — A realistic example: Closure and institutional memory
+
+**Learning tier:** Tier 3
+
+Leadership closes the portal project after acceptance, supplier settlement, resilience handoff, benefit ownership, and approved learning proposals.
+
+## Scenario
+
+Leadership closes the portal project after acceptance, supplier settlement, resilience handoff, benefit ownership, and approved learning proposals. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Review acceptance
+
+- **Action:** Step 2. reconcile commitments
+
+- **Action:** Step 3. transfer residual risk
+
+- **Action:** Step 4. preserve evidence and lessons
+
+- **Action:** Step 5. authorize closure and future reviews
+
+## Evidence to retain
+
+The closure decision and linked owners provide durable institutional memory.
+
+## Common failure
+
+The most common mistake is to forget that an executive launch announcement does not close legal, financial, operational, or benefit obligations. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-20

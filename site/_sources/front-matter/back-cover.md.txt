@@ -1,0 +1,10 @@
+# Plan with clarity. Deliver with evidence.
+
+PM CORE helps people move from a real goal to traceable work, safe decisions, and governed reminders.
+
+- **Tier 1:** understand and start.
+- **Tier 2:** plan and control.
+- **Tier 3:** govern and scale.
+- **Tier 4:** engineer and prove.
+
+**End of manual - version 1.6.0**

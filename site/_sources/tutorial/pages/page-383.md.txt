@@ -1,0 +1,25 @@
+# Page 383 — WF1 reference: intake and verification
+
+**Learning tier:** Reference
+
+WF1 accepts raw input and produces a verified canonical story. It preserves source identity, asks bounded clarifying questions, validates schema and grounding, and prevents an attractive summary from outrunning its evidence.
+
+## Reference
+
+WF1 accepts raw input and produces a verified canonical story. It preserves source identity, asks bounded clarifying questions, validates schema and grounding, and prevents an attractive summary from outrunning its evidence.
+
+## How to use it
+
+Use WF1 when a request arrives through chat, a form, a document, or a person. Its exit is not an approved project; it is an input trustworthy enough for governance to consider.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Trigger: raw input.
+
+- **Action:** Exit: verified canonical story.
+
+- **Action:** Key failure: ungrounded or ambiguous intent.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

@@ -1,0 +1,27 @@
+# Page 057 — Learn the essentials: The baseline
+
+**Learning tier:** Tier 1
+
+A baseline is the approved version of the plan used for comparison and control.
+
+## Definition from scratch
+
+A baseline is the approved version of the plan used for comparison and control. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It gives everyone the same reference for scope, schedule, cost, and expected result. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A baseline is not today's best guess and must not change silently when reality changes. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to approved baseline, immutability, and change firewall. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The signed plan and its fingerprint identify the exact comparison point.
+    - Safe next action: Freeze the approved plan
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:approved baseline, immutability, and change firewall

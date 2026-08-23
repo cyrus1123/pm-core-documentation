@@ -1,0 +1,27 @@
+# Page 053 — Learn the essentials: Approval
+
+**Learning tier:** Tier 1
+
+Approval is an explicit decision by a person or rule that has authority for that decision.
+
+## Definition from scratch
+
+Approval is an explicit decision by a person or rule that has authority for that decision. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It creates a clear boundary between a candidate idea and work that may proceed. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Silence, a draft, or an AI suggestion is not approval. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to governance, authorization, and immutable versions. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A decision record linked to the exact itinerary proves what was approved.
+    - Safe next action: Present the exact candidate
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:governance, authorization, and immutable versions

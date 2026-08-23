@@ -1,0 +1,33 @@
+# Page 122 — A realistic example: Find the work chain that controls the finish date
+
+**Learning tier:** Tier 2
+
+Validation, rehearsal, correction, and cutover form a 31-day path, while training preparation has six days of float.
+
+## Scenario
+
+Validation, rehearsal, correction, and cutover form a 31-day path, while training preparation has six days of float. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Estimate durations
+
+- **Action:** Step 2. forward-pass early dates
+
+- **Action:** Step 3. backward-pass late dates
+
+- **Action:** Step 4. calculate float
+
+- **Action:** Step 5. protect and monitor zero-float work
+
+## Evidence to retain
+
+A dated network calculation and variance history support the critical-path claim.
+
+## Common failure
+
+The most common mistake is to forget that critical does not mean politically important; noncritical work can still be high risk or high value. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-06

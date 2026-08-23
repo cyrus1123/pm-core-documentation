@@ -1,0 +1,27 @@
+# Page 265 — Learn the essentials: Learning as an investment
+
+**Learning tier:** Tier 3
+
+Organizational learning converts repeated evidence into improved capability through governed proposals, testing, adoption, and measurement.
+
+## Definition from scratch
+
+Organizational learning converts repeated evidence into improved capability through governed proposals, testing, adoption, and measurement. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Treating learning as an investment makes cost, risk, reuse, and benefit explicit. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Collecting lessons in a document does not prove behavior or outcomes changed. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill worthiness and lifecycle. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Execution evidence and benefit measures show whether learning paid off.
+    - Safe next action: Identify repeated need
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill worthiness and lifecycle

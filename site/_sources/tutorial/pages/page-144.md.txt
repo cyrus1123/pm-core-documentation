@@ -1,0 +1,31 @@
+# Page 144 — Try it yourself: Keep a trustworthy history of what changed
+
+**Learning tier:** Tier 2
+
+Revisit this scenario with one important assumption changed: The portal's approval, authorization, pause, correction, and acceptance are retained as separate events while the dashboard shows only the current state.
+
+## Your challenge
+
+Start with this case: The portal's approval, authorization, pause, correction, and acceptance are retained as separate events while the dashboard shows only the current state. Now change one assumption-deadline, budget, authority, evidence quality, or capacity-and explain which PM CORE record or transition must change.
+
+## Questions
+
+Answer in plain language first. Add formal vocabulary only when it makes the decision more precise.
+
+- **Action:** Explain keep a trustworthy history of what changed without using the phrase 'because the system says so.'
+
+- **Action:** Which source would you inspect before making the next tier 2 decision?
+
+- **Action:** What would make the current evidence insufficient or stale?
+
+- **Action:** Who may approve or authorize the next consequential step?
+
+## Model answer
+
+A sound answer begins with this definition: Event-sourced traceability keeps the authoritative history as append-only events and rebuilds current views from them. It follows the controlled actions, identifies the authorized decision maker, and retains this proof: A reproducible projection and intact event chain prove history consistency.
+
+## Transfer to your own project
+
+Write one sentence naming the result, one sentence naming the evidence, and one sentence naming the next authorized transition. If any sentence is impossible, that gap is the next research or governance task.
+
+**Source references:** workflow_manifest; psychological_standard; practice:tier-2-11

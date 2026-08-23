@@ -1,0 +1,33 @@
+# Page 158 — A realistic example: Limit active work so teams can finish
+
+**Learning tier:** Tier 2
+
+The review column is limited to three stories because one privacy reviewer cannot examine ten simultaneously.
+
+## Scenario
+
+The review column is limited to three stories because one privacy reviewer cannot examine ten simultaneously. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define states
+
+- **Action:** Step 2. set evidence-based limits
+
+- **Action:** Step 3. pull only when capacity exists
+
+- **Action:** Step 4. measure aging and throughput
+
+- **Action:** Step 5. improve the bottleneck
+
+## Evidence to retain
+
+Board history and aging metrics show whether the policy improved flow.
+
+## Common failure
+
+The most common mistake is to forget that a crowded board is not evidence of productivity. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-15

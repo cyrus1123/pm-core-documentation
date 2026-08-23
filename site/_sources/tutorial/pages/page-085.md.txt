@@ -1,0 +1,27 @@
+# Page 085 — Learn the essentials: Reusable procedures
+
+**Learning tier:** Tier 1
+
+A reusable procedure is a tested way of doing repeated work, including limits, checks, failures, and recovery.
+
+## Definition from scratch
+
+A reusable procedure is a tested way of doing repeated work, including limits, checks, failures, and recovery. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It saves time without pretending every situation is identical. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A copied checklist is not automatically a trusted or authorized procedure. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to SkillDefinition, SkillVersion, proposal, and runtime. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: Execution records and outcome evidence support whether the procedure deserves reuse.
+    - Safe next action: Find an existing procedure
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:SkillDefinition, SkillVersion, proposal, and runtime

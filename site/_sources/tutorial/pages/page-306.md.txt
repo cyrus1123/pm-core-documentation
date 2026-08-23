@@ -1,0 +1,33 @@
+# Page 306 — A realistic example: Prevent an older update from overwriting newer work
+
+**Learning tier:** Tier 4
+
+A reservation request expects ledger version 42; if another transaction commits version 43 first, the stale request is rejected and retried from new state.
+
+## Scenario
+
+A reservation request expects ledger version 42; if another transaction commits version 43 first, the stale request is rejected and retried from new state. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Read version and content
+
+- **Action:** Step 2. compute candidate
+
+- **Action:** Step 3. submit expected version
+
+- **Action:** Step 4. commit atomically
+
+- **Action:** Step 5. on conflict reload and recompute
+
+## Evidence to retain
+
+Version-conflict tests and transaction logs demonstrate stale-write rejection.
+
+## Common failure
+
+The most common mistake is to forget that last-write-wins is not safe concurrency control for governed records. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-07

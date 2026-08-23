@@ -1,0 +1,33 @@
+# Page 302 — A realistic example: Prove that reviewed content has not changed
+
+**Learning tier:** Tier 4
+
+A review receipt binds the candidate commit, tree, manifest, test definition, and output hashes.
+
+## Scenario
+
+A review receipt binds the candidate commit, tree, manifest, test definition, and output hashes. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Choose canonical bytes
+
+- **Action:** Step 2. compute with a declared algorithm
+
+- **Action:** Step 3. store context and digest
+
+- **Action:** Step 4. compare before authority use
+
+- **Action:** Step 5. fail closed on mismatch
+
+## Evidence to retain
+
+Independent recomputation of the same digest proves content identity within the stated boundary.
+
+## Common failure
+
+The most common mistake is to forget that a matching hash supports byte identity, not authorship, safety, or truth by itself. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-06

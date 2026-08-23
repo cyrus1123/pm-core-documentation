@@ -1,0 +1,37 @@
+# PM CORE Documentation
+
+<div class="pm-hero">
+  <p><strong>From a project idea to governed reminders</strong></p>
+  <p>A searchable, responsive web edition of the complete PM CORE tutorial.</p>
+</div>
+
+Choose the shortest path that answers the decision in front of you. The five-step onboarding gets one project safely to in-app reminder deployment. The complete tutorial explains every concept, workflow, evidence boundary, widget, and engineering contract in depth.
+
+<div class="pm-grid">
+  <div class="pm-card"><h3>Start a project</h3><p>Register, configure, clarify, plan, approve, and verify one real project.</p></div>
+  <div class="pm-card"><h3>Learn by tier</h3><p>Move from everyday project control to delivery, portfolio leadership, and exact engineering contracts.</p></div>
+  <div class="pm-card"><h3>See the application</h3><p>Use the verified SVG evidence records embedded beside the topics they support.</p></div>
+  <div class="pm-card"><h3>Find an answer</h3><p>Use full-text search, the page index, previous/next links, or the source and standards reference.</p></div>
+</div>
+
+## Recommended paths
+
+- **New customer:** begin with [Quick onboarding](quick-onboarding/index.md).
+- **Project contributor:** begin with [Tier 1](tutorial/tier-1/index.md).
+- **Delivery manager:** begin with [Tier 2](tutorial/tier-2/index.md).
+- **Executive or portfolio lead:** begin with [Tier 3](tutorial/tier-3/index.md).
+- **Engineer, tester, auditor, or operator:** begin with [Tier 4](tutorial/tier-4/index.md).
+- **Need one exact fact:** use the search box or [Reference](tutorial/reference/index.md).
+
+```{toctree}
+:maxdepth: 2
+:caption: PM CORE
+:hidden:
+
+front-matter/cover
+front-matter/acknowledgments
+quick-onboarding/index
+tutorial/index
+downloads
+front-matter/back-cover
+```

@@ -1,0 +1,33 @@
+# Page 370 — A realistic example: Combine proven procedures before creating another
+
+**Learning tier:** Tier 4
+
+An import flow composes file validation, schema mapping, preview, authorization, and commit skills.
+
+## Scenario
+
+An import flow composes file validation, schema mapping, preview, authorization, and commit skills. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Discover candidates
+
+- **Action:** Step 2. compare contracts and trust
+
+- **Action:** Step 3. define orchestration and compensation
+
+- **Action:** Step 4. validate combined permissions
+
+- **Action:** Step 5. test partial failure
+
+## Evidence to retain
+
+Composition tests and component-version receipts support reuse.
+
+## Common failure
+
+The most common mistake is to forget that composition is unsafe when permissions, failure semantics, or data contracts are incompatible. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-23

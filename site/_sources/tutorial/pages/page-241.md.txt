@@ -1,0 +1,27 @@
+# Page 241 — Learn the essentials: Executive scorecards
+
+**Learning tier:** Tier 3
+
+An executive scorecard combines a small set of outcome, delivery, risk, financial, and capability measures with definitions and decision thresholds.
+
+## Definition from scratch
+
+An executive scorecard combines a small set of outcome, delivery, risk, financial, and capability measures with definitions and decision thresholds. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It supports action without forcing leaders to read every operational event. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A wall of green tiles can hide deteriorating evidence, uncertainty, or distributional harm. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to telemetry, portfolio, and user oversight. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Metric lineage and decision history make the scorecard accountable.
+    - Safe next action: Select decision-linked metrics
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:telemetry, portfolio, and user oversight

@@ -1,0 +1,27 @@
+# Page 109 — Learn the essentials: Define what must be delivered and how success will be judged
+
+**Learning tier:** Tier 2
+
+A requirement states a needed capability or constraint; an acceptance criterion states how a reviewer will decide whether it is satisfied.
+
+## Definition from scratch
+
+A requirement states a needed capability or constraint; an acceptance criterion states how a reviewer will decide whether it is satisfied. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+Separating need from proof reduces disputes at handoff. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A feature title such as 'better search' is neither a complete requirement nor a test. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF3 scope, requirements, and work model. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A traceability link from source need to requirement, test, and result supports acceptance.
+    - Safe next action: Classify functional and nonfunctional needs
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF3 scope, requirements, and work model

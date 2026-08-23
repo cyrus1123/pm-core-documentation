@@ -1,0 +1,29 @@
+# Page 398 — References for human factors, accessibility, and language
+
+**Learning tier:** Reference
+
+These sources support human-centred design, measurable usability, accessible web experiences, manageable cognitive load, and correct mixed-direction text.
+
+## Reference
+
+These sources support human-centred design, measurable usability, accessible web experiences, manageable cognitive load, and correct mixed-direction text.
+
+## How to use it
+
+Use them to test real users, tasks, assistive technologies, locales, and failure states. Visual polish alone is not evidence of usability or accessibility.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** ISO 9241-210:2019, Ergonomics of human-system interaction - Human-centred design for interactive systems. Supports: User-centred design activities and iterative evaluation. Source: https://www.iso.org/standard/77520.html
+
+- **Action:** ISO 9241-11:2018, Ergonomics of human-system interaction - Usability: Definitions and concepts. Supports: Effectiveness, efficiency, and satisfaction in a context of use. Source: https://www.iso.org/standard/63500.html
+
+- **Action:** W3C (2023). Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation. Supports: Perceivable, operable, understandable, and robust web content. Source: https://www.w3.org/TR/WCAG22/
+
+- **Action:** Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. Cognitive Science, 12(2), 257-285. Supports: Managing intrinsic and extraneous load in teaching structure. Source: https://doi.org/10.1207/s15516709cog1202_4
+
+- **Action:** Unicode Standard Annex #9, Unicode Bidirectional Algorithm, Revision 51, Unicode 17.0.0 (2025). Supports: Readable and secure mixed right-to-left and left-to-right text. Source: https://www.unicode.org/reports/tr9/
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

@@ -1,0 +1,27 @@
+# Page 117 — Learn the essentials: Show which work must happen before other work
+
+**Learning tier:** Tier 2
+
+A dependency graph represents work as nodes and required precedence relationships as directed edges.
+
+## Definition from scratch
+
+A dependency graph represents work as nodes and required precedence relationships as directed edges. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It enables cycle detection, critical-path analysis, and clear blocked-state explanations. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A visual arrow is not valid merely because tasks appear near each other. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to graph engine and WF4 DAG compiler. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A cycle-free graph with edge rationales and node ownership supports feasibility.
+    - Safe next action: Define node outputs
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:graph engine and WF4 DAG compiler

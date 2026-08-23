@@ -1,0 +1,27 @@
+# Page 217 — Learn the essentials: Risk appetite and tolerance
+
+**Learning tier:** Tier 3
+
+Risk appetite states the kinds and amount of uncertainty the organization is willing to pursue; tolerance sets measurable boundaries for a specific decision.
+
+## Definition from scratch
+
+Risk appetite states the kinds and amount of uncertainty the organization is willing to pursue; tolerance sets measurable boundaries for a specific decision. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+They allow faster decisions without turning every exception into an executive debate. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Risk appetite is not permission to ignore laws, safety rules, or non-negotiable controls. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to governance, security, and execution-time checks. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Approved statements, metrics, breaches, and escalation decisions show the control in use.
+    - Safe next action: Classify risk domains
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:governance, security, and execution-time checks

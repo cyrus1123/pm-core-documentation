@@ -1,0 +1,33 @@
+# Page 338 — A realistic example: Check AI suggestions before anyone relies on them
+
+**Learning tier:** Tier 4
+
+A suggested requirement is admitted only after source support, typed schema, human review where required, and deterministic policy checks.
+
+## Scenario
+
+A suggested requirement is admitted only after source support, typed schema, human review where required, and deterministic policy checks. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Label model origin
+
+- **Action:** Step 2. require structured output
+
+- **Action:** Step 3. validate evidence links
+
+- **Action:** Step 4. apply confidence and risk policy
+
+- **Action:** Step 5. route to review or rejection
+
+## Evidence to retain
+
+Rejected unsupported claims and accepted grounded candidates test the boundary.
+
+## Common failure
+
+The most common mistake is to forget that prompting the model to be careful is not a trust boundary. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-15

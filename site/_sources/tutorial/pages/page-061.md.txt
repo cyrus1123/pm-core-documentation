@@ -1,0 +1,27 @@
+# Page 061 — Learn the essentials: Change requests
+
+**Learning tier:** Tier 1
+
+A change request describes a proposed difference from the approved baseline and why it may be worth accepting.
+
+## Definition from scratch
+
+A change request describes a proposed difference from the approved baseline and why it may be worth accepting. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It makes the cost, delay, risk, and benefit of a new idea visible before the plan changes. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Mentioning a new preference in chat does not change the project. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF6 dynamic control and change firewall. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A decision record linking the old baseline, proposed delta, analysis, and approver proves controlled change.
+    - Safe next action: Describe the requested difference
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF6 dynamic control and change firewall

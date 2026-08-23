@@ -1,0 +1,25 @@
+# Page 393 — Evidence and status vocabulary
+
+**Learning tier:** Reference
+
+Manifest-only means a rule exists in the authority document without implementation proof. Implemented means source contains the behavior. Endpoint-verified means a server response and release identity were checked. Visually witnessed means an approved browser captured the actual cited UI.
+
+## Reference
+
+Manifest-only means a rule exists in the authority document without implementation proof. Implemented means source contains the behavior. Endpoint-verified means a server response and release identity were checked. Visually witnessed means an approved browser captured the actual cited UI.
+
+## How to use it
+
+These statuses are intentionally non-interchangeable. The current run can verify localhost health and source identity while browser security policy blocks independent widget capture. That limitation must stay visible until genuine SVG captures exist.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Never call a source diagram a live screenshot.
+
+- **Action:** Bind screenshots to route, widget, file, and hash.
+
+- **Action:** Re-capture after materially changed UI bytes.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

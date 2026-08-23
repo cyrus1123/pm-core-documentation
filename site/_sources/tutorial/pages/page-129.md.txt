@@ -1,0 +1,27 @@
+# Page 129 — Learn the essentials: Freeze the approved plan used for comparison
+
+**Learning tier:** Tier 2
+
+The approved baseline is the controlled scope, schedule, cost, and work-model version against which execution is measured.
+
+## Definition from scratch
+
+The approved baseline is the controlled scope, schedule, cost, and work-model version against which execution is measured. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It provides one comparison point for variance, change, and accountability. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A forecast is a current prediction; it does not replace the baseline unless governance approves a rebaseline. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF4 baseline compiler and core invariant 3. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: The baseline event, component hashes, and approver identity prove the exact plan.
+    - Safe next action: Complete gate checks
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF4 baseline compiler and core invariant 3

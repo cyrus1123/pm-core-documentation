@@ -1,0 +1,27 @@
+# Page 245 — Learn the essentials: Compare investments by value, return, and payback time
+
+**Learning tier:** Tier 3
+
+Net present value discounts future net cash flows to today's value; internal rate of return is the discount rate where NPV is zero; payback estimates time to recover the initial investment.
+
+## Definition from scratch
+
+Net present value discounts future net cash flows to today's value; internal rate of return is the discount rate where NPV is zero; payback estimates time to recover the initial investment. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Together they illuminate different financial aspects without replacing strategic or risk judgment. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A high IRR from a tiny project does not automatically outrank a larger positive-NPV investment. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to cost governance and benefits. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: The cash-flow model, assumptions, and sensitivity results support the financial view.
+    - Safe next action: Validate cash-flow timing
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:cost governance and benefits

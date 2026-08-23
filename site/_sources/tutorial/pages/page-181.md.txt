@@ -1,0 +1,27 @@
+# Page 181 — Learn the essentials: Find and reuse a proven procedure before creating another
+
+**Learning tier:** Tier 2
+
+Skill discovery searches the governed registry for an existing procedure that can be reused, parameterized, or composed before proposing a new one.
+
+## Definition from scratch
+
+Skill discovery searches the governed registry for an existing procedure that can be reused, parameterized, or composed before proposing a new one. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It reduces duplicate automation and conflicting versions. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Finding textually similar code is not enough; suitability includes purpose, permissions, risks, compatibility, and evidence. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill engine and reuse policy. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Search evidence and a reuse decision explain why the selected skill fits.
+    - Safe next action: Describe the need
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill engine and reuse policy

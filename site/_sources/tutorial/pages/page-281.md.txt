@@ -1,0 +1,27 @@
+# Page 281 — Learn the essentials: Show where each system responsibility begins and ends
+
+**Learning tier:** Tier 4
+
+PM CORE separates proposal, governance, storage, trust, authorization, execution, telemetry, and feedback into explicit components.
+
+## Definition from scratch
+
+PM CORE separates proposal, governance, storage, trust, authorization, execution, telemetry, and feedback into explicit components. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+Separation makes authority and failure behavior inspectable instead of hiding them in one assistant process. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A module boundary is not trustworthy unless data contracts and authority transitions are enforced at runtime. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to shared engines and trust boundary. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Interface tests and rejected unauthorized paths support the architecture claim.
+    - Safe next action: Draw component responsibilities
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:shared engines and trust boundary

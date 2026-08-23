@@ -1,0 +1,31 @@
+# Page 017 — Definition set 7: dependency, DAG, critical path, and capacity
+
+**Learning tier:** Start here
+
+A dependency is a required ordering condition. A DAG is a cycle-free dependency graph. A critical path controls the earliest finish under CPM assumptions. Capacity is the available resource that makes the schedule executable.
+
+## What this means
+
+A dependency is a required ordering condition. A DAG is a cycle-free dependency graph. A critical path controls the earliest finish under CPM assumptions. Capacity is the available resource that makes the schedule executable.
+
+## Why it matters
+
+A cycle makes the logical plan impossible. A zero-float path makes the finish sensitive. A resource overload can make a cycle-free critical-path schedule infeasible.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Validate every edge.
+
+- **Action:** Detect cycles before baseline.
+
+- **Action:** Calculate float reproducibly.
+
+- **Action:** Load the schedule with real capacity.
+
+## Figure 0.17.1.1 - Combine logical dependencies with the capacity needed to perform them
+
+> Custom vector diagram: `dependency_capacity`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

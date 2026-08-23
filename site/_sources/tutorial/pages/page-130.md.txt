@@ -1,0 +1,33 @@
+# Page 130 — A realistic example: Freeze the approved plan used for comparison
+
+**Learning tier:** Tier 2
+
+The clinic approves release 1 scope, a $74,000 cost baseline, and an October 18 finish before authorizing work.
+
+## Scenario
+
+The clinic approves release 1 scope, a $74,000 cost baseline, and an October 18 finish before authorizing work. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Complete gate checks
+
+- **Action:** Step 2. snapshot controlled components
+
+- **Action:** Step 3. record version and fingerprint
+
+- **Action:** Step 4. obtain approval
+
+- **Action:** Step 5. prohibit silent mutation
+
+## Evidence to retain
+
+The baseline event, component hashes, and approver identity prove the exact plan.
+
+## Common failure
+
+The most common mistake is to forget that a forecast is a current prediction; it does not replace the baseline unless governance approves a rebaseline. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-08

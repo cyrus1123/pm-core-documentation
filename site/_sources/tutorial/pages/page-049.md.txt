@@ -1,0 +1,27 @@
+# Page 049 — Learn the essentials: Evidence
+
+**Learning tier:** Tier 1
+
+Evidence is information that another person can inspect to decide whether a claim is supported.
+
+## Definition from scratch
+
+Evidence is information that another person can inspect to decide whether a claim is supported. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It turns 'I think it is done' into a checkable statement. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Confidence, memory, and a polished summary are not substitutes for source evidence. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to grounding, LLM trust gates, and audit traceability. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The pressure result and dated repair record are direct evidence; an enthusiastic message is not.
+    - Safe next action: State the claim
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:grounding, LLM trust gates, and audit traceability

@@ -1,0 +1,25 @@
+# Page 384 — WF2 reference: governance and definition
+
+**Learning tier:** Reference
+
+WF2 assigns project identity, purpose, sponsor, accountable roles, constraints, and governance. It converts a verified need into a governed project candidate.
+
+## Reference
+
+WF2 assigns project identity, purpose, sponsor, accountable roles, constraints, and governance. It converts a verified need into a governed project candidate.
+
+## How to use it
+
+Its authority boundary matters: defining a project does not authorize detailed delivery or real-world action. It makes the decision structure explicit for later work.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Entry: verified story.
+
+- **Action:** Exit: governed project definition.
+
+- **Action:** Key failure: missing ownership or decision authority.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

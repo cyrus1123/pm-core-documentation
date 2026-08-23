@@ -1,0 +1,33 @@
+# Page 131 — Use PM CORE for this decision: Freeze the approved plan used for comparison
+
+**Learning tier:** Tier 2
+
+Presents schedule, cost, progress, and evidence signals together so a decision is not based on one attractive number.
+
+## Where to look
+
+Open the Projects area and locate Project KPI strip. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Presents schedule, cost, progress, and evidence signals together so a decision is not based on one attractive number.
+
+- **Action:** Read the measurement date.
+
+- **Action:** Compare plan, actual, and forecast.
+
+- **Action:** Open the source evidence for an unusual value.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying freeze the approved plan used for comparison. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/kpi.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 2.08.3.1 - Project KPI strip: visible signal and supporting evidence
+
+![Project KPI strip](../../_static/screenshots/kpi.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:projects; selector:.metric-card

@@ -1,0 +1,27 @@
+# Page 225 — Learn the essentials: Maker-checker independence
+
+**Learning tier:** Tier 3
+
+Maker-checker independence requires a consequential item to be reviewed by a trusted person who did not create or schedule it.
+
+## Definition from scratch
+
+Maker-checker independence requires a consequential item to be reviewed by a trusted person who did not create or schedule it. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It reduces confirmation bias, fraud, and unnoticed error without requiring executives to inspect every line. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A second click by the original author is not independent review. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to approval roles and final deployment confirmation. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Identity, candidate fingerprint, review evidence, and approval event prove independence.
+    - Safe next action: Identify maker and checker
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:approval roles and final deployment confirmation

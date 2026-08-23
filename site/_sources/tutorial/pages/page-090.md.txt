@@ -1,0 +1,33 @@
+# Page 090 — A realistic example: Safe learning
+
+**Learning tier:** Tier 1
+
+After five grocery trips, the system notices forgotten freezer bags and proposes a checklist addition for review.
+
+## Scenario
+
+After five grocery trips, the system notices forgotten freezer bags and proposes a checklist addition for review. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Collect repeated evidence
+
+- **Action:** Step 2. state the pattern
+
+- **Action:** Step 3. estimate benefit and risk
+
+- **Action:** Step 4. submit a proposal
+
+- **Action:** Step 5. approve and version the change before use
+
+## Evidence to retain
+
+The five trip records, proposal, review, and new version show an auditable learning path.
+
+## Common failure
+
+The most common mistake is to forget that automatic pattern detection is not permission to change the live procedure. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-18

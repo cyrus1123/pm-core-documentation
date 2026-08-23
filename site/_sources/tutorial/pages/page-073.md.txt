@@ -1,0 +1,27 @@
+# Page 073 — Learn the essentials: Completion and acceptance
+
+**Learning tier:** Tier 1
+
+Completion means the agreed result exists; acceptance means the authorized person confirms it meets the agreed conditions.
+
+## Definition from scratch
+
+Completion means the agreed result exists; acceptance means the authorized person confirms it meets the agreed conditions. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+The second step protects users from receiving work that is technically finished but not useful. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A worker declaring 'done' is not the same as customer acceptance. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 acceptance, closure, and benefits. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The signed test checklist and acceptance decision prove the boundary.
+    - Safe next action: Re-read acceptance conditions
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 acceptance, closure, and benefits

@@ -1,0 +1,27 @@
+# Page 325 — Learn the essentials: Plan responsibly when duration estimates are uncertain
+
+**Learning tier:** Tier 4
+
+PERT estimates expected duration as (o + 4m + p)/6 and activity variance as ((p - o)/6)^2 using optimistic, most-likely, and pessimistic estimates.
+
+## Definition from scratch
+
+PERT estimates expected duration as (o + 4m + p)/6 and activity variance as ((p - o)/6)^2 using optimistic, most-likely, and pessimistic estimates. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It gives a simple uncertainty-aware estimate when deterministic duration is misleading. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+PERT assumptions and path aggregation must be stated; the result is not a guarantee or a substitute for real distribution data. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to planning formulas and uncertainty. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Stored inputs and reproducible formulas support the estimate.
+    - Safe next action: Define three estimates consistently
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:planning formulas and uncertainty

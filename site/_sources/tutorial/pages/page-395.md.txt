@@ -1,0 +1,29 @@
+# Page 395 — References for schedules, flow, and uncertainty
+
+**Learning tier:** Reference
+
+These seminal works support dependency ordering, critical paths, PERT estimates, and the relationship between active work, throughput, and elapsed time.
+
+## Reference
+
+These seminal works support dependency ordering, critical paths, PERT estimates, and the relationship between active work, throughput, and elapsed time.
+
+## How to use it
+
+Use the original assumptions and equations. A calculated result is evidence within a model, not permission to ignore capacity, uncertainty, or human judgment.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Kelley, J. E., Jr., and Walker, M. R. (1959). Critical-Path Planning and Scheduling. Proceedings of the Eastern Joint Computer Conference, 160-173. Supports: Critical-path planning and coordination of dependent activities. Source: https://doi.org/10.1145/1460299.1460318
+
+- **Action:** Kelley, J. E., Jr. (1961). Critical-Path Planning and Scheduling: Mathematical Basis. Operations Research, 9(3), 296-320. Supports: Mathematical basis of critical-path scheduling and time-cost analysis. Source: https://doi.org/10.1287/opre.9.3.296
+
+- **Action:** Malcolm, D. G., Roseboom, J. H., Clark, C. E., and Fazar, W. (1959). Application of a Technique for Research and Development Program Evaluation. Operations Research, 7(5), 646-669. Supports: PERT three-point duration estimates and programme uncertainty. Source: https://doi.org/10.1287/opre.7.5.646
+
+- **Action:** Kahn, A. B. (1962). Topological Sorting of Large Networks. Communications of the ACM, 5(11), 558-562. Supports: Cycle detection and deterministic ordering in dependency networks. Source: https://doi.org/10.1145/368996.369025
+
+- **Action:** Little, J. D. C. (1961). A Proof for the Queuing Formula: L = lambda W. Operations Research, 9(3), 383-387. Supports: Relationship between work in progress, throughput, and time in system. Source: https://doi.org/10.1287/opre.9.3.383
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

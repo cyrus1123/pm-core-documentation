@@ -1,0 +1,27 @@
+# Page 041 — Learn the essentials: Dependencies
+
+**Learning tier:** Tier 1
+
+A dependency means one piece of work needs another fact, decision, or result before it can safely proceed.
+
+## Definition from scratch
+
+A dependency means one piece of work needs another fact, decision, or result before it can safely proceed. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It reveals why work is waiting and prevents people from starting steps that will be thrown away. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A dependency is not an excuse; it must name the exact missing condition and owner. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to graph engine, DAG feasibility, and baseline compiler. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A visible link between the invitation task and the approved venue record proves the dependency.
+    - Safe next action: Name the blocked task
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:graph engine, DAG feasibility, and baseline compiler

@@ -1,0 +1,33 @@
+# Page 294 — A realistic example: Transfer decision power through explicit steps
+
+**Learning tier:** Tier 4
+
+WF4 emits an approved baseline candidate; WF5 receives execution authority only after an independent work-authorization event.
+
+## Scenario
+
+WF4 emits an approved baseline candidate; WF5 receives execution authority only after an independent work-authorization event. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Identify source and destination authority
+
+- **Action:** Step 2. bind artifact hash
+
+- **Action:** Step 3. validate preconditions
+
+- **Action:** Step 4. append transition receipt
+
+- **Action:** Step 5. reject stale or mismatched artifacts
+
+## Evidence to retain
+
+A receipt linking roles, artifact, guard, and time proves the transition.
+
+## Common failure
+
+The most common mistake is to forget that passing an object to another service does not grant that service authority to execute it. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-04

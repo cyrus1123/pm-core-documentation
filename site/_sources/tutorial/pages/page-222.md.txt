@@ -1,0 +1,33 @@
+# Page 222 — A realistic example: Decision rights
+
+**Learning tier:** Tier 3
+
+The CEO sponsors strategy, the CFO releases capital, the CIO owns platform risk, and an independent reviewer approves production cutover.
+
+## Scenario
+
+The CEO sponsors strategy, the CFO releases capital, the CIO owns platform risk, and an independent reviewer approves production cutover. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. List decision classes
+
+- **Action:** Step 2. assign accountable authorities
+
+- **Action:** Step 3. set thresholds and delegation
+
+- **Action:** Step 4. separate incompatible roles
+
+- **Action:** Step 5. test escalation paths
+
+## Evidence to retain
+
+The authority matrix and transition records show that decisions were made by permitted roles.
+
+## Common failure
+
+The most common mistake is to forget that a title alone does not grant every decision right. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-06

@@ -1,0 +1,27 @@
+# Page 329 — Learn the essentials: Build a schedule that respects real capacity
+
+**Learning tier:** Tier 4
+
+Resource-constrained scheduling assigns eligible tasks to time windows while enforcing precedence, calendars, capacities, and reservations.
+
+## Definition from scratch
+
+Resource-constrained scheduling assigns eligible tasks to time windows while enforcing precedence, calendars, capacities, and reservations. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It closes the gap between a logical DAG and an executable schedule. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A deterministic heuristic can be feasible without being globally optimal. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to resource capacity and C0 scheduler. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Reservation-ledger and constraint tests support feasibility.
+    - Safe next action: Build eligible set
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:resource capacity and C0 scheduler

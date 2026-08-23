@@ -1,0 +1,33 @@
+# Page 050 — A realistic example: Evidence
+
+**Learning tier:** Tier 1
+
+A contractor says a leak is repaired and provides a pressure-test result, dated photos, and the replaced-part receipt.
+
+## Scenario
+
+A contractor says a leak is repaired and provides a pressure-test result, dated photos, and the replaced-part receipt. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. State the claim
+
+- **Action:** Step 2. attach the closest source
+
+- **Action:** Step 3. record time and owner
+
+- **Action:** Step 4. check that the source actually supports the claim
+
+- **Action:** Step 5. keep contrary evidence visible
+
+## Evidence to retain
+
+The pressure result and dated repair record are direct evidence; an enthusiastic message is not.
+
+## Common failure
+
+The most common mistake is to forget that confidence, memory, and a polished summary are not substitutes for source evidence. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-08

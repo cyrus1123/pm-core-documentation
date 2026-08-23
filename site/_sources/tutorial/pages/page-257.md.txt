@@ -1,0 +1,27 @@
+# Page 257 — Learn the essentials: Operational resilience
+
+**Learning tier:** Tier 3
+
+Operational resilience is the ability to keep critical outcomes within acceptable impact tolerances during disruption and recover safely.
+
+## Definition from scratch
+
+Operational resilience is the ability to keep critical outcomes within acceptable impact tolerances during disruption and recover safely. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It connects continuity, technology recovery, suppliers, people, and customer obligations. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A backup file alone does not prove the service can recover. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to recovery, fallout, and observability. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Exercise results and recovered service evidence demonstrate resilience.
+    - Safe next action: Identify critical services
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:recovery, fallout, and observability

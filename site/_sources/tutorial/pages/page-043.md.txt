@@ -1,0 +1,33 @@
+# Page 043 — Use PM CORE for this decision: Dependencies
+
+**Learning tier:** Tier 1
+
+Shows a project as connected tasks and phases, including the work that blocks a later result.
+
+## Where to look
+
+Open the Projects area and locate Mission task and dependency view. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Shows a project as connected tasks and phases, including the work that blocks a later result.
+
+- **Action:** Find the desired deliverable.
+
+- **Action:** Trace its incoming dependencies.
+
+- **Action:** Check the owner and state of the current blocker.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying dependencies. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/dag.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 1.06.3.1 - Mission task and dependency view: visible signal and supporting evidence
+
+![Mission task and dependency view](../../_static/screenshots/dag.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:projects; selector:.mission-task

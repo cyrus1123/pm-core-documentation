@@ -1,0 +1,33 @@
+# Page 067 — Use PM CORE for this decision: Risk
+
+**Learning tier:** Tier 1
+
+Shows the condition of the whole project portfolio and lets a user move from a summary signal to supporting project evidence.
+
+## Where to look
+
+Open the Portfolio area and locate Portfolio health ecosystem. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Shows the condition of the whole project portfolio and lets a user move from a summary signal to supporting project evidence.
+
+- **Action:** Read the overall health label.
+
+- **Action:** Inspect the contributing projects.
+
+- **Action:** Open the evidence or KPI detail before acting.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying risk. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/portfolio.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 1.12.3.1 - Portfolio health ecosystem: visible signal and supporting evidence
+
+![Portfolio health ecosystem](../../_static/screenshots/portfolio.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:portfolio; selector:.portfolio-health-ecosystem

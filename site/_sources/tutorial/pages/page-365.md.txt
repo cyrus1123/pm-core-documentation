@@ -1,0 +1,27 @@
+# Page 365 — Learn the essentials: Decide whether a repeated method deserves to become reusable
+
+**Learning tier:** Tier 4
+
+Worthiness evaluates whether a proposed skill creates reusable value beyond existing capabilities while accounting for reliability, evidence, cost, and risk.
+
+## Definition from scratch
+
+Worthiness evaluates whether a proposed skill creates reusable value beyond existing capabilities while accounting for reliability, evidence, cost, and risk. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It limits registry sprawl and directs validation effort to meaningful capabilities. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A numeric score should not hide hard safety failures or become self-approval. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill worthiness gate. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Scoring inputs and a review decision make the result inspectable.
+    - Safe next action: Measure demand
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill worthiness gate

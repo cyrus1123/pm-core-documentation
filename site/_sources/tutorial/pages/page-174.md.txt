@@ -1,0 +1,33 @@
+# Page 174 — A realistic example: Acceptance and closure
+
+**Learning tier:** Tier 2
+
+The clinic accepts the portal, transfers support ownership, closes vendor commitments, and records residual improvement work.
+
+## Scenario
+
+The clinic accepts the portal, transfers support ownership, closes vendor commitments, and records residual improvement work. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Run acceptance tests
+
+- **Action:** Step 2. resolve or accept exceptions
+
+- **Action:** Step 3. transfer operations
+
+- **Action:** Step 4. reconcile finance and records
+
+- **Action:** Step 5. approve closure
+
+## Evidence to retain
+
+Acceptance decisions and a closure checklist demonstrate completion.
+
+## Common failure
+
+The most common mistake is to forget that production availability alone is not closure. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-19

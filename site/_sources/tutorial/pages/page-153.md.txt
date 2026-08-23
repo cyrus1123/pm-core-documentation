@@ -1,0 +1,27 @@
+# Page 153 — Learn the essentials: See whether spending is above or below the plan
+
+**Learning tier:** Tier 2
+
+Cost variance compares earned value with actual cost: CV = EV - AC.
+
+## Definition from scratch
+
+Cost variance compares earned value with actual cost: CV = EV - AC. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It shows whether the project received more or less accepted value than it paid for. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Spending below budget is not favorable if the corresponding work was not delivered. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to cost governance and EVM. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Invoice data, accepted work, and a reconciled calculation provide proof.
+    - Safe next action: Confirm EV and AC use the same scope and date
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:cost governance and EVM

@@ -1,0 +1,29 @@
+# Page 396 — References for decisions, risk, and controlled change
+
+**Learning tier:** Reference
+
+These sources support structured risk work, baselines, configuration control, measured variation, and disciplined decisions under uncertainty.
+
+## Reference
+
+These sources support structured risk work, baselines, configuration control, measured variation, and disciplined decisions under uncertainty.
+
+## How to use it
+
+Choose a technique that matches the decision and evidence. Never use a score or model to hide missing data, unclear authority, or the cost of error.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** ISO 31000:2018, Risk management - Guidelines. Supports: Risk principles, framework, process, monitoring, and communication. Source: https://www.iso.org/standard/65694.html
+
+- **Action:** IEC 31010:2019, Risk management - Risk assessment techniques. Supports: Structured selection and use of risk-assessment techniques. Source: https://www.iso.org/standard/72140.html
+
+- **Action:** ISO 10007:2017, Quality management - Guidelines for configuration management. Supports: Baselines, configuration identity, change status, and audit. Source: https://www.iso.org/standard/70400.html
+
+- **Action:** Shewhart, W. A. (1931). Economic Control of Quality of Manufactured Product. D. Van Nostrand. Supports: Measured process variation and feedback-based quality control. Source: https://archive.org/details/economiccontrolo00shew
+
+- **Action:** Kahneman, D., and Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263-291. Supports: Human decision bias under gains, losses, and uncertainty. Source: https://doi.org/10.2307/1914185
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

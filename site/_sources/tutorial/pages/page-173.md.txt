@@ -1,0 +1,27 @@
+# Page 173 — Learn the essentials: Acceptance and closure
+
+**Learning tier:** Tier 2
+
+Acceptance confirms deliverables meet agreed criteria; closure reconciles records, transfers ownership, archives evidence, and ends project authority.
+
+## Definition from scratch
+
+Acceptance confirms deliverables meet agreed criteria; closure reconciles records, transfers ownership, archives evidence, and ends project authority. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It prevents unfinished obligations from being hidden by a celebratory launch. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Production availability alone is not closure. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 acceptance and closure. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Acceptance decisions and a closure checklist demonstrate completion.
+    - Safe next action: Run acceptance tests
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 acceptance and closure

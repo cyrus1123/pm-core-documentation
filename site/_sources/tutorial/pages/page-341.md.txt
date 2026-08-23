@@ -1,0 +1,27 @@
+# Page 341 — Learn the essentials: Describe a reusable procedure clearly
+
+**Learning tier:** Tier 4
+
+A SkillDefinition is the stable identity and purpose of a reusable capability, distinct from its executable versions.
+
+## Definition from scratch
+
+A SkillDefinition is the stable identity and purpose of a reusable capability, distinct from its executable versions. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It lets versions evolve without changing the meaning or ownership of the skill family. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A function name or prompt file alone is not a complete governed skill definition. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill system records. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Registry schema and version references prove the separation.
+    - Safe next action: Assign immutable ID
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill system records

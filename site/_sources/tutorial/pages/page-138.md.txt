@@ -1,0 +1,33 @@
+# Page 138 — A realistic example: Move work through clear and valid states
+
+**Learning tier:** Tier 2
+
+A migration candidate moves from drafted to verified, approved, authorized, running, and accepted through separate events.
+
+## Scenario
+
+A migration candidate moves from drafted to verified, approved, authorized, running, and accepted through separate events. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define state meanings
+
+- **Action:** Step 2. list allowed transitions
+
+- **Action:** Step 3. specify guards
+
+- **Action:** Step 4. record the event
+
+- **Action:** Step 5. reject unknown or stale transitions
+
+## Evidence to retain
+
+The event history and current projection show the lawful path.
+
+## Common failure
+
+The most common mistake is to forget that changing a status label directly is not a valid transition when required evidence or authority is missing. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-10

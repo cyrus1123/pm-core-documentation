@@ -1,0 +1,33 @@
+# Page 070 — A realistic example: Progress
+
+**Learning tier:** Tier 1
+
+A language course counts mastered conversation tasks and retained recall, not videos played.
+
+## Scenario
+
+A language course counts mastered conversation tasks and retained recall, not videos played. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Choose observable completion units
+
+- **Action:** Step 2. record accepted work
+
+- **Action:** Step 3. compare with the baseline
+
+- **Action:** Step 4. explain variance
+
+- **Action:** Step 5. forecast the remaining path
+
+## Evidence to retain
+
+Accepted task evidence and a dated forecast support the progress claim.
+
+## Common failure
+
+The most common mistake is to forget that a person being busy for eight hours does not prove a deliverable is 80 percent complete. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-13

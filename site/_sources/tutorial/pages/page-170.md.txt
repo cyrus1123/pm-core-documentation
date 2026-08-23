@@ -1,0 +1,33 @@
+# Page 170 — A realistic example: Detect operating problems before they become surprises
+
+**Learning tier:** Tier 2
+
+After release, onboarding latency rises while throughput remains stable; the operator traces the change to one database query.
+
+## Scenario
+
+After release, onboarding latency rises while throughput remains stable; the operator traces the change to one database query. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define each metric
+
+- **Action:** Step 2. capture source and time
+
+- **Action:** Step 3. set alert thresholds
+
+- **Action:** Step 4. correlate with events
+
+- **Action:** Step 5. preserve diagnostic context
+
+## Evidence to retain
+
+Metric lineage and matching logs support the diagnosis.
+
+## Common failure
+
+The most common mistake is to forget that a dashboard is not trustworthy without metric definitions, units, windows, and source timestamps. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-18

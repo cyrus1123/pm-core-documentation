@@ -1,0 +1,27 @@
+# Page 369 — Learn the essentials: Combine proven procedures before creating another
+
+**Learning tier:** Tier 4
+
+Skill composition connects governed capabilities through typed contracts instead of copying their implementation into a near-duplicate skill.
+
+## Definition from scratch
+
+Skill composition connects governed capabilities through typed contracts instead of copying their implementation into a near-duplicate skill. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+Composition concentrates fixes and trust evidence while allowing larger workflows. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Composition is unsafe when permissions, failure semantics, or data contracts are incompatible. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to reuse, composition, and parameterization policy. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Composition tests and component-version receipts support reuse.
+    - Safe next action: Discover candidates
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:reuse, composition, and parameterization policy

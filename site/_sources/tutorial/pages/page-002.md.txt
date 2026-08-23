@@ -1,0 +1,40 @@
+# Page 002 — Index: everyday project control
+
+**Learning tier:** Start here
+
+Every entry gives the exact four-page learning unit: plain explanation, worked situation, app view, and practice answer.
+
+## Tier 1 - everyday project control
+
+Pages 21-100 help a reader make a project understandable and actionable.
+
+- Tier 1 learning units on pages 21-40
+  - Pages 21-24: Turn a goal into a governed project
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 25-28: The outcome
+  - Pages 29-32: Time, cost, and quality
+  - Pages 33-36: Breaking work into tasks
+  - Pages 37-40: Milestones
+- Tier 1 learning units on pages 41-60
+  - Pages 41-44: Dependencies
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 45-48: Ownership and authority
+  - Pages 49-52: Evidence
+  - Pages 53-56: Approval
+  - Pages 57-60: The baseline
+- Tier 1 learning units on pages 61-80
+  - Pages 61-64: Change requests
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 65-68: Risk
+  - Pages 69-72: Progress
+  - Pages 73-76: Completion and acceptance
+  - Pages 77-80: Reminders with context
+- Tier 1 learning units on pages 81-100
+  - Pages 81-84: Parallel work
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 85-88: Reusable procedures
+  - Pages 89-92: Safe learning
+  - Pages 93-96: Cost and rate limits
+  - Pages 97-100: Closing the loop
+
+**Source references:** workflow_manifest; workflow_design

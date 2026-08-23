@@ -1,0 +1,33 @@
+# Page 147 — Use PM CORE for this decision: Retry safely without doing the same action twice
+
+**Learning tier:** Tier 2
+
+Shows whether the database is healthy, who owns the data path, and which evidence supports the health claim.
+
+## Where to look
+
+Open the Database area and locate Database health and ownership. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Shows whether the database is healthy, who owns the data path, and which evidence supports the health claim.
+
+- **Action:** Check the health result.
+
+- **Action:** Read the storage and ownership note.
+
+- **Action:** Inspect the timestamp and diagnostic evidence.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying retry safely without doing the same action twice. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/database.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 2.12.3.1 - Database health and ownership: visible signal and supporting evidence
+
+![Database health and ownership](../../_static/screenshots/database.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:database; selector:.evidence-note

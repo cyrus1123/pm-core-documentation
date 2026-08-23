@@ -1,0 +1,27 @@
+# Page 337 — Learn the essentials: Check AI suggestions before anyone relies on them
+
+**Learning tier:** Tier 4
+
+The LLM trust gate treats model output as an untrusted candidate and checks evidence, confidence, source references, policy, schema, and permitted role before downstream use.
+
+## Definition from scratch
+
+The LLM trust gate treats model output as an untrusted candidate and checks evidence, confidence, source references, policy, schema, and permitted role before downstream use. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It prevents fluent text from acquiring authority through presentation quality. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Prompting the model to be careful is not a trust boundary. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to llm_output_trust_engine. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Rejected unsupported claims and accepted grounded candidates test the boundary.
+    - Safe next action: Label model origin
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:llm_output_trust_engine

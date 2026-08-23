@@ -1,0 +1,31 @@
+# Page 397 — References for secure and reliable software
+
+**Learning tier:** Reference
+
+These standards and foundational papers support trustworthy event ordering, transactions, recovery, security controls, secure development, and least privilege.
+
+## Reference
+
+These standards and foundational papers support trustworthy event ordering, transactions, recovery, security controls, secure development, and least privilege.
+
+## How to use it
+
+Apply these references at design, implementation, verification, and release time. A secure-looking interface cannot replace server-side enforcement and recovery proof.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Lamport, L. (1978). Time, Clocks, and the Ordering of Events in a Distributed System. Communications of the ACM, 21(7), 558-565. Supports: Causal ordering and trustworthy event histories. Source: https://doi.org/10.1145/359545.359563
+
+- **Action:** Gray, J. (1981). The Transaction Concept: Virtues and Limitations. Proceedings of VLDB, 144-154. Supports: Atomicity, consistency, recovery, and transaction boundaries. Source: https://jimgray.azurewebsites.net/papers/theTransactionConcept.pdf
+
+- **Action:** NIST SP 800-53 Rev. 5 (2020), Security and Privacy Controls for Information Systems and Organizations. Supports: Security, privacy, audit, access control, resilience, and assurance controls. Source: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+- **Action:** NIST SP 800-218 v1.1 (2022), Secure Software Development Framework (SSDF). Supports: Secure development, provenance, verification, release, and vulnerability response. Source: https://csrc.nist.gov/pubs/sp/800/218/final
+
+- **Action:** NIST SP 800-207 (2020), Zero Trust Architecture. Supports: Continuous verification and least-privilege access decisions. Source: https://csrc.nist.gov/pubs/sp/800/207/final
+
+- **Action:** ISO/IEC 27001:2022, Information security management systems - Requirements. Supports: Information-security governance and continual improvement. Source: https://www.iso.org/standard/27001
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

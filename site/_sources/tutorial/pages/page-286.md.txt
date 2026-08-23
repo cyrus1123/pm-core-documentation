@@ -1,0 +1,33 @@
+# Page 286 — A realistic example: Agree on the exact shape of trusted information
+
+**Learning tier:** Tier 4
+
+A SkillVersion includes identity, parent definition, immutable steps, permissions, risks, compatibility, validation, recovery, evidence, and lifecycle metadata.
+
+## Scenario
+
+A SkillVersion includes identity, parent definition, immutable steps, permissions, risks, compatibility, validation, recovery, evidence, and lifecycle metadata. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Version the schema
+
+- **Action:** Step 2. validate exact structure
+
+- **Action:** Step 3. reject unknown dangerous fields
+
+- **Action:** Step 4. canonicalize safely
+
+- **Action:** Step 5. bind the validated bytes to subsequent evidence
+
+## Evidence to retain
+
+Validator results and canonical content hashes prove the admitted contract.
+
+## Common failure
+
+The most common mistake is to forget that valid json is not necessarily a valid pm core record. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-02

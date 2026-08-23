@@ -1,0 +1,27 @@
+# Page 093 — Learn the essentials: Cost and rate limits
+
+**Learning tier:** Tier 1
+
+A cost limit controls total spending; a rate limit controls how quickly a scarce service may be consumed.
+
+## Definition from scratch
+
+A cost limit controls total spending; a rate limit controls how quickly a scarce service may be consumed. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Together they prevent one burst of work from exhausting money, capacity, or an external service. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A monthly budget alone does not prevent all of it being spent in one hour. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to cost and rate governance engine. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: Meter readings, decisions, and blocked attempts show the control operating.
+    - Safe next action: Set the total budget
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:cost and rate governance engine

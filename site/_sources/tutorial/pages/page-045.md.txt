@@ -1,0 +1,27 @@
+# Page 045 — Learn the essentials: Ownership and authority
+
+**Learning tier:** Tier 1
+
+Ownership says who is responsible for a result; authority says who is allowed to approve or change it.
+
+## Definition from scratch
+
+Ownership says who is responsible for a result; authority says who is allowed to approve or change it. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Keeping them separate prevents a helpful contributor from silently making a decision reserved for another person. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Doing the work does not automatically grant approval authority over the work. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to authority transitions, maker-checker, and user oversight. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The account holder's recorded approval and the research notes show both responsibility and authority.
+    - Safe next action: Name the worker
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:authority transitions, maker-checker, and user oversight

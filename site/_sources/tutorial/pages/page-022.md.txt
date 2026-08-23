@@ -1,0 +1,33 @@
+# Page 022 — A realistic example: Turn a goal into a governed project
+
+**Learning tier:** Tier 1
+
+A family wants to move into a new apartment by October 1 without spending more than $4,000.
+
+## Scenario
+
+A family wants to move into a new apartment by October 1 without spending more than $4,000. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Write the finished result
+
+- **Action:** Step 2. set the latest acceptable date
+
+- **Action:** Step 3. record the spending limit
+
+- **Action:** Step 4. name one accountable owner
+
+- **Action:** Step 5. list proof that the move is complete
+
+## Evidence to retain
+
+A signed lease, paid invoices, and a final moving checklist prove more than a verbal claim that the move is done.
+
+## Common failure
+
+The most common mistake is to forget that a project is not the same as a permanent responsibility such as answering support messages every day. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-01

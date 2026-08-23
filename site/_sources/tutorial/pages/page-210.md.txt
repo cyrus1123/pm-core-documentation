@@ -1,0 +1,33 @@
+# Page 210 — A realistic example: Capital allocation
+
+**Learning tier:** Tier 3
+
+The CFO and COO defer a low-urgency office upgrade to fund cyber remediation and a constrained data-engineering team.
+
+## Scenario
+
+The CFO and COO defer a low-urgency office upgrade to fund cyber remediation and a constrained data-engineering team. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Set the capital envelope
+
+- **Action:** Step 2. include operating capacity
+
+- **Action:** Step 3. compare value and risk
+
+- **Action:** Step 4. model displaced alternatives
+
+- **Action:** Step 5. authorize staged funding with evidence gates
+
+## Evidence to retain
+
+Scenario comparisons and staged-funding decisions show why capital moved.
+
+## Common failure
+
+The most common mistake is to forget that approving a budget line is not the same as protecting the people and timing needed to realize it. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-03

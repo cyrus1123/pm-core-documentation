@@ -1,0 +1,33 @@
+# Page 366 — A realistic example: Decide whether a repeated method deserves to become reusable
+
+**Learning tier:** Tier 4
+
+A rare one-off script is rejected as a skill, while a repeated migration validator with strong evidence proceeds to review.
+
+## Scenario
+
+A rare one-off script is rejected as a skill, while a repeated migration validator with strong evidence proceeds to review. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Measure demand
+
+- **Action:** Step 2. search reuse options
+
+- **Action:** Step 3. assess novelty and composition
+
+- **Action:** Step 4. evaluate evidence and risk
+
+- **Action:** Step 5. apply hard gates before ranking
+
+## Evidence to retain
+
+Scoring inputs and a review decision make the result inspectable.
+
+## Common failure
+
+The most common mistake is to forget that a numeric score should not hide hard safety failures or become self-approval. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-22

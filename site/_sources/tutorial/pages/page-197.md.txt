@@ -1,0 +1,27 @@
+# Page 197 — Learn the essentials: Preview a data move before making it permanent
+
+**Learning tier:** Tier 2
+
+A preview computes a deterministic description of proposed import or export effects before any authoritative write.
+
+## Definition from scratch
+
+A preview computes a deterministic description of proposed import or export effects before any authoritative write. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It gives reviewers a safe chance to detect duplicates, invalid rows, or unexpected deletions. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A successful file upload does not prove data is valid or committed. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to schemas, idempotency, and execution governance. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: The preview hash, review decision, and commit receipt bind intent to result.
+    - Safe next action: Validate file identity
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:schemas, idempotency, and execution governance

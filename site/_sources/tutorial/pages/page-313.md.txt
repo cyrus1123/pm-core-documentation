@@ -1,0 +1,27 @@
+# Page 313 — Learn the essentials: Let one owner coordinate shared work safely
+
+**Learning tier:** Tier 4
+
+Single-owner concurrency assigns each mutable resource or lane one active writer while allowing independent readers and disjoint work in parallel.
+
+## Definition from scratch
+
+Single-owner concurrency assigns each mutable resource or lane one active writer while allowing independent readers and disjoint work in parallel. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It reduces merge ambiguity and execution races without serializing the whole system. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A Git branch name alone does not guarantee exclusive authority over shared state. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to concurrency model and capacity engine. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Fencing-token rejection and lease-state tests demonstrate enforcement.
+    - Safe next action: Define ownership key
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:concurrency model and capacity engine

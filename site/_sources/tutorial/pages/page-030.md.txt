@@ -1,0 +1,33 @@
+# Page 030 — A realistic example: Time, cost, and quality
+
+**Learning tier:** Tier 1
+
+A kitchen repair must finish before a family event, stay below $2,500, and meet electrical safety rules.
+
+## Scenario
+
+A kitchen repair must finish before a family event, stay below $2,500, and meet electrical safety rules. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Write the deadline
+
+- **Action:** Step 2. split essential quality from nice-to-have polish
+
+- **Action:** Step 3. price two safe options
+
+- **Action:** Step 4. reserve a contingency
+
+- **Action:** Step 5. approve any trade-off explicitly
+
+## Evidence to retain
+
+Quotes, inspection results, dates, and receipts show whether the chosen balance was respected.
+
+## Common failure
+
+The most common mistake is to forget that the cheapest option is not automatically best, and the fastest option is not automatically acceptable. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-03

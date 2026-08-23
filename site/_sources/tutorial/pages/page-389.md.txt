@@ -1,0 +1,25 @@
+# Page 389 — WF7 reference: acceptance and benefits
+
+**Learning tier:** Reference
+
+WF7 tests acceptance, reconciles obligations, transfers operational and benefit ownership, archives evidence, closes project authority, and schedules later outcome measurement.
+
+## Reference
+
+WF7 tests acceptance, reconciles obligations, transfers operational and benefit ownership, archives evidence, closes project authority, and schedules later outcome measurement.
+
+## How to use it
+
+Delivery is not the end of value. Benefit realization can remain open under a named owner after project closure.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Entry: accepted deliverables.
+
+- **Action:** Exit: closure and owned benefits.
+
+- **Action:** Key failure: unowned residual obligations.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

@@ -1,0 +1,33 @@
+# Page 318 — A realistic example: Build a dependency map with no circular dead ends
+
+**Learning tier:** Tier 4
+
+The compiler detects a migration-approval-test cycle and rejects the baseline candidate before execution.
+
+## Scenario
+
+The compiler detects a migration-approval-test cycle and rejects the baseline candidate before execution. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Validate node IDs
+
+- **Action:** Step 2. validate edge endpoints
+
+- **Action:** Step 3. run cycle detection
+
+- **Action:** Step 4. topologically order
+
+- **Action:** Step 5. preserve edge rationale and evidence
+
+## Evidence to retain
+
+A cycle witness or valid topological order makes the result checkable.
+
+## Common failure
+
+The most common mistake is to forget that a cycle such as a requires b and b requires a is a planning contradiction, not a scheduling delay. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-10

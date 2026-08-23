@@ -1,0 +1,33 @@
+# Page 001 — Find the right part of this tutorial in under a minute
+
+**Learning tier:** Start here
+
+Use this six-page index to choose the depth, topic, app view, practice exercise, or reference you need without reading all 400 pages in sequence.
+
+## Choose by the decision in front of you
+
+The tiers describe the depth of the decision, not the intelligence or job title of the reader.
+
+- Pages 21-100 - Everyday project control
+  - Use when you need a clear next action, owner, date, or proof.
+    - Start at page 21 for projects, outcomes, tasks, ownership, risk, progress, reminders, and privacy.
+- Pages 101-200 - Reliable delivery
+  - Use when you must control scope, dependencies, capacity, changes, quality, and closure.
+- Pages 201-280 - Portfolio and executive decisions
+  - Use when comparing investments, strategy, risk, accountability, and benefits.
+- Pages 281-380 - Exact technical and safety contracts
+  - Use when implementing, testing, auditing, recovering, or proving system behavior.
+
+## Start with the foundations
+
+Pages 7-20 define the minimum project, evidence, authority, schedule, state, and reusable-procedure vocabulary from scratch.
+
+## Use the reference section
+
+Pages 381-393 summarize workflows, formulas, and evidence vocabulary. Pages 394-400 contain the exact scientific, standards, implementation, and source references.
+
+## Figure 0.01.1.1 - Choose the learning depth that matches today's decision
+
+> Custom vector diagram: `learning_path`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

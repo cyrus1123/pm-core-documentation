@@ -1,0 +1,27 @@
+# Page 193 — Learn the essentials: Cost and rate governance
+
+**Learning tier:** Tier 2
+
+Cost and rate governance enforces budgets, quotas, concurrency, and degraded modes around scarce internal or external resources.
+
+## Definition from scratch
+
+Cost and rate governance enforces budgets, quotas, concurrency, and degraded modes around scarce internal or external resources. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It prevents an urgent workflow from exhausting capacity needed by higher-priority work. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+An alert after the budget is gone is observation, not governance. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to cost rate governance engine. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Meter, gate, and override records prove active control.
+    - Safe next action: Define budget windows
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:cost rate governance engine

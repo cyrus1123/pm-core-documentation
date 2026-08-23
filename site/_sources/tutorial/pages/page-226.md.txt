@@ -1,0 +1,33 @@
+# Page 226 — A realistic example: Maker-checker independence
+
+**Learning tier:** Tier 3
+
+A deployment candidate prepared by engineering receives approval from a separate release authority after evidence review.
+
+## Scenario
+
+A deployment candidate prepared by engineering receives approval from a separate release authority after evidence review. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Identify maker and checker
+
+- **Action:** Step 2. enforce separation
+
+- **Action:** Step 3. present exact candidate evidence
+
+- **Action:** Step 4. capture decision and conditions
+
+- **Action:** Step 5. re-review any changed candidate
+
+## Evidence to retain
+
+Identity, candidate fingerprint, review evidence, and approval event prove independence.
+
+## Common failure
+
+The most common mistake is to forget that a second click by the original author is not independent review. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-07

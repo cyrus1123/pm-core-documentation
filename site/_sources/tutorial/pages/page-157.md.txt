@@ -1,0 +1,27 @@
+# Page 157 — Learn the essentials: Limit active work so teams can finish
+
+**Learning tier:** Tier 2
+
+A Kanban system visualizes flow states, while a work-in-progress limit caps how many items may occupy a state at once.
+
+## Definition from scratch
+
+A Kanban system visualizes flow states, while a work-in-progress limit caps how many items may occupy a state at once. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+The limit exposes bottlenecks and encourages finishing before starting more work. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A crowded board is not evidence of productivity. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to concurrency and operational workflow. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Board history and aging metrics show whether the policy improved flow.
+    - Safe next action: Define states
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:concurrency and operational workflow

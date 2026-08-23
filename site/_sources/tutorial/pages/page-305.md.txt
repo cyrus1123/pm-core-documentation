@@ -1,0 +1,27 @@
+# Page 305 — Learn the essentials: Prevent an older update from overwriting newer work
+
+**Learning tier:** Tier 4
+
+Compare-and-swap applies an update only when the observed version still equals the expected version.
+
+## Definition from scratch
+
+Compare-and-swap applies an update only when the observed version still equals the expected version. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It prevents a stale writer from overwriting a newer decision. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Last-write-wins is not safe concurrency control for governed records. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to resource ledger and concurrency control. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Version-conflict tests and transaction logs demonstrate stale-write rejection.
+    - Safe next action: Read version and content
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:resource ledger and concurrency control

@@ -1,0 +1,33 @@
+# Page 166 — A realistic example: Change control
+
+**Learning tier:** Tier 2
+
+The clinic considers single sign-on after baseline approval and evaluates security, licensing, test, training, and cutover effects.
+
+## Scenario
+
+The clinic considers single sign-on after baseline approval and evaluates security, licensing, test, training, and cutover effects. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Classify the change
+
+- **Action:** Step 2. analyze deltas
+
+- **Action:** Step 3. identify decision authority
+
+- **Action:** Step 4. approve or reject
+
+- **Action:** Step 5. version affected baselines and communicate
+
+## Evidence to retain
+
+A complete impact analysis and decision event bind the result.
+
+## Common failure
+
+The most common mistake is to forget that a defect correction within approved tolerance may follow a different path from a strategic feature addition. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-17

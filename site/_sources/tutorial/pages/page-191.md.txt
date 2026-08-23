@@ -1,0 +1,33 @@
+# Page 191 — Use PM CORE for this decision: Turn repeated evidence into a reviewable improvement idea
+
+**Learning tier:** Tier 2
+
+Shows how a metric changes over time so a single measurement is not mistaken for a stable pattern.
+
+## Where to look
+
+Open the Operator area and locate Operator trend chart. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Shows how a metric changes over time so a single measurement is not mistaken for a stable pattern.
+
+- **Action:** Read the unit and time window.
+
+- **Action:** Find the change point.
+
+- **Action:** Compare the trend with events and releases.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying turn repeated evidence into a reviewable improvement idea. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/chart.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 2.23.3.1 - Operator trend chart: visible signal and supporting evidence
+
+![Operator trend chart](../../_static/screenshots/chart.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:operator; selector:.chart

@@ -1,0 +1,35 @@
+# Page 381 — The eight rules that never disappear
+
+**Learning tier:** Reference
+
+Nothing executes merely because it exists or because AI suggested it. Executable work must be valid, grounded, authorized, in scope, traceable, dependency-feasible, resource-feasible, baseline-bound, and released. Baselines never change silently.
+
+## Reference
+
+Nothing executes merely because it exists or because AI suggested it. Executable work must be valid, grounded, authorized, in scope, traceable, dependency-feasible, resource-feasible, baseline-bound, and released. Baselines never change silently.
+
+## How to use it
+
+Brain and Skill Setters submit proposals rather than writing the registry. Executed skill versions are immutable. Stored, trusted, and authorized remain distinct. Learning is evidence-backed. Every real-world action passes execution-time governance.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Existence and AI suggestion never create execution authority.
+
+- **Action:** Executable work must pass every declared validity, evidence, authority, scope, traceability, dependency, capacity, baseline, and release gate.
+
+- **Action:** Approved baselines never change silently.
+
+- **Action:** Brain and Skill Setters submit proposals; they never write the Skill Registry directly.
+
+- **Action:** An executed SkillVersion is immutable; change creates a new version.
+
+- **Action:** Stored, trusted, authorized, and executed are distinct states.
+
+- **Action:** Autonomous learning must be evidence-backed.
+
+- **Action:** Every real-world action is checked again at execution time.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

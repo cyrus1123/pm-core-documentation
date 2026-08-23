@@ -1,0 +1,31 @@
+# Page 016 — Definition set 6: authority, approval, authorization, and execution
+
+**Learning tier:** Start here
+
+Authority is the right to decide. Approval accepts a candidate for a defined purpose. Authorization permits a bounded action. Execution performs the action in current context.
+
+## What this means
+
+Authority is the right to decide. Approval accepts a candidate for a defined purpose. Authorization permits a bounded action. Execution performs the action in current context.
+
+## Why it matters
+
+These are separate transitions. A design can be approved but not funded. A plan can be authorized but paused because execution-time safety conditions fail.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Bind each decision to exact content.
+
+- **Action:** Name the role and scope.
+
+- **Action:** Check current context at execution.
+
+- **Action:** Reject stale or mismatched authority.
+
+## Figure 0.16.1.1 - Keep approval, authorization, and execution as separate decisions
+
+> Custom vector diagram: `authority_flow`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

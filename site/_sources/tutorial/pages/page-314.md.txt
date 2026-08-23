@@ -1,0 +1,33 @@
+# Page 314 — A realistic example: Let one owner coordinate shared work safely
+
+**Learning tier:** Tier 4
+
+A scheduling ledger reserves each worker slot to one run while other runs use disjoint slots or wait.
+
+## Scenario
+
+A scheduling ledger reserves each worker slot to one run while other runs use disjoint slots or wait. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define ownership key
+
+- **Action:** Step 2. acquire fenced lease
+
+- **Action:** Step 3. verify at every write
+
+- **Action:** Step 4. expire or consume safely
+
+- **Action:** Step 5. reconcile after failure
+
+## Evidence to retain
+
+Fencing-token rejection and lease-state tests demonstrate enforcement.
+
+## Common failure
+
+The most common mistake is to forget that a git branch name alone does not guarantee exclusive authority over shared state. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-09

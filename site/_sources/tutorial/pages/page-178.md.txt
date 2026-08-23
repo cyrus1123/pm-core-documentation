@@ -1,0 +1,33 @@
+# Page 178 — A realistic example: Keep ownership until the promised benefit is measured
+
+**Learning tier:** Tier 2
+
+The clinic tracks whether onboarding falls from 14 days to five and whether error rates remain safe for three months.
+
+## Scenario
+
+The clinic tracks whether onboarding falls from 14 days to five and whether error rates remain safe for three months. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define benefit owner
+
+- **Action:** Step 2. set baseline and target
+
+- **Action:** Step 3. schedule measurement
+
+- **Action:** Step 4. compare actual result
+
+- **Action:** Step 5. launch corrective action or close the benefit
+
+## Evidence to retain
+
+Dated outcome measures and owner decisions support realization.
+
+## Common failure
+
+The most common mistake is to forget that a release date is not a benefit measure. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-20

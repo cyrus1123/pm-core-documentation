@@ -1,0 +1,2524 @@
+{
+  "schema": "pm_core.sphinx_source.v1",
+  "version": "1.7.0",
+  "sourceRelease": "1.6.0",
+  "sourceMarkdown": {
+    "file": "PM_CORE_Complete_Tutorial_v1.6.0.md",
+    "bytes": 621054,
+    "sha256": "f024635dab1c4539d648cee2beae62da038d893d558e43e4347e1872cb819561"
+  },
+  "sourceYaml": {
+    "file": "PM_CORE_Complete_Tutorial_v1.6.0.yaml",
+    "bytes": 2102746,
+    "sha256": "f0b4a7c8c8c6bedfa0a59ceef57956f2c64d9601e33a2d74af1021042261bfe3"
+  },
+  "pageCount": 400,
+  "pageRecords": [
+    {
+      "number": 1,
+      "title": "Find the right part of this tutorial in under a minute",
+      "sourceSha256": "84c3ac3e33a760e9f1d34f134842095c6040edcb8dd9998f640636db30ca49f5",
+      "sphinxSource": "tutorial/pages/page-001.md"
+    },
+    {
+      "number": 2,
+      "title": "Index: everyday project control",
+      "sourceSha256": "d20b6f6bfa9a7a41bcd2315100b2b0c56e5cf4a96727bb989d08658fb97f490d",
+      "sphinxSource": "tutorial/pages/page-002.md"
+    },
+    {
+      "number": 3,
+      "title": "Index: managing delivery from request to benefits",
+      "sourceSha256": "35a7e50db95370c35705155b14e5f48f97deebe22a261dfb8183d3f4c06f83c3",
+      "sphinxSource": "tutorial/pages/page-003.md"
+    },
+    {
+      "number": 4,
+      "title": "Index: strategy, investment, and accountable leadership",
+      "sourceSha256": "0cc9756da54de88817b382b9f0c238c4674cb86f634da55fb31f93c4528a572f",
+      "sphinxSource": "tutorial/pages/page-004.md"
+    },
+    {
+      "number": 5,
+      "title": "Index: engineering contracts, safety, and recovery",
+      "sourceSha256": "a0df6ba61dbac2b0447ad92f2b966a5585980cb70d7181c3f62bb6dcd3af685a",
+      "sphinxSource": "tutorial/pages/page-005.md"
+    },
+    {
+      "number": 6,
+      "title": "Index: prerequisites, visual guide, and reference tools",
+      "sourceSha256": "63db078ef8e07bf9d4825a8a9fe741fbbb94f1c5c76c6b156dd8d2f92084aafa",
+      "sphinxSource": "tutorial/pages/page-006.md"
+    },
+    {
+      "number": 7,
+      "title": "Prerequisite 3: separate facts, claims, and decisions",
+      "sourceSha256": "f50d9614c5d8b8c4fa3c45092faeea21435bca109e510734e2efafd3a4775628",
+      "sphinxSource": "tutorial/pages/page-007.md"
+    },
+    {
+      "number": 8,
+      "title": "Prerequisite 4: roles and approval",
+      "sourceSha256": "785d107af1b520bba80edfe6a674685b19427e8bd92a1fdbd46e730a2751aeec",
+      "sphinxSource": "tutorial/pages/page-008.md"
+    },
+    {
+      "number": 9,
+      "title": "Prerequisite 5: time, money, and capacity",
+      "sourceSha256": "2d0bc3b8d0015654bb90d4e1015fbe8d497c4c71f1fe248e858a119728869fed",
+      "sphinxSource": "tutorial/pages/page-009.md"
+    },
+    {
+      "number": 10,
+      "title": "Prerequisite 6: privacy, security, and accessibility",
+      "sourceSha256": "7e097d36059175c8fe9f64e2af783ab4099ef5ed7a46ebeb9250c03df5159e7e",
+      "sphinxSource": "tutorial/pages/page-010.md"
+    },
+    {
+      "number": 11,
+      "title": "Definition set 1: project, operation, and portfolio",
+      "sourceSha256": "152ac8a89efd13d34bae7a466e567498d3a6d149bd894737c9e0ce6ff4a3c0b1",
+      "sphinxSource": "tutorial/pages/page-011.md"
+    },
+    {
+      "number": 12,
+      "title": "Definition set 2: task, milestone, deliverable, and outcome",
+      "sourceSha256": "3397ddb61e9b2410635e15d129ae17d8482de3255d002ce8eb44af6cdea2afcd",
+      "sphinxSource": "tutorial/pages/page-012.md"
+    },
+    {
+      "number": 13,
+      "title": "Definition set 3: scope, requirement, and acceptance",
+      "sourceSha256": "02c3d098ca688df81a84fc378cc821700c9a99d81094c88804921aaec9feb092",
+      "sphinxSource": "tutorial/pages/page-013.md"
+    },
+    {
+      "number": 14,
+      "title": "Definition set 4: plan, baseline, forecast, and change",
+      "sourceSha256": "e9b632c6019ea64105f53e139ed991bdf864ae87228865c59c174734c325ad48",
+      "sphinxSource": "tutorial/pages/page-014.md"
+    },
+    {
+      "number": 15,
+      "title": "Definition set 5: evidence, grounding, and traceability",
+      "sourceSha256": "766a9bda5ed042548458ce8102c71499ee211226ab6fea69c79b6e1ff5af82dd",
+      "sphinxSource": "tutorial/pages/page-015.md"
+    },
+    {
+      "number": 16,
+      "title": "Definition set 6: authority, approval, authorization, and execution",
+      "sourceSha256": "9f0234ee51764b023a7beeb704c5e033ab540172e36e9b99a4bd8b128d31aabe",
+      "sphinxSource": "tutorial/pages/page-016.md"
+    },
+    {
+      "number": 17,
+      "title": "Definition set 7: dependency, DAG, critical path, and capacity",
+      "sourceSha256": "cb9d5405e3297cc2769a35f2e11b50b9a844a6992c7f4341006dc93eef325471",
+      "sphinxSource": "tutorial/pages/page-017.md"
+    },
+    {
+      "number": 18,
+      "title": "Definition set 8: event, state, idempotency, and recovery",
+      "sourceSha256": "5938949bd926dba91a66f80fa03d302b934ee53aea597dd8ecde336af4186825",
+      "sphinxSource": "tutorial/pages/page-018.md"
+    },
+    {
+      "number": 19,
+      "title": "Definition set 9: skill, version, proposal, and trust",
+      "sourceSha256": "181e4e2fdc9627ae28dc75581c5cb6c95ba41808382a29e1db43923572ba800e",
+      "sphinxSource": "tutorial/pages/page-019.md"
+    },
+    {
+      "number": 20,
+      "title": "The complete workflow map",
+      "sourceSha256": "bf601d218064e5945e7d2666a9d6f70fd576e995bdd841945cf65e4fa669c129",
+      "sphinxSource": "tutorial/pages/page-020.md"
+    },
+    {
+      "number": 21,
+      "title": "Learn the essentials: Turn a goal into a governed project",
+      "sourceSha256": "a3a6b3b39660641d7cf9d89d46925c0c95ab219450332402ccc092a9e86c8576",
+      "sphinxSource": "tutorial/pages/page-021.md"
+    },
+    {
+      "number": 22,
+      "title": "A realistic example: Turn a goal into a governed project",
+      "sourceSha256": "10aa721ed296efdc76d3bc1754ffb10a5468b8984d10b244d1c45e8a050be32b",
+      "sphinxSource": "tutorial/pages/page-022.md"
+    },
+    {
+      "number": 23,
+      "title": "Use PM CORE for this decision: Turn a goal into a governed project",
+      "sourceSha256": "9b8aa65139759350d257734b22dabe6da2bd816bc4d9af2fd478a3d4b6313034",
+      "sphinxSource": "tutorial/pages/page-023.md"
+    },
+    {
+      "number": 24,
+      "title": "Try it yourself: Turn a goal into a governed project",
+      "sourceSha256": "87c6daf43842073842ef86740c75a52643a903c9e3d5e378493b970eee87bb76",
+      "sphinxSource": "tutorial/pages/page-024.md"
+    },
+    {
+      "number": 25,
+      "title": "Learn the essentials: The outcome",
+      "sourceSha256": "944876bd5b9dac45b4cdb2f3c6c0e40222a28a299c84a48be4b457d2f37d0841",
+      "sphinxSource": "tutorial/pages/page-025.md"
+    },
+    {
+      "number": 26,
+      "title": "A realistic example: The outcome",
+      "sourceSha256": "c8ba72b09f93c8ded1a137595f4e2f04a28dc0fdcb78a31283ac28cfdf972147",
+      "sphinxSource": "tutorial/pages/page-026.md"
+    },
+    {
+      "number": 27,
+      "title": "Use PM CORE for this decision: The outcome",
+      "sourceSha256": "ad60dfcd9b7e24bbb5c9b33683dc4f1293013aec4810bfbd14968a10ecbb4c16",
+      "sphinxSource": "tutorial/pages/page-027.md"
+    },
+    {
+      "number": 28,
+      "title": "Try it yourself: The outcome",
+      "sourceSha256": "748aec0ae51308053a1a59390476ba79ba9ece7e65005c2e4dbbfac6a638398d",
+      "sphinxSource": "tutorial/pages/page-028.md"
+    },
+    {
+      "number": 29,
+      "title": "Learn the essentials: Time, cost, and quality",
+      "sourceSha256": "3311d5b023bd374632b0438ea25aed2108abe1b71462bf469d460f38d5294b81",
+      "sphinxSource": "tutorial/pages/page-029.md"
+    },
+    {
+      "number": 30,
+      "title": "A realistic example: Time, cost, and quality",
+      "sourceSha256": "e20f62e9b7d8b639391a1100003e4d84bbc7dd5bf86e4f706c4c8605480630b7",
+      "sphinxSource": "tutorial/pages/page-030.md"
+    },
+    {
+      "number": 31,
+      "title": "Use PM CORE for this decision: Time, cost, and quality",
+      "sourceSha256": "3508b49c76d4ee97d7a7ff3073f8a564a385b8cb5fad514823535b2ab478cb26",
+      "sphinxSource": "tutorial/pages/page-031.md"
+    },
+    {
+      "number": 32,
+      "title": "Try it yourself: Time, cost, and quality",
+      "sourceSha256": "bb51a6cfed8b1a5b4738e750831f17751d8cdb583da5d19ebbf7a89558dde511",
+      "sphinxSource": "tutorial/pages/page-032.md"
+    },
+    {
+      "number": 33,
+      "title": "Learn the essentials: Breaking work into tasks",
+      "sourceSha256": "638ce3c51c9c8386e7dcc55f46ea82db2f0deb51b9bae8c711987ecea10119df",
+      "sphinxSource": "tutorial/pages/page-033.md"
+    },
+    {
+      "number": 34,
+      "title": "A realistic example: Breaking work into tasks",
+      "sourceSha256": "12609485909539b7f748adab6b88113742bbdbde8f47f881e75fe00060074552",
+      "sphinxSource": "tutorial/pages/page-034.md"
+    },
+    {
+      "number": 35,
+      "title": "Use PM CORE for this decision: Breaking work into tasks",
+      "sourceSha256": "f8a7f5e39053f274801a984221c5840bcc784b5fb5bed85a158f5aeff30aa792",
+      "sphinxSource": "tutorial/pages/page-035.md"
+    },
+    {
+      "number": 36,
+      "title": "Try it yourself: Breaking work into tasks",
+      "sourceSha256": "fbbff7c41f9916a565c0c0df71baace8d89b350ab1f3d648736fbc2d56d8604f",
+      "sphinxSource": "tutorial/pages/page-036.md"
+    },
+    {
+      "number": 37,
+      "title": "Learn the essentials: Milestones",
+      "sourceSha256": "fa764e7faf0009879204840a7d15d00bed983d11e6c5d2646a66b454a781175a",
+      "sphinxSource": "tutorial/pages/page-037.md"
+    },
+    {
+      "number": 38,
+      "title": "A realistic example: Milestones",
+      "sourceSha256": "307b003c7153b84304ac8064d0ff0b9431a87526b0a937b5d5b2ed79c88e05e1",
+      "sphinxSource": "tutorial/pages/page-038.md"
+    },
+    {
+      "number": 39,
+      "title": "Use PM CORE for this decision: Milestones",
+      "sourceSha256": "24c5790421cedb5b1a8ad0a772129129cbc982bc17996fe015084afd701bfff0",
+      "sphinxSource": "tutorial/pages/page-039.md"
+    },
+    {
+      "number": 40,
+      "title": "Try it yourself: Milestones",
+      "sourceSha256": "fc63ac1bf1de43650488b38e2ef4c3e1986b164421e11a5ea7e864f77eb7ffa8",
+      "sphinxSource": "tutorial/pages/page-040.md"
+    },
+    {
+      "number": 41,
+      "title": "Learn the essentials: Dependencies",
+      "sourceSha256": "47a29958d53a18dc1651495d3668f8e3fe12ff5bda57f7cae893df227b4641ad",
+      "sphinxSource": "tutorial/pages/page-041.md"
+    },
+    {
+      "number": 42,
+      "title": "A realistic example: Dependencies",
+      "sourceSha256": "f6a27e07b2246377c3dec93a815f44a367a0bca5b98a7a208a5d17b42758bfa1",
+      "sphinxSource": "tutorial/pages/page-042.md"
+    },
+    {
+      "number": 43,
+      "title": "Use PM CORE for this decision: Dependencies",
+      "sourceSha256": "24a46ff38a65a86a4096f0d6c70c23cb855cccc913c2b28c11d30dbeb7ad241c",
+      "sphinxSource": "tutorial/pages/page-043.md"
+    },
+    {
+      "number": 44,
+      "title": "Try it yourself: Dependencies",
+      "sourceSha256": "a1f1926d3386e83f5e28ff87373716cb280c966d9d230f726f9411269417b9f5",
+      "sphinxSource": "tutorial/pages/page-044.md"
+    },
+    {
+      "number": 45,
+      "title": "Learn the essentials: Ownership and authority",
+      "sourceSha256": "190c80dfde9bf9fa43cf8a36d42b9a44816d228855e8b98beac139eb17387ec4",
+      "sphinxSource": "tutorial/pages/page-045.md"
+    },
+    {
+      "number": 46,
+      "title": "A realistic example: Ownership and authority",
+      "sourceSha256": "4adbb44fce100d18f7d95658fa423f532d35d5884d5810f36786bc188e82b0d2",
+      "sphinxSource": "tutorial/pages/page-046.md"
+    },
+    {
+      "number": 47,
+      "title": "Use PM CORE for this decision: Ownership and authority",
+      "sourceSha256": "e7cfd3f1dd93d178a1437137c5c0abec09afe6120067d29fa292a53c8f48c658",
+      "sphinxSource": "tutorial/pages/page-047.md"
+    },
+    {
+      "number": 48,
+      "title": "Try it yourself: Ownership and authority",
+      "sourceSha256": "ea403404658190a625b2fd949c75fd3eb49c5cb0245e42e302e5eda35443f4f0",
+      "sphinxSource": "tutorial/pages/page-048.md"
+    },
+    {
+      "number": 49,
+      "title": "Learn the essentials: Evidence",
+      "sourceSha256": "3db1f5e3073fcec752aec2877462ad26c509a7cfc37290479897241335d86e6f",
+      "sphinxSource": "tutorial/pages/page-049.md"
+    },
+    {
+      "number": 50,
+      "title": "A realistic example: Evidence",
+      "sourceSha256": "0b432daafc5fb838a459287397ac39bfbbc0b23f50d8e68d4da8193a847f28b9",
+      "sphinxSource": "tutorial/pages/page-050.md"
+    },
+    {
+      "number": 51,
+      "title": "Use PM CORE for this decision: Evidence",
+      "sourceSha256": "8d61dbd25fd9fe0e5a08dee668e6e2defdc2c6ed14025c53c6f5a32ddc9e4586",
+      "sphinxSource": "tutorial/pages/page-051.md"
+    },
+    {
+      "number": 52,
+      "title": "Try it yourself: Evidence",
+      "sourceSha256": "a21fb61c5dfb618f5f53cf3bd9ae06a63817c51a6007d2b3ea87d2d738c56ae8",
+      "sphinxSource": "tutorial/pages/page-052.md"
+    },
+    {
+      "number": 53,
+      "title": "Learn the essentials: Approval",
+      "sourceSha256": "84a9c66b4611d0a34131075aef8fb020635669cbdcdfbe438a4aecf20bcaf047",
+      "sphinxSource": "tutorial/pages/page-053.md"
+    },
+    {
+      "number": 54,
+      "title": "A realistic example: Approval",
+      "sourceSha256": "a02042c2802831cc2c9c5151df1ef238b9f2e968fff44f1238a884c06d99e631",
+      "sphinxSource": "tutorial/pages/page-054.md"
+    },
+    {
+      "number": 55,
+      "title": "Use PM CORE for this decision: Approval",
+      "sourceSha256": "ce07cecb468081f07bfb8df0eb4d768cdcdb813b601fe72e159729c02633bba2",
+      "sphinxSource": "tutorial/pages/page-055.md"
+    },
+    {
+      "number": 56,
+      "title": "Try it yourself: Approval",
+      "sourceSha256": "0fd56a95bb773fa7f7f2ea476e25dbe742cd185d4e33a644547a8cb62b87f210",
+      "sphinxSource": "tutorial/pages/page-056.md"
+    },
+    {
+      "number": 57,
+      "title": "Learn the essentials: The baseline",
+      "sourceSha256": "1c25c2754a02c84b351058f138beeb7f2ea57a5d745f79637a2278dd7f3fdf76",
+      "sphinxSource": "tutorial/pages/page-057.md"
+    },
+    {
+      "number": 58,
+      "title": "A realistic example: The baseline",
+      "sourceSha256": "24788d3e7a511fe3c5623e0c5747ef20b035a64a3998c55f9b1b1a2e5c6bb49e",
+      "sphinxSource": "tutorial/pages/page-058.md"
+    },
+    {
+      "number": 59,
+      "title": "Use PM CORE for this decision: The baseline",
+      "sourceSha256": "72239ceb3b682bfac837c38d587b48295d669cbd94bed343fc16b76f94da0fd5",
+      "sphinxSource": "tutorial/pages/page-059.md"
+    },
+    {
+      "number": 60,
+      "title": "Try it yourself: The baseline",
+      "sourceSha256": "2aad825c741a679c2dbe40a3e6f2362ccfe298be2ff6414e6a0479e363d6ed75",
+      "sphinxSource": "tutorial/pages/page-060.md"
+    },
+    {
+      "number": 61,
+      "title": "Learn the essentials: Change requests",
+      "sourceSha256": "7685a6fe678f011795853035ddf4ffe2a3e3a97cacca99d5c46ee4722582c38f",
+      "sphinxSource": "tutorial/pages/page-061.md"
+    },
+    {
+      "number": 62,
+      "title": "A realistic example: Change requests",
+      "sourceSha256": "cb3bbe39d3bf1e9fd71588f2dbe4d05feadac7191f717be44bac9604b2fcb1b3",
+      "sphinxSource": "tutorial/pages/page-062.md"
+    },
+    {
+      "number": 63,
+      "title": "Use PM CORE for this decision: Change requests",
+      "sourceSha256": "7de7fc0bdee4bb905c0a6823ee3dee5f6b8b692850d7df95da9efc6cda1971ff",
+      "sphinxSource": "tutorial/pages/page-063.md"
+    },
+    {
+      "number": 64,
+      "title": "Try it yourself: Change requests",
+      "sourceSha256": "8e7a3f5f38f9da6d260f91ade42ea5267f9a94391417dcc2998a8590b0990692",
+      "sphinxSource": "tutorial/pages/page-064.md"
+    },
+    {
+      "number": 65,
+      "title": "Learn the essentials: Risk",
+      "sourceSha256": "83d7ed15df9f9da6d9fd25e2b8330ea23c228157826720bb503634eceb4a2139",
+      "sphinxSource": "tutorial/pages/page-065.md"
+    },
+    {
+      "number": 66,
+      "title": "A realistic example: Risk",
+      "sourceSha256": "17a0ca15cd6f580afd39bfb5b741b852713a5ddd92e6a26b23e2f2811b921960",
+      "sphinxSource": "tutorial/pages/page-066.md"
+    },
+    {
+      "number": 67,
+      "title": "Use PM CORE for this decision: Risk",
+      "sourceSha256": "e3c34ba898ed063aee704447e6699577964776ceb153078382d456df8be092ef",
+      "sphinxSource": "tutorial/pages/page-067.md"
+    },
+    {
+      "number": 68,
+      "title": "Try it yourself: Risk",
+      "sourceSha256": "6087933129f4666260044bee79a2c1e19815be4047fcd0fb7d8968fb44413a58",
+      "sphinxSource": "tutorial/pages/page-068.md"
+    },
+    {
+      "number": 69,
+      "title": "Learn the essentials: Progress",
+      "sourceSha256": "2638d3aa4c2aeddab913736255d06b3c7eeaf9af8ced89de20e25f68349936d7",
+      "sphinxSource": "tutorial/pages/page-069.md"
+    },
+    {
+      "number": 70,
+      "title": "A realistic example: Progress",
+      "sourceSha256": "d8e3ad58d89b8c38ef6be1ee00aeaaf0ff124bebed0c2e2d13b5046f79d47666",
+      "sphinxSource": "tutorial/pages/page-070.md"
+    },
+    {
+      "number": 71,
+      "title": "Use PM CORE for this decision: Progress",
+      "sourceSha256": "58d1e4198b5fcda48a0b593c764d9adeba840a8000e0724946d301368387e01c",
+      "sphinxSource": "tutorial/pages/page-071.md"
+    },
+    {
+      "number": 72,
+      "title": "Try it yourself: Progress",
+      "sourceSha256": "b6e40930c8e3f36d0c3a0d3e153e1d6139f760ff75c25438e6dc90797f76cd41",
+      "sphinxSource": "tutorial/pages/page-072.md"
+    },
+    {
+      "number": 73,
+      "title": "Learn the essentials: Completion and acceptance",
+      "sourceSha256": "44af9103ef896102f9e73803a52d14963f93a9711d25fb03211b00913069759b",
+      "sphinxSource": "tutorial/pages/page-073.md"
+    },
+    {
+      "number": 74,
+      "title": "A realistic example: Completion and acceptance",
+      "sourceSha256": "34a4a12e8643cd12e4cf827ff2552656c41687264da51bac6d6a162322142d4b",
+      "sphinxSource": "tutorial/pages/page-074.md"
+    },
+    {
+      "number": 75,
+      "title": "Use PM CORE for this decision: Completion and acceptance",
+      "sourceSha256": "dc619adeeab4e192c844e1a4b2addeb168a451063f36f0a0cabbd82332df46f4",
+      "sphinxSource": "tutorial/pages/page-075.md"
+    },
+    {
+      "number": 76,
+      "title": "Try it yourself: Completion and acceptance",
+      "sourceSha256": "776a3622f708ebca8b51b739f10df3577d59f15c756c3ba242982d05ebdbe506",
+      "sphinxSource": "tutorial/pages/page-076.md"
+    },
+    {
+      "number": 77,
+      "title": "Learn the essentials: Reminders with context",
+      "sourceSha256": "89ccf0eb467c7d3f815745dfa527cd19e8d719f5ea6a50991e68c3de3a2987fc",
+      "sphinxSource": "tutorial/pages/page-077.md"
+    },
+    {
+      "number": 78,
+      "title": "A realistic example: Reminders with context",
+      "sourceSha256": "3695e9ddaba82913b27c60a30f9af2948aa7dda576d1ffdbdb0c85071d5bd345",
+      "sphinxSource": "tutorial/pages/page-078.md"
+    },
+    {
+      "number": 79,
+      "title": "Use PM CORE for this decision: Reminders with context",
+      "sourceSha256": "520e768502478b41029da86a556f8c75563a5fd232566564c16b1c1108cb087a",
+      "sphinxSource": "tutorial/pages/page-079.md"
+    },
+    {
+      "number": 80,
+      "title": "Try it yourself: Reminders with context",
+      "sourceSha256": "6c7b5efb3abba976a9e6b153187ae9d4b8cba4e56b62285e53938f1b37b49a13",
+      "sphinxSource": "tutorial/pages/page-080.md"
+    },
+    {
+      "number": 81,
+      "title": "Learn the essentials: Parallel work",
+      "sourceSha256": "5a3d837e9543cf4fb9e88313d0e787e28b0d0105bae87f3d555e385947d3884f",
+      "sphinxSource": "tutorial/pages/page-081.md"
+    },
+    {
+      "number": 82,
+      "title": "A realistic example: Parallel work",
+      "sourceSha256": "942be79ae3d47dbeb835b0d009c079c81e9250b4426adf49db94578de764e3b3",
+      "sphinxSource": "tutorial/pages/page-082.md"
+    },
+    {
+      "number": 83,
+      "title": "Use PM CORE for this decision: Parallel work",
+      "sourceSha256": "9b5e78265a81de128b99cab9259e8313b6730c4df6f7bc014449a57a906def35",
+      "sphinxSource": "tutorial/pages/page-083.md"
+    },
+    {
+      "number": 84,
+      "title": "Try it yourself: Parallel work",
+      "sourceSha256": "80f0f8b68264ba7f058f0a94c4e3a7af4f143ebcc15cfe5863213e91ca4edeca",
+      "sphinxSource": "tutorial/pages/page-084.md"
+    },
+    {
+      "number": 85,
+      "title": "Learn the essentials: Reusable procedures",
+      "sourceSha256": "7bcd747627d4c6cafc3e63ebbe041765997a4b3531c537db699e8364c585ba7d",
+      "sphinxSource": "tutorial/pages/page-085.md"
+    },
+    {
+      "number": 86,
+      "title": "A realistic example: Reusable procedures",
+      "sourceSha256": "b9901c3ba8f7343623a7e0eb2df432f5954fa64f4794b47c36dc4756980130f4",
+      "sphinxSource": "tutorial/pages/page-086.md"
+    },
+    {
+      "number": 87,
+      "title": "Use PM CORE for this decision: Reusable procedures",
+      "sourceSha256": "cc29bb397c4fbb4baff6884d154d5faa0531b340591f22b48d4233f243d0d4ba",
+      "sphinxSource": "tutorial/pages/page-087.md"
+    },
+    {
+      "number": 88,
+      "title": "Try it yourself: Reusable procedures",
+      "sourceSha256": "816f8b45e8e576358c9dfe689cf9c35aa29302a79907aeca7345ec674007752b",
+      "sphinxSource": "tutorial/pages/page-088.md"
+    },
+    {
+      "number": 89,
+      "title": "Learn the essentials: Safe learning",
+      "sourceSha256": "822ff38052460f4cb2e751649711a3ff96cff48ec31c53299faabc7fd5f9bc0a",
+      "sphinxSource": "tutorial/pages/page-089.md"
+    },
+    {
+      "number": 90,
+      "title": "A realistic example: Safe learning",
+      "sourceSha256": "4c14e6301bc8978330c3b0ade6189ed3230d9571612b6bd2c1711734bba1d0a5",
+      "sphinxSource": "tutorial/pages/page-090.md"
+    },
+    {
+      "number": 91,
+      "title": "Use PM CORE for this decision: Safe learning",
+      "sourceSha256": "8cc1f55b540ba8d4e6f2ffd39b34b419bde5feb35dca74cc2ef68cbcf8d1fc93",
+      "sphinxSource": "tutorial/pages/page-091.md"
+    },
+    {
+      "number": 92,
+      "title": "Try it yourself: Safe learning",
+      "sourceSha256": "a618b31e68ec5f7a827a1ae2c172f8d077d68ccbc4faa9f7d53097e7f117e8ec",
+      "sphinxSource": "tutorial/pages/page-092.md"
+    },
+    {
+      "number": 93,
+      "title": "Learn the essentials: Cost and rate limits",
+      "sourceSha256": "af8fdb79147455a369f4f74973e1d94f186be17ed7dadd941f28571b97e5c386",
+      "sphinxSource": "tutorial/pages/page-093.md"
+    },
+    {
+      "number": 94,
+      "title": "A realistic example: Cost and rate limits",
+      "sourceSha256": "20d3779d6445ce3cb1ea47d50597fd35093f656f90fea51446540e8562cc207b",
+      "sphinxSource": "tutorial/pages/page-094.md"
+    },
+    {
+      "number": 95,
+      "title": "Use PM CORE for this decision: Cost and rate limits",
+      "sourceSha256": "bfb145bd921ac992fbc610dbc05fd5653f0978e01a4a92ba3b7a1e47616a210d",
+      "sphinxSource": "tutorial/pages/page-095.md"
+    },
+    {
+      "number": 96,
+      "title": "Try it yourself: Cost and rate limits",
+      "sourceSha256": "5ed468d39861ce55f1c72e22db23bea0aedea07b6d5de8260fcaf0ffdf2c6722",
+      "sphinxSource": "tutorial/pages/page-096.md"
+    },
+    {
+      "number": 97,
+      "title": "Learn the essentials: Closing the loop",
+      "sourceSha256": "b754fd6a056ee192ac618ad59715b1a6b6b2059e91de2c18d69a88e6cba2be87",
+      "sphinxSource": "tutorial/pages/page-097.md"
+    },
+    {
+      "number": 98,
+      "title": "A realistic example: Closing the loop",
+      "sourceSha256": "c83e9a2c6c211c0c6776083538df770d445c157f4e475126abd95e5b19f5bbae",
+      "sphinxSource": "tutorial/pages/page-098.md"
+    },
+    {
+      "number": 99,
+      "title": "Use PM CORE for this decision: Closing the loop",
+      "sourceSha256": "a46c50df261f9bb79771d4284c3f9a9beac6a1031622d74159030a2fe0f5aa9d",
+      "sphinxSource": "tutorial/pages/page-099.md"
+    },
+    {
+      "number": 100,
+      "title": "Try it yourself: Closing the loop",
+      "sourceSha256": "7b3fb66612739d30ae6c078936882b166a4c38506ce363ebfe84badbcd7249bb",
+      "sphinxSource": "tutorial/pages/page-100.md"
+    },
+    {
+      "number": 101,
+      "title": "Learn the essentials: Turn a raw request into a trustworthy starting point",
+      "sourceSha256": "0293d23697518ffc10bf79fdaa59ebca80230f314f562f355ca3f7b5bcf07421",
+      "sphinxSource": "tutorial/pages/page-101.md"
+    },
+    {
+      "number": 102,
+      "title": "A realistic example: Turn a raw request into a trustworthy starting point",
+      "sourceSha256": "5acbad82b2025b06cfece680edbaecfdd4f3837b76e7e73a1c7cf5088986f8f6",
+      "sphinxSource": "tutorial/pages/page-102.md"
+    },
+    {
+      "number": 103,
+      "title": "Use PM CORE for this decision: Turn a raw request into a trustworthy starting point",
+      "sourceSha256": "39f08ed0ddf402b01a01957c91db8df3eb0e5bfcac52aca6e112f117c5566121",
+      "sphinxSource": "tutorial/pages/page-103.md"
+    },
+    {
+      "number": 104,
+      "title": "Try it yourself: Turn a raw request into a trustworthy starting point",
+      "sourceSha256": "12765c3daccc50662209ee053b75d9d4a0477d24899aad91eebf1079c1efcf32",
+      "sphinxSource": "tutorial/pages/page-104.md"
+    },
+    {
+      "number": 105,
+      "title": "Learn the essentials: Give the project a clear owner and decision boundary",
+      "sourceSha256": "eb24dbcd2bc393b6bf77c2c8c59537ed28fa3c18d78dd1347fddfdd41a02e155",
+      "sphinxSource": "tutorial/pages/page-105.md"
+    },
+    {
+      "number": 106,
+      "title": "A realistic example: Give the project a clear owner and decision boundary",
+      "sourceSha256": "33d673db49214f40954b65a6ab0ef162cd2abf57a8d9b6a15d5f1f93acf02d28",
+      "sphinxSource": "tutorial/pages/page-106.md"
+    },
+    {
+      "number": 107,
+      "title": "Use PM CORE for this decision: Give the project a clear owner and decision boundary",
+      "sourceSha256": "6e6e40d6c2e8393a70ccf2aa73ababcf675496c99a528cd08958b074ac36aa3c",
+      "sphinxSource": "tutorial/pages/page-107.md"
+    },
+    {
+      "number": 108,
+      "title": "Try it yourself: Give the project a clear owner and decision boundary",
+      "sourceSha256": "f0d90782ee06868401c4b338c1930ca7b7e1ea6bd6b0a84d550a98f5c9bcdc06",
+      "sphinxSource": "tutorial/pages/page-108.md"
+    },
+    {
+      "number": 109,
+      "title": "Learn the essentials: Define what must be delivered and how success will be judged",
+      "sourceSha256": "a10b3ddc19bef1fcf94e5378dd0c3e891f8bcff52485eea0689c1cac7c294166",
+      "sphinxSource": "tutorial/pages/page-109.md"
+    },
+    {
+      "number": 110,
+      "title": "A realistic example: Define what must be delivered and how success will be judged",
+      "sourceSha256": "60b46db9c2f8cc4bf45d173f0a95bb3ad56f71fe34914ae15948ecba1916cb61",
+      "sphinxSource": "tutorial/pages/page-110.md"
+    },
+    {
+      "number": 111,
+      "title": "Use PM CORE for this decision: Define what must be delivered and how success will be judged",
+      "sourceSha256": "0a5c2dc23676d2ce08f574345da0337dfc5b478078b1a27f6795b58c2825fe0e",
+      "sphinxSource": "tutorial/pages/page-111.md"
+    },
+    {
+      "number": 112,
+      "title": "Try it yourself: Define what must be delivered and how success will be judged",
+      "sourceSha256": "18175eb04375b878a2d4833ed7979f6547524ba23e915f634a646cc995869d77",
+      "sphinxSource": "tutorial/pages/page-112.md"
+    },
+    {
+      "number": 113,
+      "title": "Learn the essentials: Break a large result into manageable work",
+      "sourceSha256": "f5632bda26c4628238a66073a5dc3ce6935bdbd305d608ad02cc16b2a6618ce4",
+      "sphinxSource": "tutorial/pages/page-113.md"
+    },
+    {
+      "number": 114,
+      "title": "A realistic example: Break a large result into manageable work",
+      "sourceSha256": "b0f39741061d21d0224632909a50b26187d3b2f696f2505a34fedbb1515b5309",
+      "sphinxSource": "tutorial/pages/page-114.md"
+    },
+    {
+      "number": 115,
+      "title": "Use PM CORE for this decision: Break a large result into manageable work",
+      "sourceSha256": "8ffa63f4c4a48c9bfd8f86cd751ac4acdf3a7649f88bc862e3df8dadd309e4b9",
+      "sphinxSource": "tutorial/pages/page-115.md"
+    },
+    {
+      "number": 116,
+      "title": "Try it yourself: Break a large result into manageable work",
+      "sourceSha256": "1a5945e71fdd7fe7bec7feffc69dcf42ed626a87a79679511095beda19e72c0b",
+      "sphinxSource": "tutorial/pages/page-116.md"
+    },
+    {
+      "number": 117,
+      "title": "Learn the essentials: Show which work must happen before other work",
+      "sourceSha256": "860da926756203586d2b9a06f61a99f15bee1a6cde1e695c0e74ee9d7f52c5f1",
+      "sphinxSource": "tutorial/pages/page-117.md"
+    },
+    {
+      "number": 118,
+      "title": "A realistic example: Show which work must happen before other work",
+      "sourceSha256": "55b3289dfa6db1ac0ab9594425f0f9e5092b27f64fe6a6da74f7b638d1bfb50a",
+      "sphinxSource": "tutorial/pages/page-118.md"
+    },
+    {
+      "number": 119,
+      "title": "Use PM CORE for this decision: Show which work must happen before other work",
+      "sourceSha256": "36ff135a236c1d60a5a27dd9bbb0632dc2b954b2149d6e6f4836ceb243abb5a5",
+      "sphinxSource": "tutorial/pages/page-119.md"
+    },
+    {
+      "number": 120,
+      "title": "Try it yourself: Show which work must happen before other work",
+      "sourceSha256": "cfffbe0b7eb9f6f51368241472d5c240b913ee64c8065da1d7313b3791afd873",
+      "sphinxSource": "tutorial/pages/page-120.md"
+    },
+    {
+      "number": 121,
+      "title": "Learn the essentials: Find the work chain that controls the finish date",
+      "sourceSha256": "8dd2226b765f56731561bedd096a47a9cc5d5f3429fb611fc0a686e961bb783b",
+      "sphinxSource": "tutorial/pages/page-121.md"
+    },
+    {
+      "number": 122,
+      "title": "A realistic example: Find the work chain that controls the finish date",
+      "sourceSha256": "bb611b3c2c798aa6ae6a9e10d2af90b8e7add8441ddf1c542afb053f947b7875",
+      "sphinxSource": "tutorial/pages/page-122.md"
+    },
+    {
+      "number": 123,
+      "title": "Use PM CORE for this decision: Find the work chain that controls the finish date",
+      "sourceSha256": "0d1ded68d26e866bbd9d5338b0e1198cfe63764126d691573e16a5fc7a2cf51e",
+      "sphinxSource": "tutorial/pages/page-123.md"
+    },
+    {
+      "number": 124,
+      "title": "Try it yourself: Find the work chain that controls the finish date",
+      "sourceSha256": "f959b362e25d25023bd7ee5a3a854cb4d85c95b01e2e3d0b5a761ba5e46f73f4",
+      "sphinxSource": "tutorial/pages/page-124.md"
+    },
+    {
+      "number": 125,
+      "title": "Learn the essentials: Check whether people and systems can actually do the work",
+      "sourceSha256": "e8b85263709cfa13adc7e76829b2eaa5f40e57688aec5c29c94cd87aaeef52b8",
+      "sphinxSource": "tutorial/pages/page-125.md"
+    },
+    {
+      "number": 126,
+      "title": "A realistic example: Check whether people and systems can actually do the work",
+      "sourceSha256": "d77ccb652ad26354cae0c8423da34f207abab92d55a6c42a576e214040d32e9b",
+      "sphinxSource": "tutorial/pages/page-126.md"
+    },
+    {
+      "number": 127,
+      "title": "Use PM CORE for this decision: Check whether people and systems can actually do the work",
+      "sourceSha256": "35aac48ad10b44cd2d029af7d8e8e6a999988a3bfeeee7d43dc0bc57f7d40d6b",
+      "sphinxSource": "tutorial/pages/page-127.md"
+    },
+    {
+      "number": 128,
+      "title": "Try it yourself: Check whether people and systems can actually do the work",
+      "sourceSha256": "a5357220a103a5da175dcc2801c862e61d4441e9e84b11117210b8d34571435c",
+      "sphinxSource": "tutorial/pages/page-128.md"
+    },
+    {
+      "number": 129,
+      "title": "Learn the essentials: Freeze the approved plan used for comparison",
+      "sourceSha256": "809b51e8860ad0a4cb6b4ebee8356cbb3ce3c848423fc23924c7bb6c8cb6f1da",
+      "sphinxSource": "tutorial/pages/page-129.md"
+    },
+    {
+      "number": 130,
+      "title": "A realistic example: Freeze the approved plan used for comparison",
+      "sourceSha256": "4b5df5cc53f91e341b37a6f4d491cb3520a1c49772ed6889948954012eae8ebf",
+      "sphinxSource": "tutorial/pages/page-130.md"
+    },
+    {
+      "number": 131,
+      "title": "Use PM CORE for this decision: Freeze the approved plan used for comparison",
+      "sourceSha256": "c54b9b43f6efb8fafc85e6125d56719a98489b05134a2e726918e4b541d80c31",
+      "sphinxSource": "tutorial/pages/page-131.md"
+    },
+    {
+      "number": 132,
+      "title": "Try it yourself: Freeze the approved plan used for comparison",
+      "sourceSha256": "be93eeac4f66f0c4bb19b608bef07b922c9155d3779454482bfd667a8ee2f0a8",
+      "sphinxSource": "tutorial/pages/page-132.md"
+    },
+    {
+      "number": 133,
+      "title": "Learn the essentials: Release only work that is ready and permitted",
+      "sourceSha256": "320a2edb745ba85937db309a52e9898a65ba7e5d2807daa89c6262cf9a9a4e48",
+      "sphinxSource": "tutorial/pages/page-133.md"
+    },
+    {
+      "number": 134,
+      "title": "A realistic example: Release only work that is ready and permitted",
+      "sourceSha256": "3b19be8e2852efcb8152ec8c334e8209c29651c351776b0b6022204ddbd403d8",
+      "sphinxSource": "tutorial/pages/page-134.md"
+    },
+    {
+      "number": 135,
+      "title": "Use PM CORE for this decision: Release only work that is ready and permitted",
+      "sourceSha256": "e80adc9ee4d07551c3636f37537a1aa9c8c54c594d75e6c06d6856a32c7bf5bc",
+      "sphinxSource": "tutorial/pages/page-135.md"
+    },
+    {
+      "number": 136,
+      "title": "Try it yourself: Release only work that is ready and permitted",
+      "sourceSha256": "8479b33ec6df231b6675112996507f6d98c79668e56af8f7a2579f3286cf5945",
+      "sphinxSource": "tutorial/pages/page-136.md"
+    },
+    {
+      "number": 137,
+      "title": "Learn the essentials: Move work through clear and valid states",
+      "sourceSha256": "ce860f1f4db28112bbfecccea7523c3492a6b2b7d57b022aadb6aaf8a38af5c5",
+      "sphinxSource": "tutorial/pages/page-137.md"
+    },
+    {
+      "number": 138,
+      "title": "A realistic example: Move work through clear and valid states",
+      "sourceSha256": "24975e676ecd1954cf86387f5665a15a8ecd999ce8372e726db29f8ba2adf47c",
+      "sphinxSource": "tutorial/pages/page-138.md"
+    },
+    {
+      "number": 139,
+      "title": "Use PM CORE for this decision: Move work through clear and valid states",
+      "sourceSha256": "d7bbcd3734733c6b7cc8295adf9e19d5e58ce2f79058f718716f24bdf953f030",
+      "sphinxSource": "tutorial/pages/page-139.md"
+    },
+    {
+      "number": 140,
+      "title": "Try it yourself: Move work through clear and valid states",
+      "sourceSha256": "8d2c22b9a329f30b04e992d1d3f4654f736d19a1b248fd82fc504814ca873fe7",
+      "sphinxSource": "tutorial/pages/page-140.md"
+    },
+    {
+      "number": 141,
+      "title": "Learn the essentials: Keep a trustworthy history of what changed",
+      "sourceSha256": "fb7e7245eb8f2fec2c2a2129ee0082e467854621c5bd6ad1bfc43ee617a65a95",
+      "sphinxSource": "tutorial/pages/page-141.md"
+    },
+    {
+      "number": 142,
+      "title": "A realistic example: Keep a trustworthy history of what changed",
+      "sourceSha256": "127dd5ae2f80e84cc221296db5a29d1ef8084db4a359e06dbb4f589554f65d8b",
+      "sphinxSource": "tutorial/pages/page-142.md"
+    },
+    {
+      "number": 143,
+      "title": "Use PM CORE for this decision: Keep a trustworthy history of what changed",
+      "sourceSha256": "9eafd47a6c28c4929f8edbd9daebc826974a442c35972d96117df95905061631",
+      "sphinxSource": "tutorial/pages/page-143.md"
+    },
+    {
+      "number": 144,
+      "title": "Try it yourself: Keep a trustworthy history of what changed",
+      "sourceSha256": "11df0b3ddbab58fdca099f7660caa520447689a2c45aeaf5cd84b5d2419c5565",
+      "sphinxSource": "tutorial/pages/page-144.md"
+    },
+    {
+      "number": 145,
+      "title": "Learn the essentials: Retry safely without doing the same action twice",
+      "sourceSha256": "1765ba1f8376e8169171ad71c7d90fcb2c0ea6baa377fc4872cc5709638fd298",
+      "sphinxSource": "tutorial/pages/page-145.md"
+    },
+    {
+      "number": 146,
+      "title": "A realistic example: Retry safely without doing the same action twice",
+      "sourceSha256": "8e231f04d6593f2932b168eca714a3a5adf9e1f66859b502b438cb1ca5420736",
+      "sphinxSource": "tutorial/pages/page-146.md"
+    },
+    {
+      "number": 147,
+      "title": "Use PM CORE for this decision: Retry safely without doing the same action twice",
+      "sourceSha256": "08b761c0d32e4e550b8286b9260fc92088c2558aa53244864af4cf56dbfa2b45",
+      "sphinxSource": "tutorial/pages/page-147.md"
+    },
+    {
+      "number": 148,
+      "title": "Try it yourself: Retry safely without doing the same action twice",
+      "sourceSha256": "7801cb555b8406a24b111b3ec7e3123588465a2b0883e283e434ebb6da22126f",
+      "sphinxSource": "tutorial/pages/page-148.md"
+    },
+    {
+      "number": 149,
+      "title": "Learn the essentials: See whether delivery is ahead of or behind the plan",
+      "sourceSha256": "bceeea39698d20835abe4024d56a91c8faecd2890a4a803f7b8360a5ebecf475",
+      "sphinxSource": "tutorial/pages/page-149.md"
+    },
+    {
+      "number": 150,
+      "title": "A realistic example: See whether delivery is ahead of or behind the plan",
+      "sourceSha256": "a9a522e930410f4d46a8a89c1bd48a0306eaade86c531939168c4e7307fa9b23",
+      "sphinxSource": "tutorial/pages/page-150.md"
+    },
+    {
+      "number": 151,
+      "title": "Use PM CORE for this decision: See whether delivery is ahead of or behind the plan",
+      "sourceSha256": "5ae4b64a2bde290ab7035c9882de0f2941fa07220d7173f671e38d59b78c9511",
+      "sphinxSource": "tutorial/pages/page-151.md"
+    },
+    {
+      "number": 152,
+      "title": "Try it yourself: See whether delivery is ahead of or behind the plan",
+      "sourceSha256": "3a3934ee373e2aa46d13eefc1deaa4136ae0b7cb63ade02f31f7c6f223efa0d6",
+      "sphinxSource": "tutorial/pages/page-152.md"
+    },
+    {
+      "number": 153,
+      "title": "Learn the essentials: See whether spending is above or below the plan",
+      "sourceSha256": "197e62facb39482e8261057b77fb7a3677f17a4c7d4299bec5ec6034a0f3c94c",
+      "sphinxSource": "tutorial/pages/page-153.md"
+    },
+    {
+      "number": 154,
+      "title": "A realistic example: See whether spending is above or below the plan",
+      "sourceSha256": "fdab6372cc9244cc3669355be1f21d07a250d429d028a8abe0cbc061ab1a13e0",
+      "sphinxSource": "tutorial/pages/page-154.md"
+    },
+    {
+      "number": 155,
+      "title": "Use PM CORE for this decision: See whether spending is above or below the plan",
+      "sourceSha256": "c2d6ddff2fb08829f40f96b7ea31ac1d4ea66273c8782ca67f34cb8447f71546",
+      "sphinxSource": "tutorial/pages/page-155.md"
+    },
+    {
+      "number": 156,
+      "title": "Try it yourself: See whether spending is above or below the plan",
+      "sourceSha256": "8f639526e9ddb7775b070f027180f6e227ce35d1bee38e90a3fc09c6211cdf15",
+      "sphinxSource": "tutorial/pages/page-156.md"
+    },
+    {
+      "number": 157,
+      "title": "Learn the essentials: Limit active work so teams can finish",
+      "sourceSha256": "d43bf6612c1b9dc1f227695fa62de4dfc2567ad45f058d61639bacb6319d7f68",
+      "sphinxSource": "tutorial/pages/page-157.md"
+    },
+    {
+      "number": 158,
+      "title": "A realistic example: Limit active work so teams can finish",
+      "sourceSha256": "846ff8e6dd3ed80f358c7335155fb90b5cd3f285a863e9c8f5bea435e823a146",
+      "sphinxSource": "tutorial/pages/page-158.md"
+    },
+    {
+      "number": 159,
+      "title": "Use PM CORE for this decision: Limit active work so teams can finish",
+      "sourceSha256": "04ae32c712d10e8b3427c3836aa3bbc6756b0bdc1de3c69703848c3df67f930e",
+      "sphinxSource": "tutorial/pages/page-159.md"
+    },
+    {
+      "number": 160,
+      "title": "Try it yourself: Limit active work so teams can finish",
+      "sourceSha256": "fbc0511a5f9530fe50a60ae8a27f984616a54083d1cf2045ff8240c74577238a",
+      "sphinxSource": "tutorial/pages/page-160.md"
+    },
+    {
+      "number": 161,
+      "title": "Learn the essentials: Risk and issue control",
+      "sourceSha256": "c627cd3d230cc5fb8b2a1e80b6f8ab71b7ef6cf25c738c50ef4a5f6f3a127570",
+      "sphinxSource": "tutorial/pages/page-161.md"
+    },
+    {
+      "number": 162,
+      "title": "A realistic example: Risk and issue control",
+      "sourceSha256": "bbb5b3372f97dc17f5e5b6ffc6eea9c8146d66eef35d46e444ab8d08fab7f842",
+      "sphinxSource": "tutorial/pages/page-162.md"
+    },
+    {
+      "number": 163,
+      "title": "Use PM CORE for this decision: Risk and issue control",
+      "sourceSha256": "347d42e8e162b230cf49115ca8b8eca7b3a8e34e8feb3b0ec142a217f21f8693",
+      "sphinxSource": "tutorial/pages/page-163.md"
+    },
+    {
+      "number": 164,
+      "title": "Try it yourself: Risk and issue control",
+      "sourceSha256": "8ffa99712fbd84baf47f377b4d053ffab7cf030d40fa3a154e85093e8e23e0d5",
+      "sphinxSource": "tutorial/pages/page-164.md"
+    },
+    {
+      "number": 165,
+      "title": "Learn the essentials: Change control",
+      "sourceSha256": "586ab46248b4cc74aaadb1deda52f8461d6fb21a22f562451ce9acfd64ed0306",
+      "sphinxSource": "tutorial/pages/page-165.md"
+    },
+    {
+      "number": 166,
+      "title": "A realistic example: Change control",
+      "sourceSha256": "4dddf2360ba4bedecc0857a1c2986877e1c273399d2a12c7ecd3d9f828713436",
+      "sphinxSource": "tutorial/pages/page-166.md"
+    },
+    {
+      "number": 167,
+      "title": "Use PM CORE for this decision: Change control",
+      "sourceSha256": "d888c0b105de72e29528864a49ab8def33cdf7c0b432598e3a17644127e89d02",
+      "sphinxSource": "tutorial/pages/page-167.md"
+    },
+    {
+      "number": 168,
+      "title": "Try it yourself: Change control",
+      "sourceSha256": "d2092290573800397bbe051f22a72e00c2e6ecb3f90263e3a2da4fd7870d9814",
+      "sphinxSource": "tutorial/pages/page-168.md"
+    },
+    {
+      "number": 169,
+      "title": "Learn the essentials: Detect operating problems before they become surprises",
+      "sourceSha256": "0eeea7197d8e28d157530821767759401963e7338f0e9632a7db4cbe46fa19db",
+      "sphinxSource": "tutorial/pages/page-169.md"
+    },
+    {
+      "number": 170,
+      "title": "A realistic example: Detect operating problems before they become surprises",
+      "sourceSha256": "68b45fea2fda0f7ffd2850787606241e023e1c35fa2b1c1894f03636e3f1c855",
+      "sphinxSource": "tutorial/pages/page-170.md"
+    },
+    {
+      "number": 171,
+      "title": "Use PM CORE for this decision: Detect operating problems before they become surprises",
+      "sourceSha256": "ec55142da1caedd6ba298ba8c955a3544818e94507ea868c314f7ab8858056b8",
+      "sphinxSource": "tutorial/pages/page-171.md"
+    },
+    {
+      "number": 172,
+      "title": "Try it yourself: Detect operating problems before they become surprises",
+      "sourceSha256": "6d6360cfaeeabc9dbac59f045afc360c3f05ee351c221ca29945688674d7be65",
+      "sphinxSource": "tutorial/pages/page-172.md"
+    },
+    {
+      "number": 173,
+      "title": "Learn the essentials: Acceptance and closure",
+      "sourceSha256": "1959711131e6d75e2456bf6ef0432d9ebda60aacf2a9973e49e249c88813b2da",
+      "sphinxSource": "tutorial/pages/page-173.md"
+    },
+    {
+      "number": 174,
+      "title": "A realistic example: Acceptance and closure",
+      "sourceSha256": "0c177fe16ae31dc325a33b84868f3be386d262063f297d2d5d94c3a902a530e9",
+      "sphinxSource": "tutorial/pages/page-174.md"
+    },
+    {
+      "number": 175,
+      "title": "Use PM CORE for this decision: Acceptance and closure",
+      "sourceSha256": "931932c4ebced4ea3a5f97a7728a161f6d26222aba2aab70762498aa061b8e3a",
+      "sphinxSource": "tutorial/pages/page-175.md"
+    },
+    {
+      "number": 176,
+      "title": "Try it yourself: Acceptance and closure",
+      "sourceSha256": "5668670044dc66665c629293b26df3acd41906f9377c87402cf2419150e56d8c",
+      "sphinxSource": "tutorial/pages/page-176.md"
+    },
+    {
+      "number": 177,
+      "title": "Learn the essentials: Keep ownership until the promised benefit is measured",
+      "sourceSha256": "4f2228c4b8546d482d3a68e875eaf08d46e03dc194cf9b06a2a3b2a3695e3e43",
+      "sphinxSource": "tutorial/pages/page-177.md"
+    },
+    {
+      "number": 178,
+      "title": "A realistic example: Keep ownership until the promised benefit is measured",
+      "sourceSha256": "b44a3823480d5f523bf4ada7bf83218d396591bfae05955d047e658666a58743",
+      "sphinxSource": "tutorial/pages/page-178.md"
+    },
+    {
+      "number": 179,
+      "title": "Use PM CORE for this decision: Keep ownership until the promised benefit is measured",
+      "sourceSha256": "6eb4708c4af18b59fc7d0e5dfb3d654565f591edb4f5423ad3ed643ba512ada7",
+      "sphinxSource": "tutorial/pages/page-179.md"
+    },
+    {
+      "number": 180,
+      "title": "Try it yourself: Keep ownership until the promised benefit is measured",
+      "sourceSha256": "8d087676ac19b90ccf51cb253252b7bb889dbae9c7cfd6393043d1989a6146c1",
+      "sphinxSource": "tutorial/pages/page-180.md"
+    },
+    {
+      "number": 181,
+      "title": "Learn the essentials: Find and reuse a proven procedure before creating another",
+      "sourceSha256": "f26e9caa2c62609fbe792f49dac509aace4dc944978900a653ec1b8956244448",
+      "sphinxSource": "tutorial/pages/page-181.md"
+    },
+    {
+      "number": 182,
+      "title": "A realistic example: Find and reuse a proven procedure before creating another",
+      "sourceSha256": "767378df8578ed02ffa95d77f7879ec17defc46de593c04203ebbfe251a10b22",
+      "sphinxSource": "tutorial/pages/page-182.md"
+    },
+    {
+      "number": 183,
+      "title": "Use PM CORE for this decision: Find and reuse a proven procedure before creating another",
+      "sourceSha256": "6cb0fd2dab9efaba01879030986223ee0b477be9133aec32b3d0d74b2b201030",
+      "sphinxSource": "tutorial/pages/page-183.md"
+    },
+    {
+      "number": 184,
+      "title": "Try it yourself: Find and reuse a proven procedure before creating another",
+      "sourceSha256": "6e785a86d0ac0cd3a62451e557b8c19f4d0a328a449c52e655c810d68e3d5ca5",
+      "sphinxSource": "tutorial/pages/page-184.md"
+    },
+    {
+      "number": 185,
+      "title": "Learn the essentials: Review a reusable procedure before anyone depends on it",
+      "sourceSha256": "28c80266d97e95ddeb2c55f871fed2be53ee34acf52139a87f086c159cf18a84",
+      "sphinxSource": "tutorial/pages/page-185.md"
+    },
+    {
+      "number": 186,
+      "title": "A realistic example: Review a reusable procedure before anyone depends on it",
+      "sourceSha256": "7b88c71b5047d0bb7663f53039feb65acaff9f8d5cea865149aba31df9926702",
+      "sphinxSource": "tutorial/pages/page-186.md"
+    },
+    {
+      "number": 187,
+      "title": "Use PM CORE for this decision: Review a reusable procedure before anyone depends on it",
+      "sourceSha256": "8a3d8b43051576f305667f0d410db8034fca637e5e787fde1d3827373f9e186b",
+      "sphinxSource": "tutorial/pages/page-187.md"
+    },
+    {
+      "number": 188,
+      "title": "Try it yourself: Review a reusable procedure before anyone depends on it",
+      "sourceSha256": "fbbfd4bd94599678977c34ef6fa76eeaaccb867b12b25e7fcc5d554edf18d627",
+      "sphinxSource": "tutorial/pages/page-188.md"
+    },
+    {
+      "number": 189,
+      "title": "Learn the essentials: Turn repeated evidence into a reviewable improvement idea",
+      "sourceSha256": "b3056663848c78a4c9bff7deb9c87096e9626bd406b9ec6d619f23a37a981823",
+      "sphinxSource": "tutorial/pages/page-189.md"
+    },
+    {
+      "number": 190,
+      "title": "A realistic example: Turn repeated evidence into a reviewable improvement idea",
+      "sourceSha256": "6c986f80723eb9cf97f13c8e4b27cd85ccbf74846ade769d9934d7b870c440e7",
+      "sphinxSource": "tutorial/pages/page-190.md"
+    },
+    {
+      "number": 191,
+      "title": "Use PM CORE for this decision: Turn repeated evidence into a reviewable improvement idea",
+      "sourceSha256": "ef2b4aebbf8a5150bbd28d991e061b8a4d6c1ca1f4b7b1b293329c73522ae187",
+      "sphinxSource": "tutorial/pages/page-191.md"
+    },
+    {
+      "number": 192,
+      "title": "Try it yourself: Turn repeated evidence into a reviewable improvement idea",
+      "sourceSha256": "d7f0ac219278e1049d2de403059e26fd33f5ca739c69f3a184816ee81cd786b5",
+      "sphinxSource": "tutorial/pages/page-192.md"
+    },
+    {
+      "number": 193,
+      "title": "Learn the essentials: Cost and rate governance",
+      "sourceSha256": "f2ba3af92dc3628e3e503da13e643c8a397f3a2f433cb48afc1d5da09162e859",
+      "sphinxSource": "tutorial/pages/page-193.md"
+    },
+    {
+      "number": 194,
+      "title": "A realistic example: Cost and rate governance",
+      "sourceSha256": "e15ca113f00dd018fcedf6209c27ebd27fd61350d460bf97f59f2c963018e936",
+      "sphinxSource": "tutorial/pages/page-194.md"
+    },
+    {
+      "number": 195,
+      "title": "Use PM CORE for this decision: Cost and rate governance",
+      "sourceSha256": "7c93f580de56436d891548646ea092efbd5b7c1abbecfed2a2872926a98ed9db",
+      "sphinxSource": "tutorial/pages/page-195.md"
+    },
+    {
+      "number": 196,
+      "title": "Try it yourself: Cost and rate governance",
+      "sourceSha256": "2e145301c0a8ca9fc1bdf923ae258a5be4c880003f185f28895c888a7f820c9e",
+      "sphinxSource": "tutorial/pages/page-196.md"
+    },
+    {
+      "number": 197,
+      "title": "Learn the essentials: Preview a data move before making it permanent",
+      "sourceSha256": "9431897b0ec38cfee3d619543f238207c340744c1330bb641aab3beee11d8fbe",
+      "sphinxSource": "tutorial/pages/page-197.md"
+    },
+    {
+      "number": 198,
+      "title": "A realistic example: Preview a data move before making it permanent",
+      "sourceSha256": "52c5db0b4918fb22339eedcc9a3321b64b527811e51b07dfaf186604a15c2dce",
+      "sphinxSource": "tutorial/pages/page-198.md"
+    },
+    {
+      "number": 199,
+      "title": "Use PM CORE for this decision: Preview a data move before making it permanent",
+      "sourceSha256": "1cabbedc05e2903eab3205487bda34cfdd6d22cc19538031a946f2ff110e73c4",
+      "sphinxSource": "tutorial/pages/page-199.md"
+    },
+    {
+      "number": 200,
+      "title": "Try it yourself: Preview a data move before making it permanent",
+      "sourceSha256": "14e2cbb3690f699afeb3a67fb3840548e9cc084c8982915b9d293ecdcaf939d3",
+      "sphinxSource": "tutorial/pages/page-200.md"
+    },
+    {
+      "number": 201,
+      "title": "Learn the essentials: Portfolio strategy",
+      "sourceSha256": "87e9b1ada74d84a90c9d83f5c1f90dabb8a7a18f921f25fc1ef35af4ffc59840",
+      "sphinxSource": "tutorial/pages/page-201.md"
+    },
+    {
+      "number": 202,
+      "title": "A realistic example: Portfolio strategy",
+      "sourceSha256": "a42dfe262dba297fdfae110ea47f0c15b4ca83d3aec8cce5a16c83cc52f58c78",
+      "sphinxSource": "tutorial/pages/page-202.md"
+    },
+    {
+      "number": 203,
+      "title": "Use PM CORE for this decision: Portfolio strategy",
+      "sourceSha256": "c26202a1cbb04f3fba687a424e4bc38933ac875674b0e835be8114c70a58e6d5",
+      "sphinxSource": "tutorial/pages/page-203.md"
+    },
+    {
+      "number": 204,
+      "title": "Try it yourself: Portfolio strategy",
+      "sourceSha256": "933eac219e87169ec3abfadcf17b53c85ff55d5a70f8e1be2813a155023976ac",
+      "sphinxSource": "tutorial/pages/page-204.md"
+    },
+    {
+      "number": 205,
+      "title": "Learn the essentials: Investment hypothesis",
+      "sourceSha256": "a7c0423f35c8ce93ed4463b5d3321857aaf59dc58df003e0e614b4fedf95b384",
+      "sphinxSource": "tutorial/pages/page-205.md"
+    },
+    {
+      "number": 206,
+      "title": "A realistic example: Investment hypothesis",
+      "sourceSha256": "109003c06068ccf440ebddf8f1e98de6bbe39d11fc38ecad9c5d17ec810275af",
+      "sphinxSource": "tutorial/pages/page-206.md"
+    },
+    {
+      "number": 207,
+      "title": "Use PM CORE for this decision: Investment hypothesis",
+      "sourceSha256": "f0f581cc5c7893aa788c11cb408d921be5c5e3ac69198a8890f1456d91cf7bd5",
+      "sphinxSource": "tutorial/pages/page-207.md"
+    },
+    {
+      "number": 208,
+      "title": "Try it yourself: Investment hypothesis",
+      "sourceSha256": "0e06892d1c34aa432b7b7f457174ce92f898afc6a9df7f98c24f5e1d5754f8b4",
+      "sphinxSource": "tutorial/pages/page-208.md"
+    },
+    {
+      "number": 209,
+      "title": "Learn the essentials: Capital allocation",
+      "sourceSha256": "afe2857978b204bbfb50a205eb0102b94fc94f410b658ca7e7bc7209297f01cf",
+      "sphinxSource": "tutorial/pages/page-209.md"
+    },
+    {
+      "number": 210,
+      "title": "A realistic example: Capital allocation",
+      "sourceSha256": "064cd57368e4a82b56c4d2c3b4fe1b7a60c2920895c0e597873f51775c235c94",
+      "sphinxSource": "tutorial/pages/page-210.md"
+    },
+    {
+      "number": 211,
+      "title": "Use PM CORE for this decision: Capital allocation",
+      "sourceSha256": "7d3a131f47f711efa4ac794f79e5063527ff2cf0906596b98bff2421a71f3efd",
+      "sphinxSource": "tutorial/pages/page-211.md"
+    },
+    {
+      "number": 212,
+      "title": "Try it yourself: Capital allocation",
+      "sourceSha256": "e0819fdf0f9db664ea19317895a48a651cadfea0e8d647071ce7affc2e526336",
+      "sphinxSource": "tutorial/pages/page-212.md"
+    },
+    {
+      "number": 213,
+      "title": "Learn the essentials: Strategic outcomes",
+      "sourceSha256": "ad3f72ed6067eea4700b1c9d5ed898402044047d64d58697480eb1d38f35913c",
+      "sphinxSource": "tutorial/pages/page-213.md"
+    },
+    {
+      "number": 214,
+      "title": "A realistic example: Strategic outcomes",
+      "sourceSha256": "9ae9edfd16b936a8cc79dca9af49414f4eef70f25bf42ad7310ee2e2e770c524",
+      "sphinxSource": "tutorial/pages/page-214.md"
+    },
+    {
+      "number": 215,
+      "title": "Use PM CORE for this decision: Strategic outcomes",
+      "sourceSha256": "c8ad9ff0bf45f730085771f1c03c50a27fcac63413c06bbb79f1c21eb50b0061",
+      "sphinxSource": "tutorial/pages/page-215.md"
+    },
+    {
+      "number": 216,
+      "title": "Try it yourself: Strategic outcomes",
+      "sourceSha256": "e42b2f7d7713a573eda1f0fb529416eedd32c4dcb293fe35be9dad83ca377cec",
+      "sphinxSource": "tutorial/pages/page-216.md"
+    },
+    {
+      "number": 217,
+      "title": "Learn the essentials: Risk appetite and tolerance",
+      "sourceSha256": "8e348931c5852587aaa1f24f1d7fcd2b72050252eec8134c9c04bbdce0679261",
+      "sphinxSource": "tutorial/pages/page-217.md"
+    },
+    {
+      "number": 218,
+      "title": "A realistic example: Risk appetite and tolerance",
+      "sourceSha256": "ce5085745c1c94483b90d10d979b89a0cb5840cb9e4541cfd35f28a78dbb9299",
+      "sphinxSource": "tutorial/pages/page-218.md"
+    },
+    {
+      "number": 219,
+      "title": "Use PM CORE for this decision: Risk appetite and tolerance",
+      "sourceSha256": "65a1f08ef562ff9e055ebf07835f764c545fb3ad6b42ab60c21f55f079811329",
+      "sphinxSource": "tutorial/pages/page-219.md"
+    },
+    {
+      "number": 220,
+      "title": "Try it yourself: Risk appetite and tolerance",
+      "sourceSha256": "829f0385d4393c68cec99fc6f9d3df50453d90e1b8731247ab9b23a964cae026",
+      "sphinxSource": "tutorial/pages/page-220.md"
+    },
+    {
+      "number": 221,
+      "title": "Learn the essentials: Decision rights",
+      "sourceSha256": "f720a54d71fb0f3e78ea872cb631b99b63b9b46779520b0f1023e9c1c62b85db",
+      "sphinxSource": "tutorial/pages/page-221.md"
+    },
+    {
+      "number": 222,
+      "title": "A realistic example: Decision rights",
+      "sourceSha256": "4fffbc0c82b45f04dc3bfadd32faf145ba3a0a0b033fef05aab1d3a0c3c14e25",
+      "sphinxSource": "tutorial/pages/page-222.md"
+    },
+    {
+      "number": 223,
+      "title": "Use PM CORE for this decision: Decision rights",
+      "sourceSha256": "26d335e3a6d4c9189ac1fd0ef64ec9dbeb8be7b31658a5bab3bd98930b630d99",
+      "sphinxSource": "tutorial/pages/page-223.md"
+    },
+    {
+      "number": 224,
+      "title": "Try it yourself: Decision rights",
+      "sourceSha256": "995ea84f4eaa0605a6d4caf31c95a4acf7ec28923f7ac1f22c364ae2354656a5",
+      "sphinxSource": "tutorial/pages/page-224.md"
+    },
+    {
+      "number": 225,
+      "title": "Learn the essentials: Maker-checker independence",
+      "sourceSha256": "32bcd08b75942441d0823c066b44e254cd6942d97179bd53e29d65e996fbaf3a",
+      "sphinxSource": "tutorial/pages/page-225.md"
+    },
+    {
+      "number": 226,
+      "title": "A realistic example: Maker-checker independence",
+      "sourceSha256": "6887292a46770b2b05cc413a1691f57cfccd297cfba09fe00cf66b3715e55894",
+      "sphinxSource": "tutorial/pages/page-226.md"
+    },
+    {
+      "number": 227,
+      "title": "Use PM CORE for this decision: Maker-checker independence",
+      "sourceSha256": "69fcb82172f9f750a6d24d87d520c2ce1143cb3acfb08714babd8f838f423251",
+      "sphinxSource": "tutorial/pages/page-227.md"
+    },
+    {
+      "number": 228,
+      "title": "Try it yourself: Maker-checker independence",
+      "sourceSha256": "6e18467f5d6023bb8479498122dc1cce9dd46a4826b1fe1a5a9fe3b23642e944",
+      "sphinxSource": "tutorial/pages/page-228.md"
+    },
+    {
+      "number": 229,
+      "title": "Learn the essentials: Scenario planning",
+      "sourceSha256": "5c2dec09ec201c66e1ba0b1e62d2ac988d8913b6f8c7752f50e31f90a618c692",
+      "sphinxSource": "tutorial/pages/page-229.md"
+    },
+    {
+      "number": 230,
+      "title": "A realistic example: Scenario planning",
+      "sourceSha256": "e1fbd2a8dd3d08630ef15ef1454b4d0f7beed91c8dbe956c6069e8b65a705b13",
+      "sphinxSource": "tutorial/pages/page-230.md"
+    },
+    {
+      "number": 231,
+      "title": "Use PM CORE for this decision: Scenario planning",
+      "sourceSha256": "4ad485fd3f03663253a4cf5ae3b36314cacee6320ad9f0b0a5bfd40de1af8a44",
+      "sphinxSource": "tutorial/pages/page-231.md"
+    },
+    {
+      "number": 232,
+      "title": "Try it yourself: Scenario planning",
+      "sourceSha256": "26504f463911eb3789023b781c707c4a6861bcb634a72e061166a3fa9761668b",
+      "sphinxSource": "tutorial/pages/page-232.md"
+    },
+    {
+      "number": 233,
+      "title": "Learn the essentials: Cross-project dependencies",
+      "sourceSha256": "b3209071f635fabdfaa2c53e6b0115b7795ed1871e1b6810aef5ad0ee9535914",
+      "sphinxSource": "tutorial/pages/page-233.md"
+    },
+    {
+      "number": 234,
+      "title": "A realistic example: Cross-project dependencies",
+      "sourceSha256": "d9405e9f0a641c612a41aa8e91468549be4c5fbe09afa7a03eae8fd58113feb3",
+      "sphinxSource": "tutorial/pages/page-234.md"
+    },
+    {
+      "number": 235,
+      "title": "Use PM CORE for this decision: Cross-project dependencies",
+      "sourceSha256": "6c0e869e7f70f62984e3d23a2d50c1ff5805a4f77e4b6ffaec3dba03ad4c52ca",
+      "sphinxSource": "tutorial/pages/page-235.md"
+    },
+    {
+      "number": 236,
+      "title": "Try it yourself: Cross-project dependencies",
+      "sourceSha256": "2edea877578c5fc69b585915bc87fbb21111c38137900e3c1da9dc8c4512ea23",
+      "sphinxSource": "tutorial/pages/page-236.md"
+    },
+    {
+      "number": 237,
+      "title": "Learn the essentials: Scarce-resource trade-offs",
+      "sourceSha256": "8aca9f7081d626028ca2d0e6e15baebd1b826760e1580fe313332b83a67bf37e",
+      "sphinxSource": "tutorial/pages/page-237.md"
+    },
+    {
+      "number": 238,
+      "title": "A realistic example: Scarce-resource trade-offs",
+      "sourceSha256": "3ecaa4c199bc75f9c6e7b17ae54ccbdd5cbc5eb7fe355f363e0bb8064c8b2dc5",
+      "sphinxSource": "tutorial/pages/page-238.md"
+    },
+    {
+      "number": 239,
+      "title": "Use PM CORE for this decision: Scarce-resource trade-offs",
+      "sourceSha256": "0096192e86a9d4a84f1d1d924aba435f1c97534d0ecf05e598d653c56421b084",
+      "sphinxSource": "tutorial/pages/page-239.md"
+    },
+    {
+      "number": 240,
+      "title": "Try it yourself: Scarce-resource trade-offs",
+      "sourceSha256": "6dac10e39893a8f2063f6036074ae02197aba1b36abea7f29dcb54a506affe7d",
+      "sphinxSource": "tutorial/pages/page-240.md"
+    },
+    {
+      "number": 241,
+      "title": "Learn the essentials: Executive scorecards",
+      "sourceSha256": "733414a9b9074fbedee4a35ab5cffda6fd1dae6826809e3eee4a30dc8f18ff77",
+      "sphinxSource": "tutorial/pages/page-241.md"
+    },
+    {
+      "number": 242,
+      "title": "A realistic example: Executive scorecards",
+      "sourceSha256": "2771eb1ad172d8ebad8a00435b8a8eb4b175d0abd7fd42a08789049785f1f58c",
+      "sphinxSource": "tutorial/pages/page-242.md"
+    },
+    {
+      "number": 243,
+      "title": "Use PM CORE for this decision: Executive scorecards",
+      "sourceSha256": "87e171dc57153c1ef14dea4fa0b85c2ccf56f35b0dbbb50d5e905f58f047cc73",
+      "sphinxSource": "tutorial/pages/page-243.md"
+    },
+    {
+      "number": 244,
+      "title": "Try it yourself: Executive scorecards",
+      "sourceSha256": "41710da3bda4c5bea2711e3a1420f0dee26eb22a2a8f1ada7ccbac8269641726",
+      "sphinxSource": "tutorial/pages/page-244.md"
+    },
+    {
+      "number": 245,
+      "title": "Learn the essentials: Compare investments by value, return, and payback time",
+      "sourceSha256": "ccc26cb92910fc383fbc19a2cf06676f5896737ceeef718302fc2dd56f25315a",
+      "sphinxSource": "tutorial/pages/page-245.md"
+    },
+    {
+      "number": 246,
+      "title": "A realistic example: Compare investments by value, return, and payback time",
+      "sourceSha256": "34bf2bfed1523410ce070632ee715e5651451a66ca6053881fb4ebb590151242",
+      "sphinxSource": "tutorial/pages/page-246.md"
+    },
+    {
+      "number": 247,
+      "title": "Use PM CORE for this decision: Compare investments by value, return, and payback time",
+      "sourceSha256": "d791f84da050a56b04939fcafc1941fb3d6ea2bfe079d73a9942233d2a013535",
+      "sphinxSource": "tutorial/pages/page-247.md"
+    },
+    {
+      "number": 248,
+      "title": "Try it yourself: Compare investments by value, return, and payback time",
+      "sourceSha256": "c9acd760ad4f76a6e042de76a50cd785b66ad1cc07340d56782207e5fd4d2c18",
+      "sphinxSource": "tutorial/pages/page-248.md"
+    },
+    {
+      "number": 249,
+      "title": "Learn the essentials: Make reversible commitments before irreversible ones",
+      "sourceSha256": "d19651b944ee1b4864651d639b62c9a8a0e3e3221a23f7dd1d30a36a7fdab7c1",
+      "sphinxSource": "tutorial/pages/page-249.md"
+    },
+    {
+      "number": 250,
+      "title": "A realistic example: Make reversible commitments before irreversible ones",
+      "sourceSha256": "24b92dcc222ebb8761ed6709563920dab797b7174b9880ec8b288733861e6b97",
+      "sphinxSource": "tutorial/pages/page-250.md"
+    },
+    {
+      "number": 251,
+      "title": "Use PM CORE for this decision: Make reversible commitments before irreversible ones",
+      "sourceSha256": "26bf6942a113386b5f8e8982bfd5831fa983f456b4a63eef0fef5aeecbdf8d71",
+      "sphinxSource": "tutorial/pages/page-251.md"
+    },
+    {
+      "number": 252,
+      "title": "Try it yourself: Make reversible commitments before irreversible ones",
+      "sourceSha256": "4e0c116ce799814a8b2316a5755ed4c54e7b19b170f940fab4f2c7c1b3b2cab7",
+      "sphinxSource": "tutorial/pages/page-252.md"
+    },
+    {
+      "number": 253,
+      "title": "Learn the essentials: Cybersecurity and privacy",
+      "sourceSha256": "096a014eec3212f49187b492e0ff7337b53e4834119ceedf8a241aae30b0dc30",
+      "sphinxSource": "tutorial/pages/page-253.md"
+    },
+    {
+      "number": 254,
+      "title": "A realistic example: Cybersecurity and privacy",
+      "sourceSha256": "5b76c7e3819842338712e1521561c82c4edfd7d2706db762f80015a93e807e59",
+      "sphinxSource": "tutorial/pages/page-254.md"
+    },
+    {
+      "number": 255,
+      "title": "Use PM CORE for this decision: Cybersecurity and privacy",
+      "sourceSha256": "027a1be6a6928551008888a37637f91ecbaeb8f11177c54172fb318bd4f3b669",
+      "sphinxSource": "tutorial/pages/page-255.md"
+    },
+    {
+      "number": 256,
+      "title": "Try it yourself: Cybersecurity and privacy",
+      "sourceSha256": "7f5942ff03ca1bc6500e5f94e46162521a224ed4d50afb0c9ffffd98ee584b04",
+      "sphinxSource": "tutorial/pages/page-256.md"
+    },
+    {
+      "number": 257,
+      "title": "Learn the essentials: Operational resilience",
+      "sourceSha256": "8d4cd7a14f58aecd79714ea69ea8021c5b73038ffaf70bb9a1840015baf05ce3",
+      "sphinxSource": "tutorial/pages/page-257.md"
+    },
+    {
+      "number": 258,
+      "title": "A realistic example: Operational resilience",
+      "sourceSha256": "2f514b39d3a1eac282fa65f2611f5e12c3b2e59d160c9123ab7d82cdbdb3c7ff",
+      "sphinxSource": "tutorial/pages/page-258.md"
+    },
+    {
+      "number": 259,
+      "title": "Use PM CORE for this decision: Operational resilience",
+      "sourceSha256": "e22002640510917a67498846fb2e970e83ed61c8c1a8e534508cb8f8030a86a5",
+      "sphinxSource": "tutorial/pages/page-259.md"
+    },
+    {
+      "number": 260,
+      "title": "Try it yourself: Operational resilience",
+      "sourceSha256": "511a0d5136ec24926fa80e12e54d7e6020dcb3f9efc41e19697adbae964ed9d3",
+      "sphinxSource": "tutorial/pages/page-260.md"
+    },
+    {
+      "number": 261,
+      "title": "Learn the essentials: Use AI advice without confusing confidence with proof",
+      "sourceSha256": "c9b70a32f3ada144084b3412b119351149bd5dfa2632c12a8c4223009bad016b",
+      "sphinxSource": "tutorial/pages/page-261.md"
+    },
+    {
+      "number": 262,
+      "title": "A realistic example: Use AI advice without confusing confidence with proof",
+      "sourceSha256": "cdc558d2a3516db9a7b3e4400f6e3dce2216359cdf863e7a1753495638dcb376",
+      "sphinxSource": "tutorial/pages/page-262.md"
+    },
+    {
+      "number": 263,
+      "title": "Use PM CORE for this decision: Use AI advice without confusing confidence with proof",
+      "sourceSha256": "a7f2edd5377404a9a8188e6be1343418117e83343d11bb0bf1f95bc64f7f7b71",
+      "sphinxSource": "tutorial/pages/page-263.md"
+    },
+    {
+      "number": 264,
+      "title": "Try it yourself: Use AI advice without confusing confidence with proof",
+      "sourceSha256": "2c3092de0850b663643b1f066627796d0125878238fc5d20228b5a4e2186dc65",
+      "sphinxSource": "tutorial/pages/page-264.md"
+    },
+    {
+      "number": 265,
+      "title": "Learn the essentials: Learning as an investment",
+      "sourceSha256": "99ab5ed48b492dac49b88bf60e666175150bc4f78130bdc260bbb70194ff9ed8",
+      "sphinxSource": "tutorial/pages/page-265.md"
+    },
+    {
+      "number": 266,
+      "title": "A realistic example: Learning as an investment",
+      "sourceSha256": "9a00bbe6abb95a682c634d2246b7f4ef0f6e9957778d98b22a9480129175a469",
+      "sphinxSource": "tutorial/pages/page-266.md"
+    },
+    {
+      "number": 267,
+      "title": "Use PM CORE for this decision: Learning as an investment",
+      "sourceSha256": "91e4318d212729f153eb9b82377f32f0d73d56abe7e07c826f99dc2ab2057c57",
+      "sphinxSource": "tutorial/pages/page-267.md"
+    },
+    {
+      "number": 268,
+      "title": "Try it yourself: Learning as an investment",
+      "sourceSha256": "1f388aec016e91e6689fd6689dcafe33beb4661f39590b4ebf40bf569aee479e",
+      "sphinxSource": "tutorial/pages/page-268.md"
+    },
+    {
+      "number": 269,
+      "title": "Learn the essentials: Benefits ownership",
+      "sourceSha256": "6a5f04b468be7dc5feaf5c78620330f158f08a3274e62b748217b994880682ab",
+      "sphinxSource": "tutorial/pages/page-269.md"
+    },
+    {
+      "number": 270,
+      "title": "A realistic example: Benefits ownership",
+      "sourceSha256": "4b615984595269bc4078930ac88a70b20be180a1399d8f8366215b5300d1284d",
+      "sphinxSource": "tutorial/pages/page-270.md"
+    },
+    {
+      "number": 271,
+      "title": "Use PM CORE for this decision: Benefits ownership",
+      "sourceSha256": "7311864ddc646f7f0536b1511ba3a85b81d13096f46ccd700e4dce2a69f09ec0",
+      "sphinxSource": "tutorial/pages/page-271.md"
+    },
+    {
+      "number": 272,
+      "title": "Try it yourself: Benefits ownership",
+      "sourceSha256": "abdfeded05ccc27d6c9fbcc0d22461e4046d6983ac2da9a5d8324fb41a359f9f",
+      "sphinxSource": "tutorial/pages/page-272.md"
+    },
+    {
+      "number": 273,
+      "title": "Learn the essentials: Executive intervention",
+      "sourceSha256": "17fbd6248cf05b760cc68c4d345fab8d0e8a57b7a02ab72fc660dca82cf78651",
+      "sphinxSource": "tutorial/pages/page-273.md"
+    },
+    {
+      "number": 274,
+      "title": "A realistic example: Executive intervention",
+      "sourceSha256": "1b23d5a54d97b758ecc2107e37c444d03a55efdb65d9ea9b12c5b63df9f34573",
+      "sphinxSource": "tutorial/pages/page-274.md"
+    },
+    {
+      "number": 275,
+      "title": "Use PM CORE for this decision: Executive intervention",
+      "sourceSha256": "0c32bf42b558e8a3782061ac959113de19e5c96c559e137cf20c8a60151a7127",
+      "sphinxSource": "tutorial/pages/page-275.md"
+    },
+    {
+      "number": 276,
+      "title": "Try it yourself: Executive intervention",
+      "sourceSha256": "02fae5d953f44134ce9379245dcc96faa70f3a9d2fc1a826837d5c1cbdaa50f1",
+      "sphinxSource": "tutorial/pages/page-276.md"
+    },
+    {
+      "number": 277,
+      "title": "Learn the essentials: Closure and institutional memory",
+      "sourceSha256": "4d8f940ad556067926f15d3702a391b6e9127af8af448ddd94838554e0dd03b0",
+      "sphinxSource": "tutorial/pages/page-277.md"
+    },
+    {
+      "number": 278,
+      "title": "A realistic example: Closure and institutional memory",
+      "sourceSha256": "418f56f81169a0fb405a9d221dcc7b4388a7c15dd7072898562415df7f13c104",
+      "sphinxSource": "tutorial/pages/page-278.md"
+    },
+    {
+      "number": 279,
+      "title": "Use PM CORE for this decision: Closure and institutional memory",
+      "sourceSha256": "61b105f02cbcfce1f5a035970be4c0c7bd5d3b5f50390f0d55f90828e4bba811",
+      "sphinxSource": "tutorial/pages/page-279.md"
+    },
+    {
+      "number": 280,
+      "title": "Try it yourself: Closure and institutional memory",
+      "sourceSha256": "c7c56a137b7e302ba8d5bd450a1e8872dec4f2582278ab8e84c4b6a58f026b15",
+      "sphinxSource": "tutorial/pages/page-280.md"
+    },
+    {
+      "number": 281,
+      "title": "Learn the essentials: Show where each system responsibility begins and ends",
+      "sourceSha256": "a1141bfeef19fdd17bee2b1adfb8241ab8ce11e380a530414390b3514e3f0baf",
+      "sphinxSource": "tutorial/pages/page-281.md"
+    },
+    {
+      "number": 282,
+      "title": "A realistic example: Show where each system responsibility begins and ends",
+      "sourceSha256": "48d1eb6d7d40902e8e197893183f9cd9d53a3569845e1507c914bc654606c9f7",
+      "sphinxSource": "tutorial/pages/page-282.md"
+    },
+    {
+      "number": 283,
+      "title": "Use PM CORE for this decision: Show where each system responsibility begins and ends",
+      "sourceSha256": "54ea98ad6c7334d5e03f8ff89ce68341b16b9c820ab279c9c57f191b248d196d",
+      "sphinxSource": "tutorial/pages/page-283.md"
+    },
+    {
+      "number": 284,
+      "title": "Try it yourself: Show where each system responsibility begins and ends",
+      "sourceSha256": "68f1d0e748fa26d7502c4784a7cc1343a39e1c3107d6f2d5c98b5dbe5a8b4914",
+      "sphinxSource": "tutorial/pages/page-284.md"
+    },
+    {
+      "number": 285,
+      "title": "Learn the essentials: Agree on the exact shape of trusted information",
+      "sourceSha256": "2de5c2743f0962db17ae5ded95b355030d31427bcb197b8f46d507207a114542",
+      "sphinxSource": "tutorial/pages/page-285.md"
+    },
+    {
+      "number": 286,
+      "title": "A realistic example: Agree on the exact shape of trusted information",
+      "sourceSha256": "480ab3906e69b03d7b9d4b238e321b4e29ad3af521023060ce39aa5e4e58f87b",
+      "sphinxSource": "tutorial/pages/page-286.md"
+    },
+    {
+      "number": 287,
+      "title": "Use PM CORE for this decision: Agree on the exact shape of trusted information",
+      "sourceSha256": "3bc3df3e084549b88302d165db6d001ae2ea4319206c86eb072daaabbb4251cc",
+      "sphinxSource": "tutorial/pages/page-287.md"
+    },
+    {
+      "number": 288,
+      "title": "Try it yourself: Agree on the exact shape of trusted information",
+      "sourceSha256": "65a821e04fc4c2a1a33ad876b18c3bd0fa2e5181c7c93c8be0e469b3491485de",
+      "sphinxSource": "tutorial/pages/page-288.md"
+    },
+    {
+      "number": 289,
+      "title": "Learn the essentials: Define which changes are valid at each stage",
+      "sourceSha256": "2ec4abaa91f19d4074e979f09898c88700094b25ede1681a0423c0d96be6ebfd",
+      "sphinxSource": "tutorial/pages/page-289.md"
+    },
+    {
+      "number": 290,
+      "title": "A realistic example: Define which changes are valid at each stage",
+      "sourceSha256": "ee2cf661974aaa1cb1a8e62f8817ea49d1e08c87b759264078e43d88cd71c8be",
+      "sphinxSource": "tutorial/pages/page-290.md"
+    },
+    {
+      "number": 291,
+      "title": "Use PM CORE for this decision: Define which changes are valid at each stage",
+      "sourceSha256": "febfe72de6873e3abe64adbd7fb255d44c8e45b5f69710b993072782975ed03d",
+      "sphinxSource": "tutorial/pages/page-291.md"
+    },
+    {
+      "number": 292,
+      "title": "Try it yourself: Define which changes are valid at each stage",
+      "sourceSha256": "ee8cc48d8cdd6a461e5769977b4aecaa03702589f096265b47a27c9ea2df4472",
+      "sphinxSource": "tutorial/pages/page-292.md"
+    },
+    {
+      "number": 293,
+      "title": "Learn the essentials: Transfer decision power through explicit steps",
+      "sourceSha256": "8274da6af02e78bf14bf1c1bc9521666b4244edf6c9a640a886617de5b970497",
+      "sphinxSource": "tutorial/pages/page-293.md"
+    },
+    {
+      "number": 294,
+      "title": "A realistic example: Transfer decision power through explicit steps",
+      "sourceSha256": "1b0cf44f192a9956c6288f38ab5306fdede091f24df5451e9ccde8af0aedede0",
+      "sphinxSource": "tutorial/pages/page-294.md"
+    },
+    {
+      "number": 295,
+      "title": "Use PM CORE for this decision: Transfer decision power through explicit steps",
+      "sourceSha256": "9c545f84431728df3267037cfde4c1d91905e137ae11b09dc227457a3e1cb4df",
+      "sphinxSource": "tutorial/pages/page-295.md"
+    },
+    {
+      "number": 296,
+      "title": "Try it yourself: Transfer decision power through explicit steps",
+      "sourceSha256": "8a3cd93962bd6a61e48fd6371e3ee589a661d3362c09a7a4229864b41de3ce5d",
+      "sphinxSource": "tutorial/pages/page-296.md"
+    },
+    {
+      "number": 297,
+      "title": "Learn the essentials: Preserve the facts that explain the current state",
+      "sourceSha256": "000f5b96f10d2eda4347795e82eb9e0668dbc75f4a4a0165422cf6fbda6a8921",
+      "sphinxSource": "tutorial/pages/page-297.md"
+    },
+    {
+      "number": 298,
+      "title": "A realistic example: Preserve the facts that explain the current state",
+      "sourceSha256": "333cb5a2b4a12ee887f647ae77e9ad09baa5216a1eef284f55eabd324d8721be",
+      "sphinxSource": "tutorial/pages/page-298.md"
+    },
+    {
+      "number": 299,
+      "title": "Use PM CORE for this decision: Preserve the facts that explain the current state",
+      "sourceSha256": "d116243544465dc8fa8319f61159d7368039914d9a53802ccc3899dcae722441",
+      "sphinxSource": "tutorial/pages/page-299.md"
+    },
+    {
+      "number": 300,
+      "title": "Try it yourself: Preserve the facts that explain the current state",
+      "sourceSha256": "df96d8d324adf7678eb2a4b49d02cf8dda747614dce3f26e8f1d771e9c87b81a",
+      "sphinxSource": "tutorial/pages/page-300.md"
+    },
+    {
+      "number": 301,
+      "title": "Learn the essentials: Prove that reviewed content has not changed",
+      "sourceSha256": "b589e0cb3d2e071f0e4170b3a0846e8c1b3585c57203930ee22a4c6748755ca2",
+      "sphinxSource": "tutorial/pages/page-301.md"
+    },
+    {
+      "number": 302,
+      "title": "A realistic example: Prove that reviewed content has not changed",
+      "sourceSha256": "7829e5eccba02ffad41e97b272f029d0891abe4910711dc9af892dd93b44a8ee",
+      "sphinxSource": "tutorial/pages/page-302.md"
+    },
+    {
+      "number": 303,
+      "title": "Use PM CORE for this decision: Prove that reviewed content has not changed",
+      "sourceSha256": "64c8131d48796d4d2457a040c22744dd445536aa798c636d525550cb80a16d9d",
+      "sphinxSource": "tutorial/pages/page-303.md"
+    },
+    {
+      "number": 304,
+      "title": "Try it yourself: Prove that reviewed content has not changed",
+      "sourceSha256": "fa5c37b744e920e0252c5c25e5d26d80051e2bdd1c05f3498fa4cce39f1aa020",
+      "sphinxSource": "tutorial/pages/page-304.md"
+    },
+    {
+      "number": 305,
+      "title": "Learn the essentials: Prevent an older update from overwriting newer work",
+      "sourceSha256": "3c287c5c09715cf3092382dc5423b15a5d9a05bb9ba6b30c5518508dfe31071a",
+      "sphinxSource": "tutorial/pages/page-305.md"
+    },
+    {
+      "number": 306,
+      "title": "A realistic example: Prevent an older update from overwriting newer work",
+      "sourceSha256": "afef348660788fb43dafb146fd512991aa73c634268762a4bd2d8c7291358b1f",
+      "sphinxSource": "tutorial/pages/page-306.md"
+    },
+    {
+      "number": 307,
+      "title": "Use PM CORE for this decision: Prevent an older update from overwriting newer work",
+      "sourceSha256": "6002419fc868a736d5ffb1c58187737756d0c4f1c929f2ac11aaa950dd0aa2a1",
+      "sphinxSource": "tutorial/pages/page-307.md"
+    },
+    {
+      "number": 308,
+      "title": "Try it yourself: Prevent an older update from overwriting newer work",
+      "sourceSha256": "860a4d8d6da5e0b224285200249a1b91d6c8f18ad691ab2089cafc4d8d83b25e",
+      "sphinxSource": "tutorial/pages/page-308.md"
+    },
+    {
+      "number": 309,
+      "title": "Learn the essentials: Make retries safe and duplicate-free",
+      "sourceSha256": "67bfb38cba3aff8604f6c7c1432ee06aa5f63c3685958f2518559693df6e197e",
+      "sphinxSource": "tutorial/pages/page-309.md"
+    },
+    {
+      "number": 310,
+      "title": "A realistic example: Make retries safe and duplicate-free",
+      "sourceSha256": "7bd40c0e041891bad3371ce26176038f9f03cdc44453ef0c540ce9e9732f963d",
+      "sphinxSource": "tutorial/pages/page-310.md"
+    },
+    {
+      "number": 311,
+      "title": "Use PM CORE for this decision: Make retries safe and duplicate-free",
+      "sourceSha256": "14725c2c1a292cd2dbb6dae980edc40b3a9b85ea70b69aacdc4da37e54b50ed3",
+      "sphinxSource": "tutorial/pages/page-311.md"
+    },
+    {
+      "number": 312,
+      "title": "Try it yourself: Make retries safe and duplicate-free",
+      "sourceSha256": "c2fbcb758a46d8224b21b6b06700b122d3efe1e8bd86248a2e5adb9ff6c82b88",
+      "sphinxSource": "tutorial/pages/page-312.md"
+    },
+    {
+      "number": 313,
+      "title": "Learn the essentials: Let one owner coordinate shared work safely",
+      "sourceSha256": "2875c1c111bdf897f313b66b2cc4586d1ef73fb5fa7cd7b00bf5952d2cb006fd",
+      "sphinxSource": "tutorial/pages/page-313.md"
+    },
+    {
+      "number": 314,
+      "title": "A realistic example: Let one owner coordinate shared work safely",
+      "sourceSha256": "421fa6b659cd288f107f1917a9ddf88d7add8881cc2ff04b1714476d81d5e599",
+      "sphinxSource": "tutorial/pages/page-314.md"
+    },
+    {
+      "number": 315,
+      "title": "Use PM CORE for this decision: Let one owner coordinate shared work safely",
+      "sourceSha256": "ebb9d7d0b601e44fb2f079a8a6d2d2eb308885cfa2084bee1d2669a8994ce73a",
+      "sphinxSource": "tutorial/pages/page-315.md"
+    },
+    {
+      "number": 316,
+      "title": "Try it yourself: Let one owner coordinate shared work safely",
+      "sourceSha256": "0acb8b23dc001b5c746818028b125e32f38ba81f2098b722360e5d96df294a25",
+      "sphinxSource": "tutorial/pages/page-316.md"
+    },
+    {
+      "number": 317,
+      "title": "Learn the essentials: Build a dependency map with no circular dead ends",
+      "sourceSha256": "f2b0ad9ecff6f17a92b8df0eada35b7075e1826317fcc731c868fb86d73e0921",
+      "sphinxSource": "tutorial/pages/page-317.md"
+    },
+    {
+      "number": 318,
+      "title": "A realistic example: Build a dependency map with no circular dead ends",
+      "sourceSha256": "bf3ff143b1cf2dc9481a114f82d0c7909795ed175f11a801f1152f44e9e1d5cf",
+      "sphinxSource": "tutorial/pages/page-318.md"
+    },
+    {
+      "number": 319,
+      "title": "Use PM CORE for this decision: Build a dependency map with no circular dead ends",
+      "sourceSha256": "9112ad8fe4a19714c31353a62182345e9f6f4b3eb514a1cbb7ecf68440864798",
+      "sphinxSource": "tutorial/pages/page-319.md"
+    },
+    {
+      "number": 320,
+      "title": "Try it yourself: Build a dependency map with no circular dead ends",
+      "sourceSha256": "a93b098eb8abf931762f9f150af86fb857dd3c161614f11d9ad4b2562ba14f71",
+      "sphinxSource": "tutorial/pages/page-320.md"
+    },
+    {
+      "number": 321,
+      "title": "Learn the essentials: Calculate the earliest finish and the work with no time buffer",
+      "sourceSha256": "f95bc8ef21e70613e07e670005b871898b583a900e667b0a7293d4b2416d6bef",
+      "sphinxSource": "tutorial/pages/page-321.md"
+    },
+    {
+      "number": 322,
+      "title": "A realistic example: Calculate the earliest finish and the work with no time buffer",
+      "sourceSha256": "4e1499f30c787051bcea63472fcd3f16cba2a1df9114b4f4677cde5bd3b62103",
+      "sphinxSource": "tutorial/pages/page-322.md"
+    },
+    {
+      "number": 323,
+      "title": "Use PM CORE for this decision: Calculate the earliest finish and the work with no time buffer",
+      "sourceSha256": "60e3132723613623011c9b61f1d8008475c38ceb72606a41ae24a94be81ae785",
+      "sphinxSource": "tutorial/pages/page-323.md"
+    },
+    {
+      "number": 324,
+      "title": "Try it yourself: Calculate the earliest finish and the work with no time buffer",
+      "sourceSha256": "5a06c8c2cb3d10fc103669fbeed1c08328638966cc05efee1e4be1f438e9f2ab",
+      "sphinxSource": "tutorial/pages/page-324.md"
+    },
+    {
+      "number": 325,
+      "title": "Learn the essentials: Plan responsibly when duration estimates are uncertain",
+      "sourceSha256": "0ed4885aed2fdda5f06aaa74bf1661bb85cd9f4aaa1d0f4b0019ca935c56e159",
+      "sphinxSource": "tutorial/pages/page-325.md"
+    },
+    {
+      "number": 326,
+      "title": "A realistic example: Plan responsibly when duration estimates are uncertain",
+      "sourceSha256": "a682fdfd5a834af47faa00bc5e7720aade90f4f125740a054cfa4f83e2daa3f6",
+      "sphinxSource": "tutorial/pages/page-326.md"
+    },
+    {
+      "number": 327,
+      "title": "Use PM CORE for this decision: Plan responsibly when duration estimates are uncertain",
+      "sourceSha256": "b1ffc7307a22053a03720dae0f9ce11ea621250cbe8a607a0bc1be0f7eb120f5",
+      "sphinxSource": "tutorial/pages/page-327.md"
+    },
+    {
+      "number": 328,
+      "title": "Try it yourself: Plan responsibly when duration estimates are uncertain",
+      "sourceSha256": "d2bd6a26fb3cccb316b90d41d6471241af15417975a12d1103f8ee7d5d765551",
+      "sphinxSource": "tutorial/pages/page-328.md"
+    },
+    {
+      "number": 329,
+      "title": "Learn the essentials: Build a schedule that respects real capacity",
+      "sourceSha256": "d5440adcbc2c9b6be66befe596e1bf2cba78f6cfca7a74b6f1784a31546adbfd",
+      "sphinxSource": "tutorial/pages/page-329.md"
+    },
+    {
+      "number": 330,
+      "title": "A realistic example: Build a schedule that respects real capacity",
+      "sourceSha256": "605eef4f71b66505e4c0b58334db4b1c0a0dd44834ecc837fbfec9846f665097",
+      "sphinxSource": "tutorial/pages/page-330.md"
+    },
+    {
+      "number": 331,
+      "title": "Use PM CORE for this decision: Build a schedule that respects real capacity",
+      "sourceSha256": "008f5f022d8b29bd09037a3691dd96a762f947f8c3cfdd888d507579180df489",
+      "sphinxSource": "tutorial/pages/page-331.md"
+    },
+    {
+      "number": 332,
+      "title": "Try it yourself: Build a schedule that respects real capacity",
+      "sourceSha256": "5e1ee83fbe1c82e89a17d4ae3f27dc98d2cda197b41f0f09cbb6ae560fce2e94",
+      "sphinxSource": "tutorial/pages/page-332.md"
+    },
+    {
+      "number": 333,
+      "title": "Learn the essentials: Make the same safety decision from the same facts",
+      "sourceSha256": "97f825b03670aaf606e4ebd69ec835a9034286fd1b7e582f5d845af0fc235bff",
+      "sphinxSource": "tutorial/pages/page-333.md"
+    },
+    {
+      "number": 334,
+      "title": "A realistic example: Make the same safety decision from the same facts",
+      "sourceSha256": "320f55dc32489d39e818176a6011f2e36d2044388684595234ab0235da122966",
+      "sphinxSource": "tutorial/pages/page-334.md"
+    },
+    {
+      "number": 335,
+      "title": "Use PM CORE for this decision: Make the same safety decision from the same facts",
+      "sourceSha256": "f6609375a9d10fd9621780713b63560fc222a6ca10caa932a24d2422bcb8e8df",
+      "sphinxSource": "tutorial/pages/page-335.md"
+    },
+    {
+      "number": 336,
+      "title": "Try it yourself: Make the same safety decision from the same facts",
+      "sourceSha256": "3d0cc937a8b5eec1acd65d24ab358f2b33d51b214faf853738fcb6a7e61504e3",
+      "sphinxSource": "tutorial/pages/page-336.md"
+    },
+    {
+      "number": 337,
+      "title": "Learn the essentials: Check AI suggestions before anyone relies on them",
+      "sourceSha256": "3c2d3b95500e84a36b83ae13b107279ada40c23bb93184eeeed6741a61d6eba5",
+      "sphinxSource": "tutorial/pages/page-337.md"
+    },
+    {
+      "number": 338,
+      "title": "A realistic example: Check AI suggestions before anyone relies on them",
+      "sourceSha256": "085873e24c4c5c6e784040fcea5c5a4b5a2a8cadbd0bb945af22108e08f62544",
+      "sphinxSource": "tutorial/pages/page-338.md"
+    },
+    {
+      "number": 339,
+      "title": "Use PM CORE for this decision: Check AI suggestions before anyone relies on them",
+      "sourceSha256": "af75432c4ee17e40a465486e2f9901e1def2112793c890e356c40ea69831ad44",
+      "sphinxSource": "tutorial/pages/page-339.md"
+    },
+    {
+      "number": 340,
+      "title": "Try it yourself: Check AI suggestions before anyone relies on them",
+      "sourceSha256": "7a5ab4a1a5776588a698fe72ac30755929f5380476a4107925c3f7012cae09a0",
+      "sphinxSource": "tutorial/pages/page-340.md"
+    },
+    {
+      "number": 341,
+      "title": "Learn the essentials: Describe a reusable procedure clearly",
+      "sourceSha256": "c13b1ef4d7cc6e126e46c7ae224841f850b751c83e39b26c417c7f8c0f418ad4",
+      "sphinxSource": "tutorial/pages/page-341.md"
+    },
+    {
+      "number": 342,
+      "title": "A realistic example: Describe a reusable procedure clearly",
+      "sourceSha256": "1692f6fe60f125b72dbb45fdb9b1a7229be11838065d24b901709940c01f0d4b",
+      "sphinxSource": "tutorial/pages/page-342.md"
+    },
+    {
+      "number": 343,
+      "title": "Use PM CORE for this decision: Describe a reusable procedure clearly",
+      "sourceSha256": "8a0d8d26f81e749257596d596ce94d16e92046ac74c72e44ba9b9d5a320b6e5d",
+      "sphinxSource": "tutorial/pages/page-343.md"
+    },
+    {
+      "number": 344,
+      "title": "Try it yourself: Describe a reusable procedure clearly",
+      "sourceSha256": "cf3f60e03f8972895907ea1d86d7e85149093438fd5bb5cf58959abc314bf489",
+      "sphinxSource": "tutorial/pages/page-344.md"
+    },
+    {
+      "number": 345,
+      "title": "Learn the essentials: Freeze an exact reusable procedure version",
+      "sourceSha256": "97325b774ca9dee41e6e645a23d81759f7a9fbf0008e6a24f625c06ca45b951e",
+      "sphinxSource": "tutorial/pages/page-345.md"
+    },
+    {
+      "number": 346,
+      "title": "A realistic example: Freeze an exact reusable procedure version",
+      "sourceSha256": "67166fee77b1fd35ae82edeaff28d6ba3da6a8c8817a2dda4769507869e48d36",
+      "sphinxSource": "tutorial/pages/page-346.md"
+    },
+    {
+      "number": 347,
+      "title": "Use PM CORE for this decision: Freeze an exact reusable procedure version",
+      "sourceSha256": "95278734fc06e234f5382ad63647af16480b819758e5e8c00beb731fb48bc28f",
+      "sphinxSource": "tutorial/pages/page-347.md"
+    },
+    {
+      "number": 348,
+      "title": "Try it yourself: Freeze an exact reusable procedure version",
+      "sourceSha256": "6b664999ae84c83f59afce21681661194520d6d5f2a7a3e5d95deaccfc7e59e5",
+      "sphinxSource": "tutorial/pages/page-348.md"
+    },
+    {
+      "number": 349,
+      "title": "Learn the essentials: Propose a reusable procedure change for review",
+      "sourceSha256": "f5ce244832e44dff7be7b768b656597b96eb9e39fe666e6ca457eaa252fcf96a",
+      "sphinxSource": "tutorial/pages/page-349.md"
+    },
+    {
+      "number": 350,
+      "title": "A realistic example: Propose a reusable procedure change for review",
+      "sourceSha256": "91685b40293c3aed81bd4f2467ca4a3028eab74cd4376f8d542f411f9f161037",
+      "sphinxSource": "tutorial/pages/page-350.md"
+    },
+    {
+      "number": 351,
+      "title": "Use PM CORE for this decision: Propose a reusable procedure change for review",
+      "sourceSha256": "060a6e4dae00a931b1fa77bb6c7336f0a3de8ac7131b18e17b1a47c1843533d4",
+      "sphinxSource": "tutorial/pages/page-351.md"
+    },
+    {
+      "number": 352,
+      "title": "Try it yourself: Propose a reusable procedure change for review",
+      "sourceSha256": "2d8508cd72debdd4f52eb16d29cf6fea935bdf2b8903e103b5aeb4ca213d502d",
+      "sphinxSource": "tutorial/pages/page-352.md"
+    },
+    {
+      "number": 353,
+      "title": "Learn the essentials: Find the approved procedures people may reuse",
+      "sourceSha256": "569b67f03658b969b51548df9967200a1f20364af54c9558fd52241564b0f425",
+      "sphinxSource": "tutorial/pages/page-353.md"
+    },
+    {
+      "number": 354,
+      "title": "A realistic example: Find the approved procedures people may reuse",
+      "sourceSha256": "27added345298eab79d046349922298445855d070b4112b12443e8bb79a38cb8",
+      "sphinxSource": "tutorial/pages/page-354.md"
+    },
+    {
+      "number": 355,
+      "title": "Use PM CORE for this decision: Find the approved procedures people may reuse",
+      "sourceSha256": "e359df764d498db6d7774940b6230e211d2d639d2eeca6570b512d4caa6353c8",
+      "sphinxSource": "tutorial/pages/page-355.md"
+    },
+    {
+      "number": 356,
+      "title": "Try it yourself: Find the approved procedures people may reuse",
+      "sourceSha256": "41f4b2a9626404465356804dfff12fc40f8dc7582b1315dc6b22f49114963c30",
+      "sphinxSource": "tutorial/pages/page-356.md"
+    },
+    {
+      "number": 357,
+      "title": "Learn the essentials: Run an approved procedure within its limits",
+      "sourceSha256": "d5c30ce6c70b44509f3faa371233322dc47d23881fd3564e5835131a8419115c",
+      "sphinxSource": "tutorial/pages/page-357.md"
+    },
+    {
+      "number": 358,
+      "title": "A realistic example: Run an approved procedure within its limits",
+      "sourceSha256": "009c554a42688e91ca07cf908e9721f9666f12320833638b519f986d383cff84",
+      "sphinxSource": "tutorial/pages/page-358.md"
+    },
+    {
+      "number": 359,
+      "title": "Use PM CORE for this decision: Run an approved procedure within its limits",
+      "sourceSha256": "2b8b82dcafe11ec8559a365dd225e5c8fef4760bdac0da1c3148b2925de7e5ba",
+      "sphinxSource": "tutorial/pages/page-359.md"
+    },
+    {
+      "number": 360,
+      "title": "Try it yourself: Run an approved procedure within its limits",
+      "sourceSha256": "8e10034604aa6b5f1ba42bb0be22f301edd083dc473982a854c1aac2b43784af",
+      "sphinxSource": "tutorial/pages/page-360.md"
+    },
+    {
+      "number": 361,
+      "title": "Learn the essentials: Move a reusable procedure from idea to retirement",
+      "sourceSha256": "d34c8edef34cb5c1133a5000f9472b7e37e4be6a41ab7014a73b8626245c3d10",
+      "sphinxSource": "tutorial/pages/page-361.md"
+    },
+    {
+      "number": 362,
+      "title": "A realistic example: Move a reusable procedure from idea to retirement",
+      "sourceSha256": "35dae27dd187b4e0cd4c04f6cb3c42702c75ca31694eaaab4953dc9271a23492",
+      "sphinxSource": "tutorial/pages/page-362.md"
+    },
+    {
+      "number": 363,
+      "title": "Use PM CORE for this decision: Move a reusable procedure from idea to retirement",
+      "sourceSha256": "e13e6aa5dc9527a6ed62af418035a7b230ecd9748820931d1490047162ff91ef",
+      "sphinxSource": "tutorial/pages/page-363.md"
+    },
+    {
+      "number": 364,
+      "title": "Try it yourself: Move a reusable procedure from idea to retirement",
+      "sourceSha256": "8ff4a711fd66fe9519f455424e1165b3e91e060e3de7a0275885dcce61b1aaa7",
+      "sphinxSource": "tutorial/pages/page-364.md"
+    },
+    {
+      "number": 365,
+      "title": "Learn the essentials: Decide whether a repeated method deserves to become reusable",
+      "sourceSha256": "20a5e6b56e13b4b2fb8ba15e86977e6a4b17f3c3b33692b20da7635074f6eb1b",
+      "sphinxSource": "tutorial/pages/page-365.md"
+    },
+    {
+      "number": 366,
+      "title": "A realistic example: Decide whether a repeated method deserves to become reusable",
+      "sourceSha256": "f44eac2b04087adb7372c3235972af3d322e6966e9de8216c9fdbf3c87e8c44b",
+      "sphinxSource": "tutorial/pages/page-366.md"
+    },
+    {
+      "number": 367,
+      "title": "Use PM CORE for this decision: Decide whether a repeated method deserves to become reusable",
+      "sourceSha256": "b7df0978206c21a6416a743c29468e0f656cdf127a60083b4ab16c83751e0455",
+      "sphinxSource": "tutorial/pages/page-367.md"
+    },
+    {
+      "number": 368,
+      "title": "Try it yourself: Decide whether a repeated method deserves to become reusable",
+      "sourceSha256": "ec0ad499b400e7969b616f9e66408cdb18a35299cf150cc0cef93f85c23be9bd",
+      "sphinxSource": "tutorial/pages/page-368.md"
+    },
+    {
+      "number": 369,
+      "title": "Learn the essentials: Combine proven procedures before creating another",
+      "sourceSha256": "39648375b99c3c8be312f80012f0456a6d3ecd8003c45f3ee08098bd986d435b",
+      "sphinxSource": "tutorial/pages/page-369.md"
+    },
+    {
+      "number": 370,
+      "title": "A realistic example: Combine proven procedures before creating another",
+      "sourceSha256": "b4f47d49050496cb368cfc42b0fc0b125e4133e67138f3cdfdadec956f32b4d9",
+      "sphinxSource": "tutorial/pages/page-370.md"
+    },
+    {
+      "number": 371,
+      "title": "Use PM CORE for this decision: Combine proven procedures before creating another",
+      "sourceSha256": "89dd452ff3da1292a8a6e15cb0388b1e11f102b36b01f780487a7646ffbbdcd2",
+      "sphinxSource": "tutorial/pages/page-371.md"
+    },
+    {
+      "number": 372,
+      "title": "Try it yourself: Combine proven procedures before creating another",
+      "sourceSha256": "1649d864b6be8fe8a7ee57f4e4d6e4681a4408a0be6f3890da38acf1fa9b05c6",
+      "sphinxSource": "tutorial/pages/page-372.md"
+    },
+    {
+      "number": 373,
+      "title": "Learn the essentials: Keep every action inside its permitted boundary",
+      "sourceSha256": "12919d9333faf8d17b61d3a3fac6234c47bcb0935f194a3657f5e1265b1fab7c",
+      "sphinxSource": "tutorial/pages/page-373.md"
+    },
+    {
+      "number": 374,
+      "title": "A realistic example: Keep every action inside its permitted boundary",
+      "sourceSha256": "ca23ca9094f924dd1b29189bc6b9d6afaea33b4f5eb9a2fd6218eabdd5808d1e",
+      "sphinxSource": "tutorial/pages/page-374.md"
+    },
+    {
+      "number": 375,
+      "title": "Use PM CORE for this decision: Keep every action inside its permitted boundary",
+      "sourceSha256": "ed196ab10b7e6bdf2be5d4a4c840efa6433ee6f71c797d2c95e06e37b1f5e866",
+      "sphinxSource": "tutorial/pages/page-375.md"
+    },
+    {
+      "number": 376,
+      "title": "Try it yourself: Keep every action inside its permitted boundary",
+      "sourceSha256": "2319d49e7df56e46eb54c75384aef5ed973fb673afea9e5fa9b0f17415ade52c",
+      "sphinxSource": "tutorial/pages/page-376.md"
+    },
+    {
+      "number": 377,
+      "title": "Learn the essentials: Prove behavior and detect problems early",
+      "sourceSha256": "dd1d569b6379e43c37f8e5f8805fed97b3e44d701a32049e363a4fb373eee6fb",
+      "sphinxSource": "tutorial/pages/page-377.md"
+    },
+    {
+      "number": 378,
+      "title": "A realistic example: Prove behavior and detect problems early",
+      "sourceSha256": "9eacb1d6ab3a4ebdca6e5ed02dad303713e0d1f9a3e03d5ab6db6b930640afe6",
+      "sphinxSource": "tutorial/pages/page-378.md"
+    },
+    {
+      "number": 379,
+      "title": "Use PM CORE for this decision: Prove behavior and detect problems early",
+      "sourceSha256": "4312df8148cb8eb7424ba7b7405961c47c487b640f585e216d44df92b48963ed",
+      "sphinxSource": "tutorial/pages/page-379.md"
+    },
+    {
+      "number": 380,
+      "title": "Try it yourself: Prove behavior and detect problems early",
+      "sourceSha256": "e496bb485334b983e9b22adc0be975678adb99b0a3a094e1abe79fc5e3fc8758",
+      "sphinxSource": "tutorial/pages/page-380.md"
+    },
+    {
+      "number": 381,
+      "title": "The eight rules that never disappear",
+      "sourceSha256": "8fc1ecc0550dfb7f4ebbe85a6d746e20ed23b5f738e2aa879490d02d9cf5ccf7",
+      "sphinxSource": "tutorial/pages/page-381.md"
+    },
+    {
+      "number": 382,
+      "title": "The seventeen shared engines",
+      "sourceSha256": "a0f7e38615578fbadb62f3940909775a221131e77a438134220c76524f164e68",
+      "sphinxSource": "tutorial/pages/page-382.md"
+    },
+    {
+      "number": 383,
+      "title": "WF1 reference: intake and verification",
+      "sourceSha256": "b56f27f6eec3ecf02cb63cf33627de55cd90ad2f6e3565ca62f463425e117b4d",
+      "sphinxSource": "tutorial/pages/page-383.md"
+    },
+    {
+      "number": 384,
+      "title": "WF2 reference: governance and definition",
+      "sourceSha256": "1a2dd3b530c0f2e796056aab8508823551b3e9288254883d06d7e3ad9c51eb9a",
+      "sphinxSource": "tutorial/pages/page-384.md"
+    },
+    {
+      "number": 385,
+      "title": "WF3 reference: scope and work model",
+      "sourceSha256": "11671ca8cd60dfc0d78b49d6285ab474164232b503b809b46ea466fe06c54f05",
+      "sphinxSource": "tutorial/pages/page-385.md"
+    },
+    {
+      "number": 386,
+      "title": "WF4 reference: feasibility and baseline",
+      "sourceSha256": "da8e0935d6d10d20dc0e1482b79e90b087ae5e2246a4198ecad3b368fb1bdf7d",
+      "sphinxSource": "tutorial/pages/page-386.md"
+    },
+    {
+      "number": 387,
+      "title": "WF5 reference: authorization and execution",
+      "sourceSha256": "7786252e3a93d1c286eeed029fc320fdad3a41b106f117617f47a13cc94738b4",
+      "sphinxSource": "tutorial/pages/page-387.md"
+    },
+    {
+      "number": 388,
+      "title": "WF6 reference: dynamic control",
+      "sourceSha256": "c0a0048943fbe9ac0ec3551b4e23b88662768455d8622d9b52c1a5ca2964b271",
+      "sphinxSource": "tutorial/pages/page-388.md"
+    },
+    {
+      "number": 389,
+      "title": "WF7 reference: acceptance and benefits",
+      "sourceSha256": "dde2eed5a51f01fcab9518d5da72d8f412e6c3f4402a9813acca575175379dd3",
+      "sphinxSource": "tutorial/pages/page-389.md"
+    },
+    {
+      "number": 390,
+      "title": "WF-S1 reference: on-demand skill proposals",
+      "sourceSha256": "6dd3fa658405e27278f096ae41623caf82cc63c7919030228e78d5ba6aa16d67",
+      "sphinxSource": "tutorial/pages/page-390.md"
+    },
+    {
+      "number": 391,
+      "title": "WF-S2 reference: evidence-backed learning",
+      "sourceSha256": "29e5bcbbba1dbedcb5efa61c29be749728de257e480057847a9d3fb401951cc1",
+      "sphinxSource": "tutorial/pages/page-391.md"
+    },
+    {
+      "number": 392,
+      "title": "Formula reference",
+      "sourceSha256": "7a5d57110169752b2d253cd795e11546b9f7c141f28f090c3e8eef0218d58103",
+      "sphinxSource": "tutorial/pages/page-392.md"
+    },
+    {
+      "number": 393,
+      "title": "Evidence and status vocabulary",
+      "sourceSha256": "f40b4b669d5540657f80a74fda4135a110751fa87d6098c3d61c94e164c56183",
+      "sphinxSource": "tutorial/pages/page-393.md"
+    },
+    {
+      "number": 394,
+      "title": "References for managing projects and portfolios",
+      "sourceSha256": "9a99e32921805b9b4455552271fb26e5de656e195e6c310068a656a1b4709f93",
+      "sphinxSource": "tutorial/pages/page-394.md"
+    },
+    {
+      "number": 395,
+      "title": "References for schedules, flow, and uncertainty",
+      "sourceSha256": "4151e740469d8071618149ea3eac4a8856c4ba47f33a2752790cad40808914d2",
+      "sphinxSource": "tutorial/pages/page-395.md"
+    },
+    {
+      "number": 396,
+      "title": "References for decisions, risk, and controlled change",
+      "sourceSha256": "15ac81890ddefbb83081f8333a7e63a88be50a43ac1f7a035fb98ea339ad5b2d",
+      "sphinxSource": "tutorial/pages/page-396.md"
+    },
+    {
+      "number": 397,
+      "title": "References for secure and reliable software",
+      "sourceSha256": "5920fa37e4b5242e943e1b457676a4d789031767e8902bc33869491ca4644c2a",
+      "sphinxSource": "tutorial/pages/page-397.md"
+    },
+    {
+      "number": 398,
+      "title": "References for human factors, accessibility, and language",
+      "sourceSha256": "64013a2afa26b8f60e848cd89a4a5de38dd4e35cc41def6c286793fc720d66d6",
+      "sphinxSource": "tutorial/pages/page-398.md"
+    },
+    {
+      "number": 399,
+      "title": "References for trustworthy AI-assisted work",
+      "sourceSha256": "d781ac7fb9e28a04edc31dd862f51bee725a8bbb0ba6323344b58a79cc4f0a8b",
+      "sphinxSource": "tutorial/pages/page-399.md"
+    },
+    {
+      "number": 400,
+      "title": "Complete source and methodology ledger",
+      "sourceSha256": "6d2efbc5da86b6a54734b309ef963231c7f81f6004db458768c86fe4ae110d83",
+      "sphinxSource": "tutorial/pages/page-400.md"
+    }
+  ],
+  "navigationGroups": [
+    {
+      "slug": "start-here",
+      "title": "Start here: prerequisites, definitions, and navigation",
+      "start": 1,
+      "end": 20,
+      "description": "Build the vocabulary and evidence habits needed to use the rest of the manual safely."
+    },
+    {
+      "slug": "tier-1",
+      "title": "Tier 1: everyday project control",
+      "start": 21,
+      "end": 100,
+      "description": "Turn goals into owned work, visible progress, useful reminders, and trustworthy proof."
+    },
+    {
+      "slug": "tier-2",
+      "title": "Tier 2: reliable delivery management",
+      "start": 101,
+      "end": 200,
+      "description": "Control scope, dependencies, capacity, change, quality, handoffs, and closure."
+    },
+    {
+      "slug": "tier-3",
+      "title": "Tier 3: portfolio and accountable leadership",
+      "start": 201,
+      "end": 280,
+      "description": "Compare investments, govern risk, align strategy, and make accountable portfolio decisions."
+    },
+    {
+      "slug": "tier-4",
+      "title": "Tier 4: engineering, safety, and recovery",
+      "start": 281,
+      "end": 380,
+      "description": "Implement and audit exact contracts for concurrency, evidence, security, recovery, and operations."
+    },
+    {
+      "slug": "reference",
+      "title": "Reference: workflows, formulas, sources, and limitations",
+      "start": 381,
+      "end": 400,
+      "description": "Use compact workflow, formula, evidence, standards, and source references at the point of need."
+    }
+  ],
+  "screenshotRecords": [
+    {
+      "file": "account.svg",
+      "bytes": 72731,
+      "sha256": "2a17289e0d2f152c639e8bd0e0bed77ab88b7852746d25c15a81d44d5851f68e"
+    },
+    {
+      "file": "chart.svg",
+      "bytes": 103052,
+      "sha256": "7345dbf278c4ce931c2140efd8fb591bb35d84208a853643307395975f6d494a"
+    },
+    {
+      "file": "concurrency.svg",
+      "bytes": 37974,
+      "sha256": "e1b10e0c80e0e1ec2e3381441ece1cf6bf79179b1635f5f84ef3f1db83199806"
+    },
+    {
+      "file": "dag.svg",
+      "bytes": 68575,
+      "sha256": "b50f23ac25a957d924d97f394c649ba4473818666396f1ec54e86d891e0c9f22"
+    },
+    {
+      "file": "database.svg",
+      "bytes": 68182,
+      "sha256": "edd8b595ff0ad8fe353bfc596b10bf2fdcc9969d2fec20265d4ba86bafbc94a5"
+    },
+    {
+      "file": "intake.svg",
+      "bytes": 15210,
+      "sha256": "c08d6a5665ccfbdb976706e64c1278c5b13c4410a676e061251d20e1ece53663"
+    },
+    {
+      "file": "kpi.svg",
+      "bytes": 16367,
+      "sha256": "0d76fda9866d7d83686f0d5265c8f5a63886495ee888700260bcca3ab18d7026"
+    },
+    {
+      "file": "operator.svg",
+      "bytes": 103052,
+      "sha256": "7345dbf278c4ce931c2140efd8fb591bb35d84208a853643307395975f6d494a"
+    },
+    {
+      "file": "portfolio.svg",
+      "bytes": 91066,
+      "sha256": "3fd3d19ee38ba50ce5552dbcaad5bb8565ef29da4895e00ddcec0074f363ad6b"
+    },
+    {
+      "file": "reminder.svg",
+      "bytes": 11611,
+      "sha256": "da5b5f29ca531d5ad30e37e98246c5bdc1812c1940976eb35c421bf5db85431f"
+    },
+    {
+      "file": "transfer.svg",
+      "bytes": 33994,
+      "sha256": "c5225b783b7d8cb72b033896ec2d6972858eb8596326848f2c6070c00381e194"
+    },
+    {
+      "file": "workflow.svg",
+      "bytes": 453950,
+      "sha256": "3d45520375e5df38df2aadfc996166c569439f23195dc2f6363ca367f7df0f6d"
+    }
+  ]
+}

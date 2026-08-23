@@ -1,0 +1,3 @@
+# Sphinx owns the formatting of the generated static site. Preserve its exact
+# verified bytes and exclude generated payloads from source whitespace checks.
+site/** -whitespace

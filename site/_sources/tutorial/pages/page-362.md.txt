@@ -1,0 +1,33 @@
+# Page 362 — A realistic example: Move a reusable procedure from idea to retirement
+
+**Learning tier:** Tier 4
+
+A vulnerable version is revoked immediately; a compatible older version is deprecated with a migration date.
+
+## Scenario
+
+A vulnerable version is revoked immediately; a compatible older version is deprecated with a migration date. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define state semantics
+
+- **Action:** Step 2. specify authorities and guards
+
+- **Action:** Step 3. bind transitions to versions
+
+- **Action:** Step 4. update discovery/runtime policy
+
+- **Action:** Step 5. preserve history
+
+## Evidence to retain
+
+Lifecycle event tests and runtime selection behavior support enforcement.
+
+## Common failure
+
+The most common mistake is to forget that deprecation and revocation differ: one guides migration, while the other stops unsafe use. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-21

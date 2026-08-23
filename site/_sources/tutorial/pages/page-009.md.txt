@@ -1,0 +1,27 @@
+# Page 009 — Prerequisite 5: time, money, and capacity
+
+**Learning tier:** Start here
+
+A plan is feasible only when dependencies and resources can support it. A calendar date without duration, working calendars, skills, budget, and shared-resource constraints is a wish rather than an executable schedule.
+
+## What this means
+
+A plan is feasible only when dependencies and resources can support it. A calendar date without duration, working calendars, skills, budget, and shared-resource constraints is a wish rather than an executable schedule.
+
+## Why it matters
+
+Start with rough but honest ranges. Improve them with evidence. PM CORE's technical scheduler can demonstrate deterministic feasibility under declared constraints, but it does not claim globally optimal planning.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** List deadlines and working calendars.
+
+- **Action:** Name scarce people, systems, and windows.
+
+- **Action:** Record budget and rate limits.
+
+- **Action:** State the confidence and source of each estimate.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

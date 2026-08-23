@@ -1,0 +1,33 @@
+# Page 186 — A realistic example: Review a reusable procedure before anyone depends on it
+
+**Learning tier:** Tier 2
+
+Repeated migration checks motivate a proposal containing purpose, evidence, permissions, risks, tests, and rollback behavior.
+
+## Scenario
+
+Repeated migration checks motivate a proposal containing purpose, evidence, permissions, risks, tests, and rollback behavior. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Gather evidence
+
+- **Action:** Step 2. specify contract
+
+- **Action:** Step 3. assess worthiness
+
+- **Action:** Step 4. conduct independent review
+
+- **Action:** Step 5. approve a new immutable version or reject
+
+## Evidence to retain
+
+Proposal, evidence, review, and registry events show the decision path.
+
+## Common failure
+
+The most common mistake is to forget that a proposal record cannot execute merely because its author is trusted. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-22

@@ -1,0 +1,33 @@
+# Page 146 — A realistic example: Retry safely without doing the same action twice
+
+**Learning tier:** Tier 2
+
+A cutover authorization request times out, is retried with the same key, and returns the original authorization instead of creating another.
+
+## Scenario
+
+A cutover authorization request times out, is retried with the same key, and returns the original authorization instead of creating another. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Derive a stable intent key
+
+- **Action:** Step 2. validate payload identity
+
+- **Action:** Step 3. persist outcome
+
+- **Action:** Step 4. replay the recorded result
+
+- **Action:** Step 5. reject key reuse with different content
+
+## Evidence to retain
+
+Command records and a duplicate response prove safe retry behavior.
+
+## Common failure
+
+The most common mistake is to forget that suppressing every similar request is not idempotency; the key must bind the exact intent and scope. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-12

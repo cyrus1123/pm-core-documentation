@@ -1,0 +1,33 @@
+# Page 198 — A realistic example: Preview a data move before making it permanent
+
+**Learning tier:** Tier 2
+
+A 2,000-record import preview shows 1,940 additions, 40 updates, 15 rejections, and five duplicates before approval.
+
+## Scenario
+
+A 2,000-record import preview shows 1,940 additions, 40 updates, 15 rejections, and five duplicates before approval. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Validate file identity
+
+- **Action:** Step 2. parse without writing
+
+- **Action:** Step 3. classify effects
+
+- **Action:** Step 4. review exceptions
+
+- **Action:** Step 5. authorize and commit the exact previewed set
+
+## Evidence to retain
+
+The preview hash, review decision, and commit receipt bind intent to result.
+
+## Common failure
+
+The most common mistake is to forget that a successful file upload does not prove data is valid or committed. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-25

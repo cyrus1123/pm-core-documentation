@@ -1,0 +1,29 @@
+# Page 006 — Index: prerequisites, visual guide, and reference tools
+
+**Learning tier:** Start here
+
+Use this page to prepare a real example, understand the visual language, and jump directly to formulas, evidence rules, source records, or external references.
+
+## Before page 7
+
+Bring one observable goal and basic access to the PM CORE interface.
+
+- Observable goal
+  - Name who should experience the change.
+    - Record the current condition, desired condition, time horizon, and unknowns.
+- Basic navigation
+  - Know how to open Portfolio, Projects, Workflows, and Operator views.
+
+## Foundations on pages 7-20
+
+Facts, claims, decisions, roles, approvals, time, capacity, privacy, accessibility, project vocabulary, evidence, authority, dependencies, state, recovery, and the complete workflow map.
+
+## Reference destinations
+
+Pages 381-393: invariant and workflow references. Pages 394-399: established methods and standards. Page 400: complete source and limitation ledger.
+
+## Figure 0.06.1.1 - Read the tutorial's icon, color, and evidence language
+
+> Custom vector diagram: `visual_legend`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

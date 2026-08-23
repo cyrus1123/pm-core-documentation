@@ -1,0 +1,27 @@
+# Page 233 — Learn the essentials: Cross-project dependencies
+
+**Learning tier:** Tier 3
+
+A cross-project dependency exists when one initiative requires a deliverable, decision, resource, or timing condition owned by another.
+
+## Definition from scratch
+
+A cross-project dependency exists when one initiative requires a deliverable, decision, resource, or timing condition owned by another. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Portfolio visibility prevents a locally healthy project from surprising the enterprise. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Two projects using the same vendor are not automatically dependent unless one constrains or supplies the other. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to graph and capacity engines. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Linked milestones and reservation evidence show whether the dependency is controlled.
+    - Safe next action: Map exchanged deliverables
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:graph and capacity engines

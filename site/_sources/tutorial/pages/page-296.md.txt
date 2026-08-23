@@ -1,0 +1,31 @@
+# Page 296 — Try it yourself: Transfer decision power through explicit steps
+
+**Learning tier:** Tier 4
+
+Revisit this scenario with one important assumption changed: WF4 emits an approved baseline candidate; WF5 receives execution authority only after an independent work-authorization event.
+
+## Your challenge
+
+Start with this case: WF4 emits an approved baseline candidate; WF5 receives execution authority only after an independent work-authorization event. Now change one assumption-deadline, budget, authority, evidence quality, or capacity-and explain which PM CORE record or transition must change.
+
+## Questions
+
+Answer in plain language first. Add formal vocabulary only when it makes the decision more precise.
+
+- **Action:** Explain transfer decision power through explicit steps without using the phrase 'because the system says so.'
+
+- **Action:** Which source would you inspect before making the next tier 4 decision?
+
+- **Action:** What would make the current evidence insufficient or stale?
+
+- **Action:** Who may approve or authorize the next consequential step?
+
+## Model answer
+
+A sound answer begins with this definition: An authority transition transfers the right to decide or act from one governed role or stage to another while binding the exact artifact. It follows the controlled actions, identifies the authorized decision maker, and retains this proof: A receipt linking roles, artifact, guard, and time proves the transition.
+
+## Transfer to your own project
+
+Write one sentence naming the result, one sentence naming the evidence, and one sentence naming the next authorized transition. If any sentence is impossible, that gap is the next research or governance task.
+
+**Source references:** workflow_manifest; psychological_standard; practice:tier-4-04

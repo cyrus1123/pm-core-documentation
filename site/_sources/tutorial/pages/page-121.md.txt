@@ -1,0 +1,27 @@
+# Page 121 — Learn the essentials: Find the work chain that controls the finish date
+
+**Learning tier:** Tier 2
+
+The critical path is the longest-duration path through a feasible dependency network and determines the earliest project finish under CPM assumptions.
+
+## Definition from scratch
+
+The critical path is the longest-duration path through a feasible dependency network and determines the earliest project finish under CPM assumptions. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It identifies tasks whose delay directly moves the forecast finish date. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Critical does not mean politically important; noncritical work can still be high risk or high value. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF4 DAG feasibility and scheduling. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A dated network calculation and variance history support the critical-path claim.
+    - Safe next action: Estimate durations
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF4 DAG feasibility and scheduling

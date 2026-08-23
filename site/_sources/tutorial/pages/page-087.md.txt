@@ -1,0 +1,33 @@
+# Page 087 — Use PM CORE for this decision: Reusable procedures
+
+**Learning tier:** Tier 1
+
+Shows where a governed request is in the workflow, what transition occurred, and what gate must pass next.
+
+## Where to look
+
+Open the Workflows area and locate Workflow activity. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Shows where a governed request is in the workflow, what transition occurred, and what gate must pass next.
+
+- **Action:** Locate the workflow instance.
+
+- **Action:** Read its current state.
+
+- **Action:** Inspect the latest event and the next allowed transition.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying reusable procedures. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/workflow.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 1.17.3.1 - Workflow activity: visible signal and supporting evidence
+
+![Workflow activity](../../_static/screenshots/workflow.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:workflows; selector:.workflow-item

@@ -1,0 +1,27 @@
+# Page 185 — Learn the essentials: Review a reusable procedure before anyone depends on it
+
+**Learning tier:** Tier 2
+
+A SkillProposal is a governed candidate to create, change, combine, deprecate, or promote a reusable procedure.
+
+## Definition from scratch
+
+A SkillProposal is a governed candidate to create, change, combine, deprecate, or promote a reusable procedure. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It keeps learning and authoring separate from registry authority. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A proposal record cannot execute merely because its author is trusted. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF-S1 and skill governance. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Proposal, evidence, review, and registry events show the decision path.
+    - Safe next action: Gather evidence
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF-S1 and skill governance

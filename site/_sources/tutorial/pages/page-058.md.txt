@@ -1,0 +1,33 @@
+# Page 058 — A realistic example: The baseline
+
+**Learning tier:** Tier 1
+
+A family approves a two-week bathroom plan with a $6,000 budget and keeps that version even after a later change request.
+
+## Scenario
+
+A family approves a two-week bathroom plan with a $6,000 budget and keeps that version even after a later change request. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Freeze the approved plan
+
+- **Action:** Step 2. label its version and date
+
+- **Action:** Step 3. compare actual results with it
+
+- **Action:** Step 4. propose changes separately
+
+- **Action:** Step 5. approve a replacement before using it
+
+## Evidence to retain
+
+The signed plan and its fingerprint identify the exact comparison point.
+
+## Common failure
+
+The most common mistake is to forget that a baseline is not today's best guess and must not change silently when reality changes. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-10

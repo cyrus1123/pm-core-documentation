@@ -1,0 +1,33 @@
+# Page 246 — A realistic example: Compare investments by value, return, and payback time
+
+**Learning tier:** Tier 3
+
+The CFO compares a $1.2M platform with staged benefits, maintenance costs, and a four-year horizon under several discount rates.
+
+## Scenario
+
+The CFO compares a $1.2M platform with staged benefits, maintenance costs, and a four-year horizon under several discount rates. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Validate cash-flow timing
+
+- **Action:** Step 2. separate benefits and costs
+
+- **Action:** Step 3. calculate NPV
+
+- **Action:** Step 4. test IRR and payback limitations
+
+- **Action:** Step 5. compare sensitivity and nonfinancial obligations
+
+## Evidence to retain
+
+The cash-flow model, assumptions, and sensitivity results support the financial view.
+
+## Common failure
+
+The most common mistake is to forget that a high irr from a tiny project does not automatically outrank a larger positive-npv investment. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-12

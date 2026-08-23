@@ -1,0 +1,33 @@
+# Page 358 — A realistic example: Run an approved procedure within its limits
+
+**Learning tier:** Tier 4
+
+A data-export skill refuses a current request because the actor lacks permission for one project field.
+
+## Scenario
+
+A data-export skill refuses a current request because the actor lacks permission for one project field. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Resolve exact version
+
+- **Action:** Step 2. validate actor and context
+
+- **Action:** Step 3. enforce resources and permissions
+
+- **Action:** Step 4. execute in boundary
+
+- **Action:** Step 5. record outcome and recovery evidence
+
+## Evidence to retain
+
+Runtime receipts and denied-context tests demonstrate control.
+
+## Common failure
+
+The most common mistake is to forget that a previously trusted version may still be unauthorized for this user, project, data, or moment. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-20

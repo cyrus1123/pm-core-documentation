@@ -1,0 +1,65 @@
+name: Deploy PM CORE Sphinx to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy-pages.yml"
+      - "DEPLOYMENT_MANIFEST.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  validate-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the public documentation payload
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Validate the static Sphinx boundary
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f site/index.html
+          test -f site/search.html
+          test -f site/searchindex.js
+          test -f site/.nojekyll
+          test -f site/tutorial/pages/page-001.html
+          test -f site/tutorial/pages/page-400.html
+          test ! -d site/.doctrees
+          test "$(find site/tutorial/pages -type f -name 'page-*.html' | wc -l | tr -d ' ')" = "400"
+          test "$(find site -type f -name '*.html' | wc -l | tr -d ' ')" = "415"
+          if find site -type l -print -quit | grep -q .; then
+            echo "Symbolic links are forbidden in the Pages artifact" >&2
+            exit 1
+          fi
+          if grep -R -E '/Users/|/private/tmp/|file://' site; then
+            echo "An author-machine path leaked into the Pages artifact" >&2
+            exit 1
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+
+      - name: Upload the verified Sphinx site
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

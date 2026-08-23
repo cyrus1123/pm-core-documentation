@@ -1,0 +1,27 @@
+# Page 065 — Learn the essentials: Risk
+
+**Learning tier:** Tier 1
+
+A risk is an uncertain event that could help or harm the project if it occurs.
+
+## Definition from scratch
+
+A risk is an uncertain event that could help or harm the project if it occurs. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Thinking before the event creates options that disappear during a crisis. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A problem that has already happened is an issue, not a future risk. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to security, observability, fallout, and corrective action. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A risk record, backup reservation, and trigger timestamp show readiness.
+    - Safe next action: Describe cause and effect
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:security, observability, fallout, and corrective action

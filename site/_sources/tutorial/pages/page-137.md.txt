@@ -1,0 +1,27 @@
+# Page 137 — Learn the essentials: Move work through clear and valid states
+
+**Learning tier:** Tier 2
+
+A state transition is a permitted movement from one named condition to another after its guard succeeds.
+
+## Definition from scratch
+
+A state transition is a permitted movement from one named condition to another after its guard succeeds. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+Explicit states make workflow status testable and prevent invented shortcuts. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Changing a status label directly is not a valid transition when required evidence or authority is missing. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to event state engine and workflow state policy. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: The event history and current projection show the lawful path.
+    - Safe next action: Define state meanings
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:event state engine and workflow state policy

@@ -1,0 +1,25 @@
+# Page 385 — WF3 reference: scope and work model
+
+**Learning tier:** Reference
+
+WF3 turns the governed definition into scoped requirements, acceptance criteria, work breakdown, ownership, and a candidate work model.
+
+## Reference
+
+WF3 turns the governed definition into scoped requirements, acceptance criteria, work breakdown, ownership, and a candidate work model.
+
+## How to use it
+
+The workflow should expose uncertainty and missing work rather than compressing it into vague tasks. Requirements, work, and acceptance remain traceable to source need.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Entry: governed project.
+
+- **Action:** Exit: approved work-model candidate.
+
+- **Action:** Key failure: incomplete or untestable scope.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

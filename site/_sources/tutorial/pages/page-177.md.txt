@@ -1,0 +1,27 @@
+# Page 177 — Learn the essentials: Keep ownership until the promised benefit is measured
+
+**Learning tier:** Tier 2
+
+Benefits realization measures whether delivered capabilities create the intended operational or strategic change after handoff.
+
+## Definition from scratch
+
+Benefits realization measures whether delivered capabilities create the intended operational or strategic change after handoff. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+Projects can deliver outputs on time while failing to improve the outcome that justified investment. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A release date is not a benefit measure. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF7 benefits ownership. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Dated outcome measures and owner decisions support realization.
+    - Safe next action: Define benefit owner
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF7 benefits ownership

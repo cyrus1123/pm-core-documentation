@@ -1,0 +1,27 @@
+# Page 010 — Prerequisite 6: privacy, security, and accessibility
+
+**Learning tier:** Start here
+
+Project information can contain identity, health, financial, commercial, or security-sensitive details. Collect only what is needed, grant the smallest permission, and check authorization again when an action executes.
+
+## What this means
+
+Project information can contain identity, health, financial, commercial, or security-sensitive details. Collect only what is needed, grant the smallest permission, and check authorization again when an action executes.
+
+## Why it matters
+
+Accessibility is also a control quality. The tutorial uses a low-glare background, high-contrast text, Arial, left alignment, visible hierarchy, descriptive labels, and non-color cues. The app supports locale, RTL, reduced motion, and keyboard interaction that should be tested rather than assumed.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Classify sensitive data before using it.
+
+- **Action:** Never paste secrets into tutorial examples.
+
+- **Action:** Verify contrast, focus, labels, and reading order.
+
+- **Action:** Use technical-direction isolation in mixed Persian and English text.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

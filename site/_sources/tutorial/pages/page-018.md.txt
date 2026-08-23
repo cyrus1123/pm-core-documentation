@@ -1,0 +1,31 @@
+# Page 018 — Definition set 8: event, state, idempotency, and recovery
+
+**Learning tier:** Start here
+
+An event records something that happened. State summarizes the accepted effect of events. Idempotency prevents duplicate business effects on retry. Recovery restores a known safe condition after interruption.
+
+## What this means
+
+An event records something that happened. State summarizes the accepted effect of events. Idempotency prevents duplicate business effects on retry. Recovery restores a known safe condition after interruption.
+
+## Why it matters
+
+Together they support robust workflows. A process can crash after committing an event but before returning a response; the same idempotency key lets the caller discover the prior outcome safely.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Append durable events.
+
+- **Action:** Rebuild state from history.
+
+- **Action:** Bind retries to exact intent.
+
+- **Action:** Design and test interrupted recovery.
+
+## Figure 0.18.1.1 - Recover safely after an interrupted action without duplicating its effect
+
+> Custom vector diagram: `state_recovery`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

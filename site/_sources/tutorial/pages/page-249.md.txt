@@ -1,0 +1,27 @@
+# Page 249 — Learn the essentials: Make reversible commitments before irreversible ones
+
+**Learning tier:** Tier 3
+
+A strategic option preserves the right, but not the obligation, to expand, pause, or abandon an investment after new evidence arrives.
+
+## Definition from scratch
+
+A strategic option preserves the right, but not the obligation, to expand, pause, or abandon an investment after new evidence arrives. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Staging limits irreversible commitment when uncertainty is high. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Breaking a project into phases adds no option value if funding and continuation are automatic. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to gates, authorization, and learning. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Pilot evidence and an explicit continuation decision demonstrate option discipline.
+    - Safe next action: Define the uncertainty
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:gates, authorization, and learning

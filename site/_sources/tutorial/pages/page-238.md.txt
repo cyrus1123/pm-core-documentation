@@ -1,0 +1,33 @@
+# Page 238 — A realistic example: Scarce-resource trade-offs
+
+**Learning tier:** Tier 3
+
+One security architect can support either a regulatory deadline or a discretionary feature launch this month.
+
+## Scenario
+
+One security architect can support either a regulatory deadline or a discretionary feature launch this month. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Measure demand and availability
+
+- **Action:** Step 2. rank obligations and value
+
+- **Action:** Step 3. model delay consequences
+
+- **Action:** Step 4. decide and communicate
+
+- **Action:** Step 5. revisit when evidence changes
+
+## Evidence to retain
+
+The prioritized queue, capacity data, and displacement effects support the decision.
+
+## Common failure
+
+The most common mistake is to forget that adding more projects does not create more specialist capacity. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-10

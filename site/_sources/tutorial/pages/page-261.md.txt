@@ -1,0 +1,27 @@
+# Page 261 — Learn the essentials: Use AI advice without confusing confidence with proof
+
+**Learning tier:** Tier 3
+
+AI evidence and trust controls distinguish useful suggestions from facts that are grounded, reviewed, and authorized for action.
+
+## Definition from scratch
+
+AI evidence and trust controls distinguish useful suggestions from facts that are grounded, reviewed, and authorized for action. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+They let the organization gain speed without delegating accountability to fluent output. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Model confidence is not proof, and stored output is not permission to execute. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to LLM output trust engine and core invariants. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Source mappings, review outcomes, and execution gates support trustworthy use.
+    - Safe next action: Define permitted role
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:LLM output trust engine and core invariants

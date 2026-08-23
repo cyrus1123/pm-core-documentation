@@ -1,0 +1,29 @@
+# Page 382 — The seventeen shared engines
+
+**Learning tier:** Reference
+
+The manifest names engines for schemas, graphs, capacity, event state, audit/version traceability, reminders, security/observability, LLM trust, cost/rate governance, skills, registry, skill governance, skill execution, skill feedback, two Skill Setters, and telemetry.
+
+## Reference
+
+The manifest names engines for schemas, graphs, capacity, event state, audit/version traceability, reminders, security/observability, LLM trust, cost/rate governance, skills, registry, skill governance, skill execution, skill feedback, two Skill Setters, and telemetry.
+
+## How to use it
+
+An engine name is a responsibility boundary, not proof of a deployed microservice. The implementation and live-evidence ledgers must say whether a responsibility is manifest doctrine, source implementation, or witnessed runtime behavior.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Deterministic controls own deterministic decisions.
+
+- **Action:** Proposal services do not own registry authority.
+
+- **Action:** Telemetry observes; governance decides.
+
+## Figure 5.02.1.1 - Separate user experience, control, data, evidence, and recovery responsibilities
+
+> Custom vector diagram: `service_architecture`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

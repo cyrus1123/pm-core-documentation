@@ -1,0 +1,27 @@
+# Page 029 — Learn the essentials: Time, cost, and quality
+
+**Learning tier:** Tier 1
+
+Every project balances when the result is needed, what it may cost, and how good it must be.
+
+## Definition from scratch
+
+Every project balances when the result is needed, what it may cost, and how good it must be. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Seeing the three together prevents a fast decision from quietly creating an unaffordable or unusable result. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+The cheapest option is not automatically best, and the fastest option is not automatically acceptable. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to constraints, deterministic gates, and feasibility. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: Quotes, inspection results, dates, and receipts show whether the chosen balance was respected.
+    - Safe next action: Write the deadline
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:constraints, deterministic gates, and feasibility

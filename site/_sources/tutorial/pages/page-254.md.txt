@@ -1,0 +1,33 @@
+# Page 254 — A realistic example: Cybersecurity and privacy
+
+**Learning tier:** Tier 3
+
+Leadership approves a minimum-data design, strong access boundaries, incident response, and independent privacy review before launch.
+
+## Scenario
+
+Leadership approves a minimum-data design, strong access boundaries, incident response, and independent privacy review before launch. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Classify assets and data
+
+- **Action:** Step 2. model threats and misuse
+
+- **Action:** Step 3. set control objectives
+
+- **Action:** Step 4. verify implementation
+
+- **Action:** Step 5. monitor, respond, and disclose appropriately
+
+## Evidence to retain
+
+Review records, control tests, incidents, and remediation evidence support assurance.
+
+## Common failure
+
+The most common mistake is to forget that passing a vulnerability scan does not prove lawful or respectful data practice. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-14

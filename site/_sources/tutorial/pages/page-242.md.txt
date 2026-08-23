@@ -1,0 +1,33 @@
+# Page 242 — A realistic example: Executive scorecards
+
+**Learning tier:** Tier 3
+
+The board sees benefit realization, forecast confidence, cyber exposure, capital at risk, and constrained capacity for each strategic theme.
+
+## Scenario
+
+The board sees benefit realization, forecast confidence, cyber exposure, capital at risk, and constrained capacity for each strategic theme. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Select decision-linked metrics
+
+- **Action:** Step 2. define units and owners
+
+- **Action:** Step 3. show targets and uncertainty
+
+- **Action:** Step 4. preserve drill-down evidence
+
+- **Action:** Step 5. record decisions triggered
+
+## Evidence to retain
+
+Metric lineage and decision history make the scorecard accountable.
+
+## Common failure
+
+The most common mistake is to forget that a wall of green tiles can hide deteriorating evidence, uncertainty, or distributional harm. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-11

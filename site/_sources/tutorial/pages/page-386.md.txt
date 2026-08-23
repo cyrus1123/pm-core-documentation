@@ -1,0 +1,25 @@
+# Page 386 — WF4 reference: feasibility and baseline
+
+**Learning tier:** Reference
+
+WF4 validates the dependency graph, detects cycles, checks calendars and capacity, schedules feasible work, and compiles an approved baseline candidate.
+
+## Reference
+
+WF4 validates the dependency graph, detects cycles, checks calendars and capacity, schedules feasible work, and compiles an approved baseline candidate.
+
+## How to use it
+
+A logical plan can fail resource feasibility. A feasible heuristic schedule should state its optimality limits. The baseline binds exact components and evidence.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Entry: approved work model.
+
+- **Action:** Exit: approved baseline.
+
+- **Action:** Key failure: cycles, overload, or unbound evidence.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

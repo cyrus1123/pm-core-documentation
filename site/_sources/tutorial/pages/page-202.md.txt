@@ -1,0 +1,33 @@
+# Page 202 — A realistic example: Portfolio strategy
+
+**Learning tier:** Tier 3
+
+A health network compares a patient portal, a new clinic, a security program, and a billing replacement against the same strategic outcomes and capacity limits.
+
+## Scenario
+
+A health network compares a patient portal, a new clinic, a security program, and a billing replacement against the same strategic outcomes and capacity limits. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. State the strategic outcomes
+
+- **Action:** Step 2. score contribution and urgency
+
+- **Action:** Step 3. expose shared constraints
+
+- **Action:** Step 4. compare scenarios
+
+- **Action:** Step 5. approve the portfolio and review cadence
+
+## Evidence to retain
+
+A decision record linking strategic objectives, scoring evidence, constraints, and selected projects supports the portfolio choice.
+
+## Common failure
+
+The most common mistake is to forget that a portfolio is not simply a list of every active initiative. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-01

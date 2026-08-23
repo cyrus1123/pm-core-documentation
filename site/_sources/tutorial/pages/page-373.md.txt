@@ -1,0 +1,27 @@
+# Page 373 — Learn the essentials: Keep every action inside its permitted boundary
+
+**Learning tier:** Tier 4
+
+A security boundary defines which identities, data, operations, and network paths are trusted on each side and validates every crossing.
+
+## Definition from scratch
+
+A security boundary defines which identities, data, operations, and network paths are trusted on each side and validates every crossing. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It turns security assumptions into enforceable interfaces. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Loopback binding alone does not authorize an actor or validate content. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to security observability layer. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Adversarial tests and audit events support the boundary.
+    - Safe next action: Model threats
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:security observability layer

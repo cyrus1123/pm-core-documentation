@@ -1,0 +1,33 @@
+# Page 038 — A realistic example: Milestones
+
+**Learning tier:** Tier 1
+
+For a home renovation, 'inspection passed' is a milestone reached only after electrical work and the official inspection finish.
+
+## Scenario
+
+For a home renovation, 'inspection passed' is a milestone reached only after electrical work and the official inspection finish. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Name the condition
+
+- **Action:** Step 2. list required predecessor tasks
+
+- **Action:** Step 3. name the approver
+
+- **Action:** Step 4. attach the evidence
+
+- **Action:** Step 5. forbid downstream work until the condition is true
+
+## Evidence to retain
+
+The inspection certificate is the milestone evidence; a calendar reminder alone is not.
+
+## Common failure
+
+The most common mistake is to forget that a milestone is not a long task and should not hide unfinished work beneath a date label. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-05

@@ -1,0 +1,33 @@
+# Page 307 — Use PM CORE for this decision: Prevent an older update from overwriting newer work
+
+**Learning tier:** Tier 4
+
+Shows queued and running work, resource limits, single-owner scheduling, and evidence that parallel work did not violate capacity.
+
+## Where to look
+
+Open the Concurrency area and locate Concurrency fabric. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Shows queued and running work, resource limits, single-owner scheduling, and evidence that parallel work did not violate capacity.
+
+- **Action:** Check available capacity.
+
+- **Action:** See which work owns each slot.
+
+- **Action:** Inspect queued work and the reason it is waiting.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying prevent an older update from overwriting newer work. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/concurrency.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 4.07.3.1 - Concurrency fabric: visible signal and supporting evidence
+
+![Concurrency fabric](../../_static/screenshots/concurrency.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:concurrency; selector:.concurrency-fabric-stage

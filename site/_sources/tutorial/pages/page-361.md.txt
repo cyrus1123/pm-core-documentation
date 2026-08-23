@@ -1,0 +1,27 @@
+# Page 361 — Learn the essentials: Move a reusable procedure from idea to retirement
+
+**Learning tier:** Tier 4
+
+The lifecycle moves a skill through proposal, review, validation, trust, enablement, monitoring, deprecation, revocation, and retirement states under explicit guards.
+
+## Definition from scratch
+
+The lifecycle moves a skill through proposal, review, validation, trust, enablement, monitoring, deprecation, revocation, and retirement states under explicit guards. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It prevents historical success from granting permanent unchecked authority. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Deprecation and revocation differ: one guides migration, while the other stops unsafe use. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to skill lifecycle. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Lifecycle event tests and runtime selection behavior support enforcement.
+    - Safe next action: Define state semantics
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:skill lifecycle

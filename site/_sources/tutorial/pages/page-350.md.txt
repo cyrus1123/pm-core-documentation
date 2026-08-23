@@ -1,0 +1,33 @@
+# Page 350 — A realistic example: Propose a reusable procedure change for review
+
+**Learning tier:** Tier 4
+
+Repeated failures generate a proposal for a recovery check, but governance rejects it until evidence and rollback tests are complete.
+
+## Scenario
+
+Repeated failures generate a proposal for a recovery check, but governance rejects it until evidence and rollback tests are complete. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Record proposal kind
+
+- **Action:** Step 2. attach evidence
+
+- **Action:** Step 3. assess worthiness and risk
+
+- **Action:** Step 4. obtain independent review
+
+- **Action:** Step 5. emit registry action only after approval
+
+## Evidence to retain
+
+Proposal and review events demonstrate separation of suggestion and authority.
+
+## Common failure
+
+The most common mistake is to forget that a proposal id is not a capability token. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-18

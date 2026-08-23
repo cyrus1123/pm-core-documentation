@@ -1,0 +1,33 @@
+# Page 034 — A realistic example: Breaking work into tasks
+
+**Learning tier:** Tier 1
+
+A community group is launching an event page and separates copy, photos, registration, payment testing, and publishing.
+
+## Scenario
+
+A community group is launching an event page and separates copy, photos, registration, payment testing, and publishing. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Name one observable result per task
+
+- **Action:** Step 2. assign one owner
+
+- **Action:** Step 3. state what must already be true
+
+- **Action:** Step 4. estimate effort
+
+- **Action:** Step 5. define how completion will be checked
+
+## Evidence to retain
+
+A task card with owner, dependency, state, and acceptance evidence is stronger than a percentage guessed from memory.
+
+## Common failure
+
+The most common mistake is to forget that a task is not a vague instruction such as 'handle the website.' A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-04

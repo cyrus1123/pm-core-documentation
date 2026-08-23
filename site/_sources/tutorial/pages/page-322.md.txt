@@ -1,0 +1,33 @@
+# Page 322 — A realistic example: Calculate the earliest finish and the work with no time buffer
+
+**Learning tier:** Tier 4
+
+For paths A-B-D = 14 days and A-C-D = 17 days, the second path controls the earliest finish before resource leveling.
+
+## Scenario
+
+For paths A-B-D = 14 days and A-C-D = 17 days, the second path controls the earliest finish before resource leveling. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Topologically order nodes
+
+- **Action:** Step 2. compute ES and EF
+
+- **Action:** Step 3. reverse-compute LS and LF
+
+- **Action:** Step 4. calculate total float
+
+- **Action:** Step 5. validate finish and multiple paths
+
+## Evidence to retain
+
+A reproducible calculation and graph hash support the schedule.
+
+## Common failure
+
+The most common mistake is to forget that multiple critical paths can exist, and resource constraints may invalidate an unlevelled cpm schedule. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-11

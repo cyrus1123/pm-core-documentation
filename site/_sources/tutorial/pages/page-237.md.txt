@@ -1,0 +1,27 @@
+# Page 237 — Learn the essentials: Scarce-resource trade-offs
+
+**Learning tier:** Tier 3
+
+A scarce-resource trade-off chooses which work receives a constrained skill, system window, budget, or executive attention first.
+
+## Definition from scratch
+
+A scarce-resource trade-off chooses which work receives a constrained skill, system window, budget, or executive attention first. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Explicit trade-offs prevent invisible queues and politically driven multitasking. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Adding more projects does not create more specialist capacity. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to resource capacity and concurrency. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: The prioritized queue, capacity data, and displacement effects support the decision.
+    - Safe next action: Measure demand and availability
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:resource capacity and concurrency

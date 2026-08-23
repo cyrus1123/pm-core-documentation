@@ -1,0 +1,25 @@
+# Page 387 — WF5 reference: authorization and execution
+
+**Learning tier:** Reference
+
+WF5 releases bounded baseline work through explicit authorization, performs execution-time governance, records state transitions, and gathers completion evidence.
+
+## Reference
+
+WF5 releases bounded baseline work through explicit authorization, performs execution-time governance, records state transitions, and gathers completion evidence.
+
+## How to use it
+
+Approval, authorization, and execution remain separate. Current permissions, resources, safety conditions, and baseline identity are checked when action occurs.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Entry: approved baseline.
+
+- **Action:** Exit: accepted execution deliverables.
+
+- **Action:** Key failure: stale or over-broad authority.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

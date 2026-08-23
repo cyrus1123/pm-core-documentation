@@ -1,0 +1,33 @@
+# Page 378 — A realistic example: Prove behavior and detect problems early
+
+**Learning tier:** Tier 4
+
+The release gate tests schemas, state, security, UI contracts, and recovery, then runtime telemetry watches latency, failures, queueing, and drift.
+
+## Scenario
+
+The release gate tests schemas, state, security, UI contracts, and recovery, then runtime telemetry watches latency, failures, queueing, and drift. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define contract tests
+
+- **Action:** Step 2. add adversarial and recovery cases
+
+- **Action:** Step 3. bind results to candidate bytes
+
+- **Action:** Step 4. deploy bounded telemetry
+
+- **Action:** Step 5. investigate and feed evidence into change
+
+## Evidence to retain
+
+Candidate-bound receipts and source-linked telemetry make assurance reproducible.
+
+## Common failure
+
+The most common mistake is to forget that a passing unit suite cannot prove production health, and a green dashboard cannot prove all contracts were tested. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-25

@@ -1,0 +1,31 @@
+# Page 019 — Definition set 9: skill, version, proposal, and trust
+
+**Learning tier:** Start here
+
+A skill is a governed reusable capability. A version contains immutable executable details. A proposal requests a change. Trust is a reviewed status that still does not equal current authorization.
+
+## What this means
+
+A skill is a governed reusable capability. A version contains immutable executable details. A proposal requests a change. Trust is a reviewed status that still does not equal current authorization.
+
+## Why it matters
+
+The manifest insists on this separation so learning can improve the system without granting self-approval. Stored, trusted, authorized, and executed are four different facts.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Search before creating.
+
+- **Action:** Version instead of mutating.
+
+- **Action:** Review proposals independently.
+
+- **Action:** Check authorization at every run.
+
+## Figure 0.19.1.1 - Turn a reusable-procedure idea into an independently reviewed version
+
+> Custom vector diagram: `skill_review`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

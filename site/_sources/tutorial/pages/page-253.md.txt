@@ -1,0 +1,27 @@
+# Page 253 — Learn the essentials: Cybersecurity and privacy
+
+**Learning tier:** Tier 3
+
+Cybersecurity protects systems and actions; privacy governs appropriate collection, use, sharing, retention, and rights around personal information.
+
+## Definition from scratch
+
+Cybersecurity protects systems and actions; privacy governs appropriate collection, use, sharing, retention, and rights around personal information. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Executive ownership is required because technical controls alone cannot choose acceptable business use. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+Passing a vulnerability scan does not prove lawful or respectful data practice. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to security observability and execution governance. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Review records, control tests, incidents, and remediation evidence support assurance.
+    - Safe next action: Classify assets and data
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:security observability and execution governance

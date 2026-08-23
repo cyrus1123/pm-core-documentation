@@ -1,0 +1,27 @@
+# Page 221 — Learn the essentials: Decision rights
+
+**Learning tier:** Tier 3
+
+Decision rights specify which role may recommend, approve, authorize, execute, pause, or accept each class of decision.
+
+## Definition from scratch
+
+Decision rights specify which role may recommend, approve, authorize, execute, pause, or accept each class of decision. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+Clarity reduces delay and prevents power from drifting to whoever acts first. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A title alone does not grant every decision right. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to authority transitions and user oversight. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: The authority matrix and transition records show that decisions were made by permitted roles.
+    - Safe next action: List decision classes
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:authority transitions and user oversight

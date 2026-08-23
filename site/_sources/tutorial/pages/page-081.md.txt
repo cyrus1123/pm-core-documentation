@@ -1,0 +1,27 @@
+# Page 081 — Learn the essentials: Parallel work
+
+**Learning tier:** Tier 1
+
+Parallel work means independent tasks can happen at the same time without competing for the same limited person or resource.
+
+## Definition from scratch
+
+Parallel work means independent tasks can happen at the same time without competing for the same limited person or resource. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Safe parallelism shortens the plan while avoiding collisions and duplicate edits. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Two tasks are not safely parallel merely because two people are available. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to concurrency, resource capacity, and fallout. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The capacity board and ownership records show that the parallel plan was feasible.
+    - Safe next action: Check dependencies
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:concurrency, resource capacity, and fallout

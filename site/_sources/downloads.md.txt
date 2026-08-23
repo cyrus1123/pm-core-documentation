@@ -1,0 +1,16 @@
+# Original documents and structured data
+
+The Sphinx site is the navigable web edition. The following immutable v1.6.0 artifacts remain the authoritative designed documents and structured companions.
+
+- [PM_CORE_Complete_Tutorial_v1.6.0_Classic_Cream.pdf](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Complete_Tutorial_v1.6.0_Classic_Cream.pdf)
+- [PM_CORE_Complete_Tutorial_v1.6.0_Pale_Grey.pdf](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Complete_Tutorial_v1.6.0_Pale_Grey.pdf)
+- [PM_CORE_Complete_Tutorial_v1.6.0_Midnight.pdf](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Complete_Tutorial_v1.6.0_Midnight.pdf)
+- [PM_CORE_Complete_Tutorial_v1.6.0.md](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Complete_Tutorial_v1.6.0.md)
+- [PM_CORE_Complete_Tutorial_v1.6.0.yaml](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Complete_Tutorial_v1.6.0.yaml)
+- [PM_CORE_Quick_Onboarding_v1.6.0_Classic_Cream.pdf](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Quick_Onboarding_v1.6.0_Classic_Cream.pdf)
+- [PM_CORE_Quick_Onboarding_v1.6.0_Pale_Grey.pdf](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Quick_Onboarding_v1.6.0_Pale_Grey.pdf)
+- [PM_CORE_Quick_Onboarding_v1.6.0_Midnight.pdf](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Quick_Onboarding_v1.6.0_Midnight.pdf)
+- [PM_CORE_Quick_Onboarding_v1.6.0.md](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Quick_Onboarding_v1.6.0.md)
+- [PM_CORE_Quick_Onboarding_v1.6.0.yaml](https://github.com/cyrus1123/pm-core-complete-tutorial-design-variants/blob/v1.6.0/PM_CORE_Quick_Onboarding_v1.6.0.yaml)
+
+These links point to the private repository's immutable v1.6.0 tag. GitHub authentication is required because the repository is private.

@@ -1,0 +1,27 @@
+# Page 089 — Learn the essentials: Safe learning
+
+**Learning tier:** Tier 1
+
+Safe learning improves procedures from evidence while keeping proposal, review, trust, and execution separate.
+
+## Definition from scratch
+
+Safe learning improves procedures from evidence while keeping proposal, review, trust, and execution separate. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+The system can get better without allowing one surprising result to rewrite its own rules. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+Automatic pattern detection is not permission to change the live procedure. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF-S2 autonomous skill learning and invariants. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The five trip records, proposal, review, and new version show an auditable learning path.
+    - Safe next action: Collect repeated evidence
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF-S2 autonomous skill learning and invariants

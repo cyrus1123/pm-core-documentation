@@ -1,0 +1,33 @@
+# Page 234 — A realistic example: Cross-project dependencies
+
+**Learning tier:** Tier 3
+
+The portal depends on the identity platform release and competes with billing modernization for the same integration team.
+
+## Scenario
+
+The portal depends on the identity platform release and competes with billing modernization for the same integration team. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Map exchanged deliverables
+
+- **Action:** Step 2. name both owners
+
+- **Action:** Step 3. align milestone dates
+
+- **Action:** Step 4. reserve shared capacity
+
+- **Action:** Step 5. define portfolio escalation triggers
+
+## Evidence to retain
+
+Linked milestones and reservation evidence show whether the dependency is controlled.
+
+## Common failure
+
+The most common mistake is to forget that two projects using the same vendor are not automatically dependent unless one constrains or supplies the other. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-09

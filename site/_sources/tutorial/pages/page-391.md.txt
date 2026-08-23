@@ -1,0 +1,25 @@
+# Page 391 — WF-S2 reference: evidence-backed learning
+
+**Learning tier:** Reference
+
+WF-S2 begins from repeated execution history or a stable observed pattern. It evaluates sample quality, value, novelty, reliability, cost, and risk before submitting a SkillProposal.
+
+## Reference
+
+WF-S2 begins from repeated execution history or a stable observed pattern. It evaluates sample quality, value, novelty, reliability, cost, and risk before submitting a SkillProposal.
+
+## How to use it
+
+The learning mechanism may recommend but cannot approve itself. A useful correlation still needs causal judgment, independent review, validation, and versioned release.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Trigger: execution evidence.
+
+- **Action:** Exit: evidence-backed proposal.
+
+- **Action:** Key failure: one-run or self-authorizing learning.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

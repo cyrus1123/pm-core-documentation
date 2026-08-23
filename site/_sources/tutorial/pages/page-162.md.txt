@@ -1,0 +1,33 @@
+# Page 162 — A realistic example: Risk and issue control
+
+**Learning tier:** Tier 2
+
+A vendor outage moves from monitored risk to active issue when the API becomes unavailable during testing.
+
+## Scenario
+
+A vendor outage moves from monitored risk to active issue when the API becomes unavailable during testing. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Detect the trigger
+
+- **Action:** Step 2. change classification
+
+- **Action:** Step 3. assign response owner
+
+- **Action:** Step 4. execute the approved contingency
+
+- **Action:** Step 5. record schedule, cost, and scope effects
+
+## Evidence to retain
+
+Monitoring evidence, trigger time, and corrective-action events show the change.
+
+## Common failure
+
+The most common mistake is to forget that a missed rehearsal is no longer merely a risk of delay. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-16

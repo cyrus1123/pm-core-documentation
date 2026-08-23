@@ -1,0 +1,27 @@
+# Page 141 — Learn the essentials: Keep a trustworthy history of what changed
+
+**Learning tier:** Tier 2
+
+Event-sourced traceability keeps the authoritative history as append-only events and rebuilds current views from them.
+
+## Definition from scratch
+
+Event-sourced traceability keeps the authoritative history as append-only events and rebuilds current views from them. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It preserves who changed what, why, and in which order even if a dashboard view is replaced. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A mutable current row alone cannot explain earlier decisions. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to event state and audit/version/traceability engines. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: A reproducible projection and intact event chain prove history consistency.
+    - Safe next action: Define event schema
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:event state and audit/version/traceability engines

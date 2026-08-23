@@ -1,0 +1,33 @@
+# Page 199 — Use PM CORE for this decision: Preview a data move before making it permanent
+
+**Learning tier:** Tier 2
+
+Lets a user inspect what an import or export would change before committing any write.
+
+## Where to look
+
+Open the Data Transfer area and locate Data transfer preview. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Lets a user inspect what an import or export would change before committing any write.
+
+- **Action:** Confirm source and destination.
+
+- **Action:** Review additions, changes, and rejections.
+
+- **Action:** Commit only when the preview matches intent.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying preview a data move before making it permanent. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/transfer.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 2.25.3.1 - Data transfer preview: visible signal and supporting evidence
+
+![Data transfer preview](../../_static/screenshots/transfer.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:data-transfer; selector:.table-wrap

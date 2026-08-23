@@ -1,0 +1,33 @@
+# Page 214 — A realistic example: Strategic outcomes
+
+**Learning tier:** Tier 3
+
+A portal project aims to reduce avoidable call volume while improving completion and access equity.
+
+## Scenario
+
+A portal project aims to reduce avoidable call volume while improving completion and access equity. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define the outcome and affected population
+
+- **Action:** Step 2. choose leading and lagging measures
+
+- **Action:** Step 3. record baseline
+
+- **Action:** Step 4. set target and time horizon
+
+- **Action:** Step 5. assign accountable ownership
+
+## Evidence to retain
+
+Outcome trends, segment checks, and ownership decisions demonstrate progress.
+
+## Common failure
+
+The most common mistake is to forget that a feature count, release date, or volume of activity is not a strategic outcome by itself. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-04

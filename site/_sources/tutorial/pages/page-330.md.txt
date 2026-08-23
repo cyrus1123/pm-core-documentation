@@ -1,0 +1,33 @@
+# Page 330 — A realistic example: Build a schedule that respects real capacity
+
+**Learning tier:** Tier 4
+
+The serial schedule-generation scheme selects ready work by policy, checks two resource calendars, and commits an all-or-none reservation group.
+
+## Scenario
+
+The serial schedule-generation scheme selects ready work by policy, checks two resource calendars, and commits an all-or-none reservation group. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Build eligible set
+
+- **Action:** Step 2. rank deterministically
+
+- **Action:** Step 3. find feasible window
+
+- **Action:** Step 4. reserve atomically
+
+- **Action:** Step 5. verify constraints and record any optimality limitation
+
+## Evidence to retain
+
+Reservation-ledger and constraint tests support feasibility.
+
+## Common failure
+
+The most common mistake is to forget that a deterministic heuristic can be feasible without being globally optimal. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-13

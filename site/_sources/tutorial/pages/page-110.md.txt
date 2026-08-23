@@ -1,0 +1,33 @@
+# Page 110 — A realistic example: Define what must be delivered and how success will be judged
+
+**Learning tier:** Tier 2
+
+The portal must find a patient by approved identifiers within two seconds for the reference dataset and never expose records without permission.
+
+## Scenario
+
+The portal must find a patient by approved identifiers within two seconds for the reference dataset and never expose records without permission. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Classify functional and nonfunctional needs
+
+- **Action:** Step 2. resolve ambiguity
+
+- **Action:** Step 3. define measurable criteria
+
+- **Action:** Step 4. link each criterion to a test
+
+- **Action:** Step 5. obtain requirement approval
+
+## Evidence to retain
+
+A traceability link from source need to requirement, test, and result supports acceptance.
+
+## Common failure
+
+The most common mistake is to forget that a feature title such as 'better search' is neither a complete requirement nor a test. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-03

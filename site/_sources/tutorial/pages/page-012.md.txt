@@ -1,0 +1,31 @@
+# Page 012 — Definition set 2: task, milestone, deliverable, and outcome
+
+**Learning tier:** Start here
+
+A task creates a small result. A milestone marks that a meaningful condition is reached. A deliverable is an accepted output. An outcome is the change that output is meant to create.
+
+## What this means
+
+A task creates a small result. A milestone marks that a meaningful condition is reached. A deliverable is an accepted output. An outcome is the change that output is meant to create.
+
+## Why it matters
+
+These terms stop activity from impersonating value. Ten completed tasks can miss a milestone; a delivered feature can fail acceptance; an accepted feature can fail to create the intended outcome.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Task: owned piece of work.
+
+- **Action:** Milestone: zero-duration condition.
+
+- **Action:** Deliverable: accepted output.
+
+- **Action:** Outcome: measured real-world change.
+
+## Figure 0.12.1.1 - Follow work from a task to an accepted deliverable and measured outcome
+
+> Custom vector diagram: `outcome_chain`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

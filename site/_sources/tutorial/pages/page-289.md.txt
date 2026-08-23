@@ -1,0 +1,27 @@
+# Page 289 — Learn the essentials: Define which changes are valid at each stage
+
+**Learning tier:** Tier 4
+
+A state machine defines valid states, allowed transitions, transition guards, and the events produced by each change.
+
+## Definition from scratch
+
+A state machine defines valid states, allowed transitions, transition guards, and the events produced by each change. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It prevents illegal jumps and makes recovery and replay deterministic. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+A status string stored in a row is not a complete state machine. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to workflow state machines. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Event sequences and negative transition tests demonstrate enforcement.
+    - Safe next action: Enumerate states
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:workflow state machines

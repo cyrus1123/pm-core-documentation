@@ -1,0 +1,31 @@
+# Page 015 — Definition set 5: evidence, grounding, and traceability
+
+**Learning tier:** Start here
+
+Evidence is inspectable support for a claim. Grounding links a statement to the source it depends on. Traceability connects source, requirement, work, decision, test, and result across time.
+
+## What this means
+
+Evidence is inspectable support for a claim. Grounding links a statement to the source it depends on. Traceability connects source, requirement, work, decision, test, and result across time.
+
+## Why it matters
+
+A trace is useful only when the links are exact enough to inspect. A generic reference to 'the documents' does not show which clause supports which decision.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Prefer the closest authoritative source.
+
+- **Action:** Record source identity and time.
+
+- **Action:** Keep claim and evidence separate.
+
+- **Action:** Test that every link resolves.
+
+## Figure 0.15.1.1 - Move from an observation to a claim, review, and inspectable decision
+
+> Custom vector diagram: `evidence_ladder`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

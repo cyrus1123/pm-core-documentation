@@ -1,0 +1,33 @@
+# Page 114 — A realistic example: Break a large result into manageable work
+
+**Learning tier:** Tier 2
+
+The onboarding project decomposes into policy, data migration, interface, training, support, and launch readiness deliverables.
+
+## Scenario
+
+The onboarding project decomposes into policy, data migration, interface, training, support, and launch readiness deliverables. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Start from accepted deliverables
+
+- **Action:** Step 2. decompose until ownership and estimation are practical
+
+- **Action:** Step 3. assign stable identifiers
+
+- **Action:** Step 4. check 100 percent scope coverage
+
+- **Action:** Step 5. baseline the structure
+
+## Evidence to retain
+
+The WBS dictionary and scope-to-work mapping show complete decomposition.
+
+## Common failure
+
+The most common mistake is to forget that a wbs is not a chronological to-do list and should not be organized only by departments. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-04

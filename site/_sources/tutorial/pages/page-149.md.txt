@@ -1,0 +1,27 @@
+# Page 149 — Learn the essentials: See whether delivery is ahead of or behind the plan
+
+**Learning tier:** Tier 2
+
+Schedule variance compares earned value with planned value at the same status date: SV = EV - PV.
+
+## Definition from scratch
+
+Schedule variance compares earned value with planned value at the same status date: SV = EV - PV. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It shows whether accepted progress is ahead of or behind the time-phased baseline in value terms. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+Schedule variance is not the same as calendar days late and becomes less intuitive near project completion. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to telemetry and EVM interpretation. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Baseline data, accepted completion evidence, and calculation inputs support the metric.
+    - Safe next action: Freeze the status date
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:telemetry and EVM interpretation

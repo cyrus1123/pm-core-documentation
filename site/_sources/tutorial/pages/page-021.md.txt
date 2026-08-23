@@ -1,0 +1,27 @@
+# Page 021 — Learn the essentials: Turn a goal into a governed project
+
+**Learning tier:** Tier 1
+
+A project is temporary work that creates a specific result by an agreed time.
+
+## Definition from scratch
+
+A project is temporary work that creates a specific result by an agreed time. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It gives a beginning, an end, and a reason to stop; otherwise ordinary activity can consume time without producing the promised result. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A project is not the same as a permanent responsibility such as answering support messages every day. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to identity, scope, authority, and approved baseline. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: A signed lease, paid invoices, and a final moving checklist prove more than a verbal claim that the move is done.
+    - Safe next action: Write the finished result
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:identity, scope, authority, and approved baseline

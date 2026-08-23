@@ -1,0 +1,33 @@
+# Page 346 — A realistic example: Freeze an exact reusable procedure version
+
+**Learning tier:** Tier 4
+
+Version 3 adds strict file-signature validation while version 2 remains bound to its historical runs.
+
+## Scenario
+
+Version 3 adds strict file-signature validation while version 2 remains bound to its historical runs. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Derive from definition
+
+- **Action:** Step 2. declare parent and compatibility
+
+- **Action:** Step 3. validate and review
+
+- **Action:** Step 4. install immutable bytes
+
+- **Action:** Step 5. retire or supersede without mutation
+
+## Evidence to retain
+
+Content fingerprints and execution references bind runs to exact versions.
+
+## Common failure
+
+The most common mistake is to forget that editing an executed version in place destroys traceability. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-17

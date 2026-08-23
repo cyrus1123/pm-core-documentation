@@ -1,0 +1,33 @@
+# Page 118 — A realistic example: Show which work must happen before other work
+
+**Learning tier:** Tier 2
+
+Data validation must finish before migration rehearsal, while training-content drafting can proceed in parallel.
+
+## Scenario
+
+Data validation must finish before migration rehearsal, while training-content drafting can proceed in parallel. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define node outputs
+
+- **Action:** Step 2. add only justified edges
+
+- **Action:** Step 3. detect cycles
+
+- **Action:** Step 4. validate external dependencies
+
+- **Action:** Step 5. freeze the approved graph
+
+## Evidence to retain
+
+A cycle-free graph with edge rationales and node ownership supports feasibility.
+
+## Common failure
+
+The most common mistake is to forget that a visual arrow is not valid merely because tasks appear near each other. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-05

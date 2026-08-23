@@ -1,0 +1,33 @@
+# Page 086 — A realistic example: Reusable procedures
+
+**Learning tier:** Tier 1
+
+A family creates a travel-packing procedure after several trips and keeps special branches for winter, medication, and infants.
+
+## Scenario
+
+A family creates a travel-packing procedure after several trips and keeps special branches for winter, medication, and infants. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Find an existing procedure
+
+- **Action:** Step 2. verify fit
+
+- **Action:** Step 3. follow its current trusted version
+
+- **Action:** Step 4. record exceptions
+
+- **Action:** Step 5. propose improvements after evidence accumulates
+
+## Evidence to retain
+
+Execution records and outcome evidence support whether the procedure deserves reuse.
+
+## Common failure
+
+The most common mistake is to forget that a copied checklist is not automatically a trusted or authorized procedure. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-17

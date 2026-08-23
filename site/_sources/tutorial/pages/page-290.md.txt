@@ -1,0 +1,33 @@
+# Page 290 — A realistic example: Define which changes are valid at each stage
+
+**Learning tier:** Tier 4
+
+WF5 moves an authorized package through queued, running, paused, failed, completed, and accepted states only through declared transitions.
+
+## Scenario
+
+WF5 moves an authorized package through queued, running, paused, failed, completed, and accepted states only through declared transitions. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Enumerate states
+
+- **Action:** Step 2. define transitions
+
+- **Action:** Step 3. specify guards and authority
+
+- **Action:** Step 4. append event atomically
+
+- **Action:** Step 5. property-test unreachable and terminal states
+
+## Evidence to retain
+
+Event sequences and negative transition tests demonstrate enforcement.
+
+## Common failure
+
+The most common mistake is to forget that a status string stored in a row is not a complete state machine. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-03

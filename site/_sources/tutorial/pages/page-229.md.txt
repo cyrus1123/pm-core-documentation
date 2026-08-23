@@ -1,0 +1,27 @@
+# Page 229 — Learn the essentials: Scenario planning
+
+**Learning tier:** Tier 3
+
+Scenario planning compares coherent possible futures and the decisions that remain robust across them.
+
+## Definition from scratch
+
+Scenario planning compares coherent possible futures and the decisions that remain robust across them. Use strategic outcomes, capital and capability trade-offs, governance, assurance, and enterprise risk.
+
+## Why it matters
+
+It helps leaders act under uncertainty without pretending one forecast is certain. For this audience, the governing question is: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+
+## Keep this boundary clear
+
+A high, medium, and low number without different causes or responses is not a useful scenario set. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to forecasting, risk, and corrective paths. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Does this choice create enough risk-adjusted value, and is accountability clear if reality differs?
+  - Evidence: Assumptions, model outputs, triggers, and decisions support the scenario plan.
+    - Safe next action: Choose material uncertainties
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:forecasting, risk, and corrective paths

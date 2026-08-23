@@ -1,0 +1,47 @@
+# Page 003 — Index: managing delivery from request to benefits
+
+**Learning tier:** Start here
+
+Use these pages when a team must turn a verified request into feasible, authorized, measurable work and retain the evidence needed for acceptance.
+
+## Tier 2 - reliable delivery
+
+Pages 101-200 cover controlled intake, planning, execution, change, quality, closure, and reusable work.
+
+- Tier 2 learning units on pages 101-120
+  - Pages 101-104: Turn a raw request into a trustworthy starting point
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 105-108: Give the project a clear owner and decision boundary
+  - Pages 109-112: Define what must be delivered and how success will be judged
+  - Pages 113-116: Break a large result into manageable work
+  - Pages 117-120: Show which work must happen before other work
+- Tier 2 learning units on pages 121-140
+  - Pages 121-124: Find the work chain that controls the finish date
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 125-128: Check whether people and systems can actually do the work
+  - Pages 129-132: Freeze the approved plan used for comparison
+  - Pages 133-136: Release only work that is ready and permitted
+  - Pages 137-140: Move work through clear and valid states
+- Tier 2 learning units on pages 141-160
+  - Pages 141-144: Keep a trustworthy history of what changed
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 145-148: Retry safely without doing the same action twice
+  - Pages 149-152: See whether delivery is ahead of or behind the plan
+  - Pages 153-156: See whether spending is above or below the plan
+  - Pages 157-160: Limit active work so teams can finish
+- Tier 2 learning units on pages 161-180
+  - Pages 161-164: Risk and issue control
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 165-168: Change control
+  - Pages 169-172: Detect operating problems before they become surprises
+  - Pages 173-176: Acceptance and closure
+  - Pages 177-180: Keep ownership until the promised benefit is measured
+- Tier 2 learning units on pages 181-200
+  - Pages 181-184: Find and reuse a proven procedure before creating another
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 185-188: Review a reusable procedure before anyone depends on it
+  - Pages 189-192: Turn repeated evidence into a reviewable improvement idea
+  - Pages 193-196: Cost and rate governance
+  - Pages 197-200: Preview a data move before making it permanent
+
+**Source references:** workflow_manifest; workflow_design

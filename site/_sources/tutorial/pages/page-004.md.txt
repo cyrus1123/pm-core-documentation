@@ -1,0 +1,40 @@
+# Page 004 — Index: strategy, investment, and accountable leadership
+
+**Learning tier:** Start here
+
+Use these pages to compare strategic choices, assign decision rights, govern risk, and keep responsibility for realized benefits visible.
+
+## Tier 3 - portfolio and executive decisions
+
+Pages 201-280 connect strategy, capital, risk, independence, scenarios, security, resilience, AI evidence, and institutional learning.
+
+- Tier 3 learning units on pages 201-220
+  - Pages 201-204: Portfolio strategy
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 205-208: Investment hypothesis
+  - Pages 209-212: Capital allocation
+  - Pages 213-216: Strategic outcomes
+  - Pages 217-220: Risk appetite and tolerance
+- Tier 3 learning units on pages 221-240
+  - Pages 221-224: Decision rights
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 225-228: Maker-checker independence
+  - Pages 229-232: Scenario planning
+  - Pages 233-236: Cross-project dependencies
+  - Pages 237-240: Scarce-resource trade-offs
+- Tier 3 learning units on pages 241-260
+  - Pages 241-244: Executive scorecards
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 245-248: Compare investments by value, return, and payback time
+  - Pages 249-252: Make reversible commitments before irreversible ones
+  - Pages 253-256: Cybersecurity and privacy
+  - Pages 257-260: Operational resilience
+- Tier 3 learning units on pages 261-280
+  - Pages 261-264: Use AI advice without confusing confidence with proof
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 265-268: Learning as an investment
+  - Pages 269-272: Benefits ownership
+  - Pages 273-276: Executive intervention
+  - Pages 277-280: Closure and institutional memory
+
+**Source references:** workflow_manifest; workflow_design

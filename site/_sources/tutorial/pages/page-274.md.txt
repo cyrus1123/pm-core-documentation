@@ -1,0 +1,33 @@
+# Page 274 — A realistic example: Executive intervention
+
+**Learning tier:** Tier 3
+
+A regulatory deadline and critical capacity conflict trigger a pre-defined portfolio escalation to the COO and CFO.
+
+## Scenario
+
+A regulatory deadline and critical capacity conflict trigger a pre-defined portfolio escalation to the COO and CFO. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define triggers
+
+- **Action:** Step 2. prepare decision options
+
+- **Action:** Step 3. show consequences and recommendation
+
+- **Action:** Step 4. record decision
+
+- **Action:** Step 5. verify downstream implementation
+
+## Evidence to retain
+
+The trigger evidence and resulting authority or baseline events prove intervention.
+
+## Common failure
+
+The most common mistake is to forget that frequent status requests are not a substitute for timely intervention decisions. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-19

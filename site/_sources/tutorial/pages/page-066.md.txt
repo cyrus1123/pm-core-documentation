@@ -1,0 +1,33 @@
+# Page 066 — A realistic example: Risk
+
+**Learning tier:** Tier 1
+
+Rain may cancel an outdoor fundraiser, so the team reserves an indoor room and sets a decision time.
+
+## Scenario
+
+Rain may cancel an outdoor fundraiser, so the team reserves an indoor room and sets a decision time. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Describe cause and effect
+
+- **Action:** Step 2. estimate likelihood and impact
+
+- **Action:** Step 3. assign an owner
+
+- **Action:** Step 4. choose prevention and response
+
+- **Action:** Step 5. watch a measurable trigger
+
+## Evidence to retain
+
+A risk record, backup reservation, and trigger timestamp show readiness.
+
+## Common failure
+
+The most common mistake is to forget that a problem that has already happened is an issue, not a future risk. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-12

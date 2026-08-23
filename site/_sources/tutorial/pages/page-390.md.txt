@@ -1,0 +1,25 @@
+# Page 390 — WF-S1 reference: on-demand skill proposals
+
+**Learning tier:** Reference
+
+WF-S1 begins when a user explicitly asks to create, revise, combine, promote, deprecate, or retire a reusable procedure. It discovers reuse options and produces a governed SkillProposal.
+
+## Reference
+
+WF-S1 begins when a user explicitly asks to create, revise, combine, promote, deprecate, or retire a reusable procedure. It discovers reuse options and produces a governed SkillProposal.
+
+## How to use it
+
+The proposal cannot write the registry or execute. Governance assesses evidence, worthiness, permissions, risk, tests, and recovery before any version becomes eligible.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Trigger: explicit procedural instruction.
+
+- **Action:** Exit: governed proposal or rejection.
+
+- **Action:** Key failure: treating request as registry authority.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

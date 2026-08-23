@@ -1,0 +1,6 @@
+# PM CORE
+
+## From project idea to governed reminders
+
+**Version 1.6.0**
+Quick onboarding and complete reference tutorial.

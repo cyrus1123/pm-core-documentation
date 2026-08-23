@@ -1,0 +1,27 @@
+# Page 037 — Learn the essentials: Milestones
+
+**Learning tier:** Tier 1
+
+A milestone is a meaningful checkpoint with zero duration: it marks that an important condition has been reached.
+
+## Definition from scratch
+
+A milestone is a meaningful checkpoint with zero duration: it marks that an important condition has been reached. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+It lets people coordinate around decisions such as approval, handoff, or launch readiness. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A milestone is not a long task and should not hide unfinished work beneath a date label. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to states, gates, and allowed transitions. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: The inspection certificate is the milestone evidence; a calendar reminder alone is not.
+    - Safe next action: Name the condition
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:states, gates, and allowed transitions

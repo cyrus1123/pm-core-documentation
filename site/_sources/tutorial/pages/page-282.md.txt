@@ -1,0 +1,33 @@
+# Page 282 — A realistic example: Show where each system responsibility begins and ends
+
+**Learning tier:** Tier 4
+
+A candidate SkillProposal is stored by proposal services, reviewed by governance, installed as an immutable version, and invoked only through the execution runtime.
+
+## Scenario
+
+A candidate SkillProposal is stored by proposal services, reviewed by governance, installed as an immutable version, and invoked only through the execution runtime. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Draw component responsibilities
+
+- **Action:** Step 2. define owned records
+
+- **Action:** Step 3. define calls and events
+
+- **Action:** Step 4. enforce trust boundaries
+
+- **Action:** Step 5. test forbidden cross-boundary writes
+
+## Evidence to retain
+
+Interface tests and rejected unauthorized paths support the architecture claim.
+
+## Common failure
+
+The most common mistake is to forget that a module boundary is not trustworthy unless data contracts and authority transitions are enforced at runtime. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-01

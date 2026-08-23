@@ -1,0 +1,33 @@
+# Page 379 — Use PM CORE for this decision: Prove behavior and detect problems early
+
+**Learning tier:** Tier 4
+
+Combines service health, throughput, failures, and resource use for people operating the PM CORE service.
+
+## Where to look
+
+Open the Operator area and locate Operator performance bundle. The structured package records the exact source connection separately, so the visible instructions can stay clear.
+
+## What the surface helps you see
+
+Combines service health, throughput, failures, and resource use for people operating the PM CORE service.
+
+- **Action:** Start with service health.
+
+- **Action:** Compare workload and failure signals.
+
+- **Action:** Open logs only after identifying the affected subsystem.
+
+## How it supports the decision
+
+Inspect the visible signal, then follow its evidence or workflow link before applying prove behavior and detect problems early. An image records visible state; it does not prove a hidden gate, permission check, or database invariant.
+
+## What this image proves
+
+The evidence ledger binds this app view to screenshots/operator.svg. Its verified status proves only the visible state in that exact capture.
+
+## Figure 4.25.3.1 - Operator performance bundle: visible signal and supporting evidence
+
+![Operator performance bundle](../../_static/screenshots/operator.svg)
+
+**Source references:** enterprise_ui_source; widget_motion_inventory; route:operator; selector:.performance-bundle

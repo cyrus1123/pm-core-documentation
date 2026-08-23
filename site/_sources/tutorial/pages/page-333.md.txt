@@ -1,0 +1,27 @@
+# Page 333 — Learn the essentials: Make the same safety decision from the same facts
+
+**Learning tier:** Tier 4
+
+A deterministic gate returns the same decision for the same canonical input, rule version, and referenced state.
+
+## Definition from scratch
+
+A deterministic gate returns the same decision for the same canonical input, rule version, and referenced state. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It makes admission and release behavior reproducible and testable. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+An LLM response should not be the final implementation of a deterministic safety rule. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to core invariant 2 and workflow gates. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Golden, adversarial, and replay tests demonstrate determinism.
+    - Safe next action: Canonicalize input
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:core invariant 2 and workflow gates

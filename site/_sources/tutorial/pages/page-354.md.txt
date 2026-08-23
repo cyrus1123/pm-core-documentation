@@ -1,0 +1,33 @@
+# Page 354 — A realistic example: Find the approved procedures people may reuse
+
+**Learning tier:** Tier 4
+
+A disabled version remains historically addressable but cannot be selected by the execution runtime.
+
+## Scenario
+
+A disabled version remains historically addressable but cannot be selected by the execution runtime. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Validate registry writes through governance
+
+- **Action:** Step 2. store immutable versions
+
+- **Action:** Step 3. maintain lifecycle indices
+
+- **Action:** Step 4. enforce trust-state reads
+
+- **Action:** Step 5. audit every mutation
+
+## Evidence to retain
+
+Registry integrity and forbidden direct-write tests support authority.
+
+## Common failure
+
+The most common mistake is to forget that presence in the registry does not equal trust or execution authorization. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-19

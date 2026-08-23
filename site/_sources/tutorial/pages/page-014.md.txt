@@ -1,0 +1,31 @@
+# Page 014 — Definition set 4: plan, baseline, forecast, and change
+
+**Learning tier:** Start here
+
+A plan describes intended work. A baseline is the approved comparison version. A forecast predicts the current likely result. A change request proposes a controlled difference from the baseline.
+
+## What this means
+
+A plan describes intended work. A baseline is the approved comparison version. A forecast predicts the current likely result. A change request proposes a controlled difference from the baseline.
+
+## Why it matters
+
+Keeping all four preserves honest learning. The forecast may move every week while the baseline remains stable. A later approved rebaseline supersedes the old version without erasing it.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Plan before approval.
+
+- **Action:** Baseline after approval.
+
+- **Action:** Forecast from current evidence.
+
+- **Action:** Change through explicit decision.
+
+## Figure 0.14.1.1 - Keep the approved plan separate from forecasts and controlled changes
+
+> Custom vector diagram: `baseline_change`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

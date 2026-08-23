@@ -1,0 +1,33 @@
+# Page 374 — A realistic example: Keep every action inside its permitted boundary
+
+**Learning tier:** Tier 4
+
+The local dashboard still validates actor authority, request size, content type, file signature, and permission before writing collaboration data.
+
+## Scenario
+
+The local dashboard still validates actor authority, request size, content type, file signature, and permission before writing collaboration data. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Model threats
+
+- **Action:** Step 2. minimize interface
+
+- **Action:** Step 3. authenticate and authorize
+
+- **Action:** Step 4. validate canonical content
+
+- **Action:** Step 5. log decisions and test bypasses
+
+## Evidence to retain
+
+Adversarial tests and audit events support the boundary.
+
+## Common failure
+
+The most common mistake is to forget that loopback binding alone does not authorize an actor or validate content. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-24

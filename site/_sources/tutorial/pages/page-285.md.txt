@@ -1,0 +1,27 @@
+# Page 285 — Learn the essentials: Agree on the exact shape of trusted information
+
+**Learning tier:** Tier 4
+
+A schema contract defines required fields, types, allowed values, version rules, and validation errors for an exchanged record.
+
+## Definition from scratch
+
+A schema contract defines required fields, types, allowed values, version rules, and validation errors for an exchanged record. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It converts implicit assumptions into testable admission rules. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Valid JSON is not necessarily a valid PM CORE record. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to schema rules engine and record definitions. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Validator results and canonical content hashes prove the admitted contract.
+    - Safe next action: Version the schema
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:schema rules engine and record definitions

@@ -1,0 +1,29 @@
+# Page 011 — Definition set 1: project, operation, and portfolio
+
+**Learning tier:** Start here
+
+A project is temporary work for a specific result. An operation is continuing work that sustains a service. A portfolio is the governed set of projects and operations selected to advance strategy under shared constraints.
+
+## What this means
+
+A project is temporary work for a specific result. An operation is continuing work that sustains a service. A portfolio is the governed set of projects and operations selected to advance strategy under shared constraints.
+
+## Why it matters
+
+The distinction changes what 'done' means. A project closes after accepted results and transferred ownership. An operation continues while the service is needed. A portfolio is reviewed as priorities, evidence, and capacity change.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Project: temporary result.
+
+- **Action:** Operation: continuing service.
+
+- **Action:** Portfolio: cross-investment choice and control.
+
+## Figure 0.11.1.1 - Connect a portfolio choice to a project and its intended outcome
+
+> Custom vector diagram: `portfolio_relationship`. The PDF contains the visual; the structured relationships are preserved in the surrounding hierarchy and YAML fields.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

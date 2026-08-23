@@ -1,0 +1,33 @@
+# Page 042 — A realistic example: Dependencies
+
+**Learning tier:** Tier 1
+
+Wedding invitations cannot be printed until the venue, date, and guest-count limit are confirmed.
+
+## Scenario
+
+Wedding invitations cannot be printed until the venue, date, and guest-count limit are confirmed. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Name the blocked task
+
+- **Action:** Step 2. name the required predecessor
+
+- **Action:** Step 3. verify the relationship
+
+- **Action:** Step 4. assign the predecessor owner
+
+- **Action:** Step 5. update the plan when the condition changes
+
+## Evidence to retain
+
+A visible link between the invitation task and the approved venue record proves the dependency.
+
+## Common failure
+
+The most common mistake is to forget that a dependency is not an excuse; it must name the exact missing condition and owner. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-06

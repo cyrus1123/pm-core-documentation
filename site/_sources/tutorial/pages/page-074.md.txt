@@ -1,0 +1,33 @@
+# Page 074 — A realistic example: Completion and acceptance
+
+**Learning tier:** Tier 1
+
+A repaired bicycle is complete after the repair; it is accepted after the owner safely test-rides it against the checklist.
+
+## Scenario
+
+A repaired bicycle is complete after the repair; it is accepted after the owner safely test-rides it against the checklist. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Re-read acceptance conditions
+
+- **Action:** Step 2. collect completion evidence
+
+- **Action:** Step 3. perform the agreed test
+
+- **Action:** Step 4. obtain authorized acceptance
+
+- **Action:** Step 5. record remaining follow-up separately
+
+## Evidence to retain
+
+The signed test checklist and acceptance decision prove the boundary.
+
+## Common failure
+
+The most common mistake is to forget that a worker declaring 'done' is not the same as customer acceptance. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-1-14

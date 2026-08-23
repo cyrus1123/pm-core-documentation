@@ -1,0 +1,25 @@
+# Page 388 — WF6 reference: dynamic control
+
+**Learning tier:** Reference
+
+WF6 observes live events, distinguishes risks from issues and variances from changes, executes bounded corrective action, and routes baseline changes through the change firewall.
+
+## Reference
+
+WF6 observes live events, distinguishes risks from issues and variances from changes, executes bounded corrective action, and routes baseline changes through the change firewall.
+
+## How to use it
+
+The workflow allows adaptation without silently rewriting the baseline. Forecasts and issue responses can move quickly while governed changes remain explicit.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** Trigger: meaningful live event.
+
+- **Action:** Exit: corrective action or formal change path.
+
+- **Action:** Key failure: hidden baseline mutation.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

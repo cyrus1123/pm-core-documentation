@@ -1,0 +1,27 @@
+# Page 169 — Learn the essentials: Detect operating problems before they become surprises
+
+**Learning tier:** Tier 2
+
+Operational telemetry records service and workflow signals such as throughput, latency, failures, queue depth, and resource use.
+
+## Definition from scratch
+
+Operational telemetry records service and workflow signals such as throughput, latency, failures, queue depth, and resource use. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It helps operators distinguish slow work, broken work, and overloaded work. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+A dashboard is not trustworthy without metric definitions, units, windows, and source timestamps. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to telemetry metrics engine and observability. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: Metric lineage and matching logs support the diagnosis.
+    - Safe next action: Define each metric
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:telemetry metrics engine and observability

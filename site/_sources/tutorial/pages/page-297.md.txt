@@ -1,0 +1,27 @@
+# Page 297 — Learn the essentials: Preserve the facts that explain the current state
+
+**Learning tier:** Tier 4
+
+An append-only event log preserves ordered facts while projections derive current state and may be rebuilt.
+
+## Definition from scratch
+
+An append-only event log preserves ordered facts while projections derive current state and may be rebuilt. Use explicit schemas, algorithms, invariants, state, failure semantics, proofs, and adversarial tests.
+
+## Why it matters
+
+It supports audit, recovery, and causal debugging without mutating history. For this audience, the governing question is: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+
+## Keep this boundary clear
+
+Appending does not guarantee correctness unless identity, ordering, validation, and durability are enforced. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to event state and audit traceability engines. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can the contract be implemented, replayed, falsified, and rejected safely when any precondition fails?
+  - Evidence: Replayed state, chain integrity, and identical projection fingerprints support correctness.
+    - Safe next action: Define event identity
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:event state and audit traceability engines

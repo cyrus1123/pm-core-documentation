@@ -1,0 +1,33 @@
+# Page 334 — A realistic example: Make the same safety decision from the same facts
+
+**Learning tier:** Tier 4
+
+A baseline gate checks schema, grounding, authorization, scope, traceability, dependencies, capacity, baseline attachment, and release status.
+
+## Scenario
+
+A baseline gate checks schema, grounding, authorization, scope, traceability, dependencies, capacity, baseline attachment, and release status. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Canonicalize input
+
+- **Action:** Step 2. pin rule version
+
+- **Action:** Step 3. evaluate all predicates
+
+- **Action:** Step 4. return typed failures
+
+- **Action:** Step 5. bind result to content and state
+
+## Evidence to retain
+
+Golden, adversarial, and replay tests demonstrate determinism.
+
+## Common failure
+
+The most common mistake is to forget that an llm response should not be the final implementation of a deterministic safety rule. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-14

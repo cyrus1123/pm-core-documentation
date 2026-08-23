@@ -1,0 +1,33 @@
+# Page 326 — A realistic example: Plan responsibly when duration estimates are uncertain
+
+**Learning tier:** Tier 4
+
+An activity with o=4, m=7, p=16 has expected duration 8 and variance 4.
+
+## Scenario
+
+An activity with o=4, m=7, p=16 has expected duration 8 and variance 4. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Define three estimates consistently
+
+- **Action:** Step 2. calculate mean and variance
+
+- **Action:** Step 3. aggregate carefully
+
+- **Action:** Step 4. test sensitivity
+
+- **Action:** Step 5. compare forecasts with actuals
+
+## Evidence to retain
+
+Stored inputs and reproducible formulas support the estimate.
+
+## Common failure
+
+The most common mistake is to forget that pert assumptions and path aggregation must be stated; the result is not a guarantee or a substitute for real distribution data. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-4-12

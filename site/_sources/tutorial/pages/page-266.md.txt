@@ -1,0 +1,33 @@
+# Page 266 — A realistic example: Learning as an investment
+
+**Learning tier:** Tier 3
+
+The COO funds a reusable migration procedure only after repeated demand, measured failure reduction, and safe rollback tests.
+
+## Scenario
+
+The COO funds a reusable migration procedure only after repeated demand, measured failure reduction, and safe rollback tests. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Identify repeated need
+
+- **Action:** Step 2. quantify current waste
+
+- **Action:** Step 3. propose reusable capability
+
+- **Action:** Step 4. validate and govern
+
+- **Action:** Step 5. measure adoption and outcome
+
+## Evidence to retain
+
+Execution evidence and benefit measures show whether learning paid off.
+
+## Common failure
+
+The most common mistake is to forget that collecting lessons in a document does not prove behavior or outcomes changed. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-3-17

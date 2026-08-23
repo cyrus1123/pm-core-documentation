@@ -1,0 +1,27 @@
+# Page 133 — Learn the essentials: Release only work that is ready and permitted
+
+**Learning tier:** Tier 2
+
+Work authorization is the explicit release that permits a defined package of baseline work to enter execution.
+
+## Definition from scratch
+
+Work authorization is the explicit release that permits a defined package of baseline work to enter execution. Use operational methods, controlled handoffs, measurable gates, and traceable delivery evidence.
+
+## Why it matters
+
+It keeps approved planning separate from permission to spend money, use capacity, or affect real systems. For this audience, the governing question is: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+
+## Keep this boundary clear
+
+An approved baseline is necessary but not always sufficient authorization to execute today. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to WF5 authorization and execution. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Is the work feasible, controlled, measurable, and ready for the next authorized transition?
+  - Evidence: An authorization record bound to the baseline, scope, approver, and time proves permission.
+    - Safe next action: Select the baseline package
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:WF5 authorization and execution

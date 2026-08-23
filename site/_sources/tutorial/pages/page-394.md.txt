@@ -1,0 +1,31 @@
+# Page 394 — References for managing projects and portfolios
+
+**Learning tier:** Reference
+
+These standards define the project, programme, portfolio, governance, work-breakdown, and earned-value concepts used throughout the tutorial.
+
+## Reference
+
+These standards define the project, programme, portfolio, governance, work-breakdown, and earned-value concepts used throughout the tutorial.
+
+## How to use it
+
+Use the reference attached to the decision you are making. A standard supports a method; it does not prove that a specific project followed the method correctly.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** ISO 21500:2021, Project, programme and portfolio management - Context and concepts. Supports: Shared project, programme, and portfolio vocabulary. Source: https://www.iso.org/standard/75704.html
+
+- **Action:** ISO 21502:2020, Project, programme and portfolio management - Guidance on project management. Supports: Project governance, planning, delivery, control, and closure practices. Source: https://www.iso.org/standard/74947.html
+
+- **Action:** ISO 21504:2022, Project, programme and portfolio management - Guidance on portfolio management. Supports: Portfolio selection, balance, oversight, and strategic alignment. Source: https://www.iso.org/standard/82867.html
+
+- **Action:** ISO 21505:2017, Project, programme and portfolio management - Guidance on governance. Supports: Decision rights, accountability, oversight, and escalation. Source: https://www.iso.org/standard/63578.html
+
+- **Action:** ISO 21511:2018, Work breakdown structures for project and programme management. Supports: Decomposition of outcomes and deliverables into controlled work. Source: https://www.iso.org/standard/69702.html
+
+- **Action:** ISO 21512:2024, Earned value management implementation guidance. Supports: Planned value, earned value, actual cost, and variance interpretation. Source: https://www.iso.org/standard/74948.html
+
+**Source references:** methodology_references; workflow_manifest; workflow_design

@@ -1,0 +1,27 @@
+# Page 008 — Prerequisite 4: roles and approval
+
+**Learning tier:** Start here
+
+At minimum, identify the requester, person doing the work, accountable owner, reviewer, and person who may authorize consequential action. One person may hold several roles for low-risk personal work, but the roles should still be conceptually clear.
+
+## What this means
+
+At minimum, identify the requester, person doing the work, accountable owner, reviewer, and person who may authorize consequential action. One person may hold several roles for low-risk personal work, but the roles should still be conceptually clear.
+
+## Why it matters
+
+High-risk work benefits from maker-checker separation: the person who prepared or scheduled a final action should not be its only trusted reviewer. The exact candidate must be re-reviewed if its bytes or meaning change.
+
+## Use it now
+
+Apply the idea to one real project before you continue.
+
+- **Action:** Write each role next to the project.
+
+- **Action:** State decision thresholds and limits.
+
+- **Action:** Require independent review for high-impact actions.
+
+- **Action:** Record the actual decision, not just attendance.
+
+**Source references:** psychological_standard; workflow_manifest; workflow_design

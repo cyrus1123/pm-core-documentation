@@ -1,0 +1,33 @@
+# Page 126 — A realistic example: Check whether people and systems can actually do the work
+
+**Learning tier:** Tier 2
+
+Two migration rehearsals require the same database engineer on the same afternoon, so one is moved before baseline approval.
+
+## Scenario
+
+Two migration rehearsals require the same database engineer on the same afternoon, so one is moved before baseline approval. The example is deliberately concrete so the method can be checked against people, dates, limits, and evidence rather than remembered as a slogan.
+
+## Work it through
+
+Move through these steps in order. If an earlier condition is unknown, record that uncertainty instead of inventing a value.
+
+- **Action:** Step 1. Declare calendars and skills
+
+- **Action:** Step 2. estimate task demand
+
+- **Action:** Step 3. find overloads
+
+- **Action:** Step 4. sequence or reassign work
+
+- **Action:** Step 5. document residual capacity risk
+
+## Evidence to retain
+
+A resource-loaded schedule and reservation ledger show feasibility.
+
+## Common failure
+
+The most common mistake is to forget that headcount is not capacity unless availability, skills, calendars, and existing commitments are included. A safe correction makes the missing distinction explicit and rechecks any dependent decision.
+
+**Source references:** workflow_manifest; workflow_design; example:tier-2-07

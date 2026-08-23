@@ -1,0 +1,27 @@
+# Page 392 — Formula reference
+
+**Learning tier:** Reference
+
+Schedule variance is SV = EV - PV. Cost variance is CV = EV - AC. PERT expected duration is (o + 4m + p)/6, and activity variance is ((p - o)/6)^2. CPM uses forward and backward passes over a DAG; the graph algorithms run in O(|V| + |E|) for adjacency-list traversal. For stable flow with consistent boundaries, Little's Law relates average work in progress L, average throughput lambda, and average time in the system W through L = lambda W.
+
+## Reference
+
+Schedule variance is SV = EV - PV. Cost variance is CV = EV - AC. PERT expected duration is (o + 4m + p)/6, and activity variance is ((p - o)/6)^2. CPM uses forward and backward passes over a DAG; the graph algorithms run in O(|V| + |E|) for adjacency-list traversal. For stable flow with consistent boundaries, Little's Law relates average work in progress L, average throughput lambda, and average time in the system W through L = lambda W.
+
+## How to use it
+
+Every formula needs named units, a status date where relevant, and source inputs. Little's Law additionally needs stable long-run averages and a consistent definition of entry and exit. Mathematical output is evidence within assumptions; it is not authorization, truth about human behavior, or a guarantee of delivery.
+
+## Checks
+
+Use these checks when reviewing a plan, decision, implementation, or tutorial claim.
+
+- **Action:** State units and time windows.
+
+- **Action:** Keep raw inputs and calculations.
+
+- **Action:** Test edge cases and assumptions.
+
+- **Action:** Do not silently correct an unfavorable result.
+
+**Source references:** workflow_manifest; workflow_design; psychological_standard

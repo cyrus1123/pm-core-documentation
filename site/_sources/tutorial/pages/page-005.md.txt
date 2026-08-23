@@ -1,0 +1,47 @@
+# Page 005 — Index: engineering contracts, safety, and recovery
+
+**Learning tier:** Start here
+
+Use these pages when exact states, data contracts, ordering, permissions, algorithms, failure behavior, and tests must be implementable and independently reviewable.
+
+## Tier 4 - exact technical and safety contracts
+
+Pages 281-380 explain implementation concepts in user-centred language before introducing the formal term.
+
+- Tier 4 learning units on pages 281-300
+  - Pages 281-284: Show where each system responsibility begins and ends
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 285-288: Agree on the exact shape of trusted information
+  - Pages 289-292: Define which changes are valid at each stage
+  - Pages 293-296: Transfer decision power through explicit steps
+  - Pages 297-300: Preserve the facts that explain the current state
+- Tier 4 learning units on pages 301-320
+  - Pages 301-304: Prove that reviewed content has not changed
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 305-308: Prevent an older update from overwriting newer work
+  - Pages 309-312: Make retries safe and duplicate-free
+  - Pages 313-316: Let one owner coordinate shared work safely
+  - Pages 317-320: Build a dependency map with no circular dead ends
+- Tier 4 learning units on pages 321-340
+  - Pages 321-324: Calculate the earliest finish and the work with no time buffer
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 325-328: Plan responsibly when duration estimates are uncertain
+  - Pages 329-332: Build a schedule that respects real capacity
+  - Pages 333-336: Make the same safety decision from the same facts
+  - Pages 337-340: Check AI suggestions before anyone relies on them
+- Tier 4 learning units on pages 341-360
+  - Pages 341-344: Describe a reusable procedure clearly
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 345-348: Freeze an exact reusable procedure version
+  - Pages 349-352: Propose a reusable procedure change for review
+  - Pages 353-356: Find the approved procedures people may reuse
+  - Pages 357-360: Run an approved procedure within its limits
+- Tier 4 learning units on pages 361-380
+  - Pages 361-364: Move a reusable procedure from idea to retirement
+    - Learn the idea, follow a realistic example, locate the relevant app view, then practise the decision.
+  - Pages 365-368: Decide whether a repeated method deserves to become reusable
+  - Pages 369-372: Combine proven procedures before creating another
+  - Pages 373-376: Keep every action inside its permitted boundary
+  - Pages 377-380: Prove behavior and detect problems early
+
+**Source references:** workflow_manifest; workflow_design; enterprise_ui_source

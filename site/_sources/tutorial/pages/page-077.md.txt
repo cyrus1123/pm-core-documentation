@@ -1,0 +1,27 @@
+# Page 077 — Learn the essentials: Reminders with context
+
+**Learning tier:** Tier 1
+
+A useful reminder says what needs attention, why it matters, when it is due, and what to do next.
+
+## Definition from scratch
+
+A useful reminder says what needs attention, why it matters, when it is due, and what to do next. Use ordinary language, familiar consequences, and one visible next action at a time.
+
+## Why it matters
+
+Context turns a notification into a safe next action instead of an interruption. For this audience, the governing question is: Can I explain what should happen next, who owns it, and what proof will show it happened?
+
+## Keep this boundary clear
+
+A reminder is not evidence that the underlying work was completed. PM CORE preserves this distinction so one convenient label cannot silently acquire more authority than it deserves.
+
+## Use it in a real decision
+
+The authoritative manifest connects this topic to reminder interface engine and feedback correlation. The connection describes intended control; source and visible app evidence are reported separately.
+
+- Decision: Can I explain what should happen next, who owns it, and what proof will show it happened?
+  - Evidence: Delivery and response records show what happened without pretending the reminder caused completion.
+    - Safe next action: Link the project
+
+**Source references:** workflow_manifest; workflow_design; manifest_area:reminder interface engine and feedback correlation
